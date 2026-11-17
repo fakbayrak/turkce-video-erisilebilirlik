@@ -17,7 +17,7 @@ vision_model = "qwen3-vl-plus"   # 2026-11-17 Singapur anahtarıyla doğrulandı
 base_url = "https://open.bigmodel.cn/api/paas/v4"
 key_env = "ZHIPUAI_API_KEY"
 text_model = "glm-4-plus"
-vision_model = "glm-4v-plus"
+vision_model = "glm-4.6v-flash"  # 2026-11-17 ücretsiz, çalışıyor (glm-4v-flash: yok; glm-4.5v: kredi yok)
 
 [providers.deepseek]
 base_url = "https://api.deepseek.com"
