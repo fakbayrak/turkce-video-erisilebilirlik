@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -9,10 +10,41 @@ VOWELS = set("aeıioöuüâîûAEIİOÖUÜÂÎÛ")
 SYL_PER_SEC = 5.0  # edge-tts Emel normal hız ölçümü (31 hece / 6,2 sn)
 MERGE_PAUSE = 0.3  # bundan kısa duraklamalar konuşmanın parçası sayılır
 
+_ONES = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
+_TENS = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
+_SCALES = [(10**9, "milyar"), (10**6, "milyon"), (1000, "bin")]
+
+
+def number_to_words(n: int) -> str:
+    """Tam sayının Türkçe okunuşu (boşluksuz değil, sözcükler arası boşluklu)."""
+    if n == 0:
+        return "sıfır"
+    words = []
+    for value, name in _SCALES:
+        q, n = divmod(n, value)
+        if q:
+            if not (q == 1 and name == "bin"):  # "bin", "bir bin" değil
+                words.append(number_to_words(q))
+            words.append(name)
+    h, r = divmod(n, 100)
+    if h:
+        words.append(("" if h == 1 else _ONES[h] + " ") + "yüz")
+    t, o = divmod(r, 10)
+    words += [w for w in (_TENS[t], _ONES[o]) if w]
+    return " ".join(words)
+
+
+def normalize_for_speech(text: str) -> str:
+    """Sayıları ve ünlüsüz kısaltmaları okunuşa yakın hale getirir (hece sayımı için)."""
+    text = re.sub(r"(\d+),(\d+)", r"\1 virgül \2", text)
+    text = re.sub(r"\d+", lambda m: number_to_words(int(m.group())), text)
+    # Ünlüsüz büyük harf kısaltma (TV, PTT): her harf bir hece ("te-ve")
+    return re.sub(r"\b[BCÇDFGĞHJKLMNPQRSŞTVWXYZ]{2,}\b",lambda m: " ".join(ch + "e" for ch in m.group()), text)
+
 
 def count_syllables(text: str) -> int:
-    """Türkçede hece sayısı = sesli harf sayısı."""
-    return sum(ch in VOWELS for ch in text)
+    """Türkçede hece sayısı = sesli harf sayısı (sayılar ve kısaltmalar okunuşuyla)."""
+    return sum(ch in VOWELS for ch in normalize_for_speech(text))
 
 
 def video_duration(video: str | Path) -> float:
