@@ -1,0 +1,26 @@
+# Sağlayıcı ve model ayarları. Model adlarını sağlayıcının güncel listesine göre değiştir.
+# Anahtarlar .env içinde durur; burada yalnız değişken adı yazılır.
+
+[providers.openai]
+base_url = ""            # boş = OpenAI varsayılanı
+key_env = "OPENAI_API_KEY"
+text_model = "gpt-4o-mini"
+vision_model = "gpt-4o"
+
+[providers.qwen]
+base_url = "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+key_env = "DASHSCOPE_API_KEY"
+text_model = "qwen-plus"
+vision_model = "qwen3-vl-plus"   # 2026-11-17 Singapur anahtarıyla doğrulandı (qwen-vl-max ve qwen3-vl-flash: 404)
+
+[providers.glm]
+base_url = "https://open.bigmodel.cn/api/paas/v4"
+key_env = "ZHIPUAI_API_KEY"
+text_model = "glm-4-plus"
+vision_model = "glm-4v-plus"
+
+[providers.deepseek]
+base_url = "https://api.deepseek.com"
+key_env = "DEEPSEEK_API_KEY"
+text_model = "deepseek-chat"
+vision_model = ""        # DeepSeek API'si görsel girdiyi desteklemiyor

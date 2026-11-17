@@ -18,7 +18,7 @@ import onnxruntime as ort
 
 print("onnxruntime providers:", ort.get_available_providers())
 
-for mod in ("whisperx", "pyannote.audio", "insightface", "scenedetect", "yt_dlp", "openai"):
+for mod in ("whisperx", "pyannote.audio", "insightface", "scenedetect", "yt_dlp", "openai", "edge_tts", "piper", "tvacc.llm", "tvacc.tts"):
     __import__(mod)
     print("import OK:", mod)
 
