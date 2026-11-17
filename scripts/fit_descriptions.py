@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 from tvacc.fit import fit
+from tvacc.gaps import capacity
 from tvacc.llm import default_model
 
 ap = argparse.ArgumentParser()
@@ -19,11 +20,11 @@ args = ap.parse_args()
 model = args.model or default_model(args.provider)
 src = Path(args.desc)
 data = json.loads(src.read_text(encoding="utf-8"))
-cap_key = "capacity_syl_fast" if args.rate == "fast" else "capacity_syl"
 
 results = []
 for g in data["gaps"]:
-    r = fit(g["betimleme"], g[cap_key], args.provider, model, args.max_retries)
+    max_syl = g.get("max_syl") or capacity(g["duration"], data.get("engine", "eleven"), fast=args.rate == "fast")
+    r = fit(g["betimleme"], max_syl, args.provider, model, args.max_retries, priority=g.get("onemli_an", ""))
     results.append({**{k: g[k] for k in ("id", "start", "end", "duration")}, **r})
     if r["skipped"]:
         print(f"#{g['id']:02d} ATLANDI ({r['skipped']})")

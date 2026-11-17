@@ -3,6 +3,7 @@
 
 # Python
 .venv/
+.venv-*/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
@@ -10,6 +11,7 @@ __pycache__/
 # Veri (videolar ve ara çıktılar git'e girmez; anotasyonlar girer)
 data/raw/
 data/interim/
+data/processed/
 *.mp4
 *.mkv
 *.webm

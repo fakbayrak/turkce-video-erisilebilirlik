@@ -7,8 +7,21 @@ import subprocess
 from pathlib import Path
 
 VOWELS = set("aeıioöuüâîûAEIİOÖUÜÂÎÛ")
-SYL_PER_SEC = 5.0  # edge-tts Emel normal hız ölçümü (31 hece / 6,2 sn)
+SYL_PER_SEC = 5.0  # motor bilinmiyorsa (gaps.json'daki capacity_syl alanları)
+# Sessizlik kırpılmış ölçümler (2026-11-17, scripts/tts_compare.py); duraklamalı cümleler için temkinli
+ENGINE_SYL_PER_SEC = {"eleven": 4.6, "yazgi": 4.4, "edge": 5.8, "piper": 5.0}
+MAX_TTS_RATE = 1.2  # kapasite hesabında izin verilen hızlandırma
+PAD = 0.15  # betimleme öncesi/sonrası pay (mix.LEAD + mix.TAIL)
+MAX_DESC_SYL = 30  # tek betimleme en çok bu kadar hece (uzun boşlukta monolog olmasın)
 MERGE_PAUSE = 0.3  # bundan kısa duraklamalar konuşmanın parçası sayılır
+MAX_GAP = 8.0  # bundan uzun boşluklar sahne kesimlerinden bölünür
+MIN_PART = 2.0  # bölünen parçaların en kısa süresi
+
+
+def capacity(duration: float, engine: str = "eleven", fast: bool = True) -> int:
+    """Boşluğa sığacak en çok hece: motorun konuşma hızına göre, betimleme başına üst sınırla."""
+    rate = ENGINE_SYL_PER_SEC.get(engine, SYL_PER_SEC) * (MAX_TTS_RATE if fast else 1.0)
+    return max(0, min(MAX_DESC_SYL, int((duration - PAD) * rate)))
 
 _ONES = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
 _TENS = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
@@ -55,9 +68,10 @@ def video_duration(video: str | Path) -> float:
     return float(out.stdout.strip())
 
 
-def speech_blocks(segments: list[dict], merge_pause: float = MERGE_PAUSE) -> list[tuple[float, float]]:
-    """Kelime zamanlarından (yoksa segment zamanından) birleştirilmiş konuşma blokları."""
-    spans: list[tuple[float, float]] = []
+def speech_blocks(segments: list[dict], merge_pause: float = MERGE_PAUSE,
+                  extra: list[tuple[float, float]] | None = None) -> list[tuple[float, float]]:
+    """Kelime zamanlarından (yoksa segment zamanından) ve varsa VAD bölgelerinden birleştirilmiş konuşma blokları."""
+    spans: list[tuple[float, float]] = [tuple(x) for x in extra or []]
     for seg in segments:
         words = [w for w in seg.get("words", []) if "start" in w and "end" in w]
         spans += [(w["start"], w["end"]) for w in words] or [(seg["start"], seg["end"])]
@@ -82,7 +96,9 @@ def scene_cuts(video: str | Path) -> list[float]:
 def find_gaps(video: str | Path, transcript: str | Path, min_gap: float = 0.0) -> list[dict]:
     segs = json.loads(Path(transcript).read_text(encoding="utf-8"))["segments"]
     dur = video_duration(video)
-    blocks = speech_blocks(segs)
+    vad_file = Path(transcript).with_suffix(".vad.json")  # transcribe.py yazar (pyannote konuşma bölgeleri)
+    vad = json.loads(vad_file.read_text(encoding="utf-8")) if vad_file.exists() else None
+    blocks = speech_blocks(segs, extra=vad)
     cuts = scene_cuts(video)
 
     # konuşma bloklarının tümleyeni
@@ -108,3 +124,31 @@ def find_gaps(video: str | Path, transcript: str | Path, min_gap: float = 0.0) -
             "next": {"speaker": nxt.get("speaker"), "text": nxt["text"].strip()} if nxt else None,
         })
     return gaps
+
+
+def split_long(gaps: list[dict], max_gap: float = MAX_GAP, min_part: float = MIN_PART) -> list[dict]:
+    """MAX_GAP'ten uzun boşlukları içindeki sahne kesimlerinden böler (her çekime ayrı kısa betimleme).
+    MIN_PART'tan kısa parçalar öncekiyle birleşir. Bölünen parçalarda yalnız ilki geriye bakar (lookback)."""
+    out = []
+    for g in gaps:
+        if g["duration"] <= max_gap or not g["scene_cuts"]:
+            out.append({**g, "lookback": True})
+            continue
+        bounds = [g["start"]]
+        for c in g["scene_cuts"]:
+            if c - bounds[-1] >= min_part and g["end"] - c >= min_part:
+                bounds.append(c)
+        bounds.append(g["end"])
+        for i, (s, e) in enumerate(zip(bounds, bounds[1:])):
+            d = e - s
+            out.append({
+                **g,
+                "start": round(s, 3), "end": round(e, 3), "duration": round(d, 3),
+                "capacity_syl": int(d * SYL_PER_SEC), "capacity_syl_fast": int(d * SYL_PER_SEC * 1.25),
+                "scene_cuts": [c for c in g["scene_cuts"] if s < c < e],
+                "lookback": i == 0,
+                "part": f"{i + 1}/{len(bounds) - 1}",
+            })
+    for i, g in enumerate(out):
+        g["id"] = i
+    return out

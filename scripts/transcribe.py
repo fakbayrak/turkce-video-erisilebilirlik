@@ -96,6 +96,9 @@ def main() -> None:
     diarize = DiarizationPipeline(token=token, device=device)
     turns = diarize(audio, min_speakers=args.min_speakers, max_speakers=args.max_speakers)
     result = whisperx.assign_word_speakers(turns, result)
+    # Konuşma bölgeleri: Whisper'ın yazıya dökmediği konuşmaları da boşluk tespitinde korumak için
+    vad = [(round(float(r.start), 3), round(float(r.end), 3)) for r in turns.itertuples()]
+    (out_dir / f"{stem}.vad.json").write_text(json.dumps(vad), encoding="utf-8")
 
     (out_dir / f"{stem}.json").write_text(
         json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

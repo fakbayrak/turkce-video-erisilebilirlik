@@ -29,8 +29,11 @@ def _edge(text: str, out_wav: Path, voice: str, rate: float) -> None:
     with tempfile.TemporaryDirectory() as tmp:
         mp3 = Path(tmp) / "out.mp3"
         asyncio.run(edge_tts.Communicate(text, voice, rate=pct).save(str(mp3)))
+        # edge-tts başa ~0,17 sn, sona ~0,8 sn sessizlik koyar; ikisini de kırp
+        trim = "silenceremove=start_periods=1:start_threshold=-40dB"
         subprocess.run(
-            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ac", "1", str(out_wav)], check=True
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp3), "-ac", "1",
+             "-af", f"{trim},areverse,{trim},areverse", str(out_wav)], check=True
         )
 
 
@@ -61,11 +64,79 @@ def _piper(text: str, out_wav: Path, rate: float) -> None:
         _piper_voice.synthesize_wav(text, w, syn_config=cfg)
 
 
-def synthesize(text: str, out_wav: str | Path, engine: str = "edge", voice: str = "kadin", rate: float = 1.0) -> float:
-    """Metni seslendirir, wav yazar ve süresini (sn) döndürür. rate: 1.0 normal, 1.2 %20 hızlı."""
+ELEVEN_VOICES = {"kadin": "NsFK0aDGLbVusA7tQfOB", "erkek": "5nr6ATQepuidiLb6OT3B"}  # İrem, Ozan Karaca
+ELEVEN_MODEL = "eleven_multilingual_v2"  # 2026-11-17 kör dinlemede birinci
+_TRIM = "silenceremove=start_periods=1:start_threshold=-40dB"
+
+
+def _trim_to_wav(src: Path, out_wav: Path, extra_filter: str = "") -> None:
+    """Baş/son sessizliği kırpar; isteğe bağlı ek filtre (ör. atempo) uygular."""
+    filt = f"{_TRIM},areverse,{_TRIM},areverse" + (f",{extra_filter}" if extra_filter else "")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ac", "1", "-af", filt, str(out_wav)],
+                   check=True)
+
+
+def _eleven(text: str, out_wav: Path, voice: str, rate: float) -> None:
+    """ElevenLabs. Hız: voice_settings.speed (0,7-1,2); 1,2 üstü ffmpeg atempo ile tamamlanır."""
+    import os
+
+    import requests
+    from dotenv import load_dotenv
+
+    load_dotenv(ROOT / ".env")
+    speed = max(0.7, min(1.2, rate))
+    r = requests.post(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN_VOICES.get(voice, voice)}",
+        params={"output_format": "pcm_24000"},
+        headers={"xi-api-key": os.environ["ELEVENLAB_API_KEY"]},
+        json={"text": text, "model_id": ELEVEN_MODEL, "language_code": "tr", "voice_settings": {"speed": speed}},
+        timeout=120,
+    )
+    if r.status_code == 400 and "language_code" in r.text:
+        r = requests.post(
+            f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN_VOICES.get(voice, voice)}",
+            params={"output_format": "pcm_24000"},
+            headers={"xi-api-key": os.environ["ELEVENLAB_API_KEY"]},
+            json={"text": text, "model_id": ELEVEN_MODEL, "voice_settings": {"speed": speed}},
+            timeout=120,
+        )
+    r.raise_for_status()
+    with tempfile.TemporaryDirectory() as tmp:
+        raw = Path(tmp) / "raw.wav"
+        with wave.open(str(raw), "wb") as w:
+            w.setnchannels(1), w.setsampwidth(2), w.setframerate(24000)
+            w.writeframes(r.content)
+        rest = rate / speed
+        _trim_to_wav(raw, out_wav, f"atempo={rest:.3f}" if abs(rest - 1) > 1e-3 else "")
+
+
+def _yazgi(text: str, out_wav: Path, voice: str, rate: float) -> None:
+    """Yerel yazgi-tts (ayrı venv: .venv-tts). Hız parametresi yok; atempo ile ayarlanır."""
+    py = ROOT / ".venv-tts" / "Scripts" / "python.exe"
+    voice = {"kadin": "female-01", "erkek": "male-01"}.get(voice, voice)
+    with tempfile.TemporaryDirectory() as tmp:
+        raw = Path(tmp) / "raw.wav"
+        code = (
+            "import sys,wave,numpy as np,truststore;truststore.inject_into_ssl()\n"
+            "from yazgi_tts import YazgiTTS\n"
+            "a=YazgiTTS().say(sys.argv[1],voice=sys.argv[2],seed=0)\n"
+            "w=wave.open(sys.argv[3],'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(24000)\n"
+            "w.writeframes((np.clip(a,-1,1)*32767).astype('<i2').tobytes());w.close()\n"
+        )
+        subprocess.run([str(py), "-c", code, text, voice, str(raw)], check=True, capture_output=True)
+        _trim_to_wav(raw, out_wav, f"atempo={rate:.3f}" if abs(rate - 1) > 1e-3 else "")
+
+
+def synthesize(text: str, out_wav: str | Path, engine: str = "eleven", voice: str = "kadin", rate: float = 1.0) -> float:
+    """Metni seslendirir, wav yazar ve süresini (sn) döndürür. rate: 1.0 normal, 1.2 %20 hızlı.
+    Motorlar: eleven (ana), yazgi (yerel yedek), edge, piper."""
     out_wav = Path(out_wav)
     out_wav.parent.mkdir(parents=True, exist_ok=True)
-    if engine == "edge":
+    if engine == "eleven":
+        _eleven(text, out_wav, voice, rate)
+    elif engine == "yazgi":
+        _yazgi(text, out_wav, voice, rate)
+    elif engine == "edge":
         _edge(text, out_wav, voice, rate)
     elif engine == "piper":
         _piper(text, out_wav, rate)
