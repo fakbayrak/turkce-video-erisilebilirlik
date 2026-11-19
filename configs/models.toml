@@ -24,3 +24,9 @@ base_url = "https://api.deepseek.com"
 key_env = "DEEPSEEK_API_KEY"
 text_model = "deepseek-chat"
 vision_model = ""        # DeepSeek API'si görsel girdiyi desteklemiyor
+
+[providers.gemini]
+base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
+key_env = "GEMINI_API_KEY"
+text_model = "gemini-3.5-flash-lite"  # hakem; 3.5-flash ücretsiz günlük kotası ~17 çağrıda doldu (2.5-flash: 404)
+vision_model = "gemini-3.5-flash-lite"

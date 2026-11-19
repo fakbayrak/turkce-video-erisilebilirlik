@@ -1,0 +1,19 @@
+{
+ "clip": "sivas_bzOjtoGhtqM_900",
+ "source": "Sivas (2014), Kaan Müjdeci; YouTube bzOjtoGhtqM, 15:00-18:00",
+ "split": "dev",
+ "annotator": "kullanıcı (2026-11-17), Claude dilini düzenledi",
+ "note": "Zaman damgasız; klipte görülmesi gereken önemli olaylar, sırayla.",
+ "events": [
+  {"id": "E1", "text": "Çocuk bahçe duvarına yaslanıp duvarın ötesindeki eve bakıyor."},
+  {"id": "E2", "text": "O evden bir adam çıkıyor ve çocuğa bakıyor."},
+  {"id": "E3", "text": "Çocuk sessizce adama bakmaya devam ediyor."},
+  {"id": "E4", "text": "Ceketli, sakallı bir adam kahverengi bir atın yanından geçerken atı eliyle sıvazlıyor."},
+  {"id": "E5", "text": "Adam ağır adımlarla evin kapısından içeri giriyor."},
+  {"id": "E6", "text": "İçeride dumanlı bir odaya giriyor."},
+  {"id": "E7", "text": "Yerde oturup televizyon izleyen başka bir adam şaşkın şaşkın etrafına bakıyor."},
+  {"id": "E8", "text": "Küçük bir çocuk salondan kalkıp bahçeye çıkıyor, ot alıp eve geri giriyor."},
+  {"id": "E9", "text": "Bahçede bir inek var; at sakin sakin etrafı izliyor."},
+  {"id": "E10", "text": "Evdeki adam ceketini çıkarıp askıya asıyor."}
+ ]
+}

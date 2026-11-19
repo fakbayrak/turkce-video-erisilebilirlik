@@ -1,0 +1,176 @@
+{
+ "clip": "sivas_bzOjtoGhtqM_3000",
+ "split": "test",
+ "annotator": "Claude taslağı (2026-11-17), kullanıcı onayı bekliyor",
+ "note": "Zaman damgalı; klipte sesli betimlemede anlatılması gereken görünür olaylar.",
+ "events": [
+  {
+   "id": "E1",
+   "t": 0.0,
+   "t_end": 6.0,
+   "text": "İki çocuk uçsuz bucaksız bozkırın kenarında, turkuaz bir yüzeyin üzerinde yüzüstü yatıyor; biri yuvarlanıp yeniden yatıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E2",
+   "t": 6.0,
+   "t_end": 12.0,
+   "text": "Mavi kapüşonlu bir çocuk yanlarında oturup sonra yere uzanıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E3",
+   "t": 24.0,
+   "t_end": 27.0,
+   "text": "Yeşil montlu bir çocuk arkadan görünüyor, aşağıdaki evlere bakıp seslenir gibi elini uzatıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E4",
+   "t": 27.0,
+   "t_end": 30.0,
+   "text": "Boynunda mavi tasma olan beyaz bir köpek çocuğun yanında aşağıdaki okul bahçesine bakıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E5",
+   "t": 30.0,
+   "t_end": 36.0,
+   "text": "Okul binasından renkli montlu bir grup çocuk çıkıp merdivenlerden iniyor, bahçe kapısına yöneliyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E6",
+   "t": 38.0,
+   "t_end": 50.0,
+   "text": "Sırt çantalı bir çocuk bahçeden koşarak geçiyor, kapıdaki çocuklara el hareketi yapıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E7",
+   "t": 57.0,
+   "t_end": 60.0,
+   "text": "Sırt çantalı çocuk ve yanındaki çocuk mezar taşlarının arasında koşuyor; beyaz köpek de onlarla birlikte koşuyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E8",
+   "t": 63.0,
+   "t_end": 66.0,
+   "text": "Sırt çantalı çocuk ayakkabısı çıkınca duruyor, eğiliyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E9",
+   "t": 66.0,
+   "t_end": 72.0,
+   "text": "Sırt çantalı çocuk bozkırda tek başına koşuyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E10",
+   "t": 72.0,
+   "t_end": 79.0,
+   "text": "Sırt çantalı çocuk köy evlerinin arasında, beyaz köpekli çocuğa yetişiyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E11",
+   "t": 79.0,
+   "t_end": 90.0,
+   "text": "Bir tepenin üstündeki beton yapının üzerinde çok sayıda çocuk toplanıp izliyor; iki çocuk koşarak onlara yaklaşıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E12",
+   "t": 89.0,
+   "t_end": 95.0,
+   "text": "Okul bahçesinde yeşil ceketli bir çocuk, gri bir köpeği tasmasından tutup koşturuyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E13",
+   "t": 95.0,
+   "t_end": 99.0,
+   "text": "İki çocuk yakın planda, ciddi yüzlerle karşı tarafa bakıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E14",
+   "t": 99.0,
+   "t_end": 108.0,
+   "text": "Yeşil ceketli çocuk gri köpeğiyle tepedeki çocuk kalabalığına yaklaşıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E15",
+   "t": 108.0,
+   "t_end": 114.0,
+   "text": "Yeşil ceketli çocuk kameraya dönüp alaycı bir tavırla konuşuyor; gri köpeğin ağzı açık ve hırlıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E16",
+   "t": 114.0,
+   "t_end": 120.0,
+   "text": "Beyaz köpekli iki çocuk bozkırda ilerliyor; yeşil ceketli çocuk gri köpekle onlara doğru geliyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E17",
+   "t": 121.0,
+   "t_end": 128.0,
+   "text": "Bir çocuk eğilip köpeğin tasmasını çözüyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E18",
+   "t": 128.0,
+   "t_end": 133.0,
+   "text": "Çocuklar iki köpeği bırakıyor; beyaz köpek bozkırda koşuyor ve gri köpek ona doğru atılıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E19",
+   "t": 133.0,
+   "t_end": 144.0,
+   "text": "İki köpek kavga ediyor, çocuklar bağırarak etraflarında koşuşuyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E20",
+   "t": 138.0,
+   "t_end": 150.0,
+   "text": "Beyaz köpek yerde yuvarlanıyor, gri köpek üzerine çıkıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E21",
+   "t": 150.0,
+   "t_end": 160.0,
+   "text": "Tepedeki çocuklar, aralarında bir kız, kavgayı izliyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E22",
+   "t": 160.0,
+   "t_end": 168.0,
+   "text": "İki çocuk bozkırda koşuyor ve gülerek arkadaşlarının yanına geliyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E23",
+   "t": 167.0,
+   "t_end": 174.0,
+   "text": "Çocuklar köpeğin etrafında toplanıp onu dikkatle okşuyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E24",
+   "t": 175.0,
+   "t_end": 180.0,
+   "text": "Gri köpek otlu bir yamaçta tek başına yürüyor.",
+   "importance": "orta"
+  }
+ ]
+}

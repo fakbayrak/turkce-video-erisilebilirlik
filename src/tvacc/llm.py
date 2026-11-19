@@ -82,7 +82,18 @@ def chat(
     if use_cache and cache_file.exists():
         return json.loads(cache_file.read_text(encoding="utf-8"))["text"]
 
-    resp = _client(provider).chat.completions.create(**kwargs)
+    import time
+
+    from openai import RateLimitError
+
+    for attempt in range(5):  # ücretsiz kotalarda dakikalık sınır: bekleyip yeniden dene
+        try:
+            resp = _client(provider).chat.completions.create(**kwargs)
+            break
+        except RateLimitError:
+            if attempt == 4:
+                raise
+            time.sleep(20 * (attempt + 1))
     text = resp.choices[0].message.content or ""
     if use_cache:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)

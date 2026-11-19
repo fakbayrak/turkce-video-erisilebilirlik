@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 import subprocess
 from pathlib import Path
@@ -127,18 +128,22 @@ def find_gaps(video: str | Path, transcript: str | Path, min_gap: float = 0.0) -
 
 
 def split_long(gaps: list[dict], max_gap: float = MAX_GAP, min_part: float = MIN_PART) -> list[dict]:
-    """MAX_GAP'ten uzun boşlukları içindeki sahne kesimlerinden böler (her çekime ayrı kısa betimleme).
+    """MAX_GAP'ten uzun boşlukları önce sahne kesimlerinden, kesimsiz uzun parçaları eşit zaman dilimlerine böler.
     MIN_PART'tan kısa parçalar öncekiyle birleşir. Bölünen parçalarda yalnız ilki geriye bakar (lookback)."""
     out = []
     for g in gaps:
-        if g["duration"] <= max_gap or not g["scene_cuts"]:
+        if g["duration"] <= max_gap:
             out.append({**g, "lookback": True})
             continue
-        bounds = [g["start"]]
+        cut_bounds = [g["start"]]
         for c in g["scene_cuts"]:
-            if c - bounds[-1] >= min_part and g["end"] - c >= min_part:
-                bounds.append(c)
-        bounds.append(g["end"])
+            if c - cut_bounds[-1] >= min_part and g["end"] - c >= min_part:
+                cut_bounds.append(c)
+        cut_bounds.append(g["end"])
+        bounds = [g["start"]]  # kesimsiz uzun parçaları eşit zaman dilimlerine böl
+        for s, e in zip(cut_bounds, cut_bounds[1:]):
+            n = math.ceil((e - s) / max_gap)
+            bounds += [s + (e - s) * k / n for k in range(1, n + 1)]
         for i, (s, e) in enumerate(zip(bounds, bounds[1:])):
             d = e - s
             out.append({

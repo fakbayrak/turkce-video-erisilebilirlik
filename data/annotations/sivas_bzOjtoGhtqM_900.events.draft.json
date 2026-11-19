@@ -1,0 +1,165 @@
+{
+ "clip": "sivas_bzOjtoGhtqM_900",
+ "split": "dev",
+ "annotator": "Kullanıcının 10 temel olayı + Claude eklemeleri (2026-11-17), kullanıcı onayı bekliyor",
+ "note": "Zaman damgalı; core=true kullanıcı olayları.",
+ "events": [
+  {
+   "id": "E1",
+   "t": 0.0,
+   "t_end": 8.0,
+   "text": "Çocuk bahçe duvarına yaslanıp duvarın ötesindeki, tabak antenli sarı eve bakıyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E2",
+   "t": 8.0,
+   "t_end": 12.0,
+   "text": "Evin penceresinden siyah giyimli, sakalsız bir adam çıkıyor ve çocuğa bakıyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E3",
+   "t": 15.0,
+   "t_end": 19.0,
+   "text": "Adam bir an pencereden çekilip yeniden pencereye dönüyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E4",
+   "t": 18.0,
+   "t_end": 30.0,
+   "text": "Çocuk sessizce adama bakmaya devam ediyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E5",
+   "t": 31.0,
+   "t_end": 36.0,
+   "text": "Görüntü değişiyor: çocuk bu kez önden, taş duvarın üstünden gözleriyle bakıyor; arkada yeşil bir bahçe var.",
+   "importance": "orta"
+  },
+  {
+   "id": "E6",
+   "t": 82.0,
+   "t_end": 95.0,
+   "text": "Görüntü yeniden arkadan çocuğa dönüyor; evin penceresinde adam çocuğa bakıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E7",
+   "t": 96.0,
+   "t_end": 104.0,
+   "text": "Çocuk önden, duvarın ardından bakıyor; sonunda gözlerini aşağı indiriyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E8",
+   "t": 105.0,
+   "t_end": 108.0,
+   "text": "Sahne değişiyor: loş dış mekânda ceketli, sakallı bir adamın yakın çekimi.",
+   "importance": "orta"
+  },
+  {
+   "id": "E9",
+   "t": 108.0,
+   "t_end": 120.0,
+   "text": "Ceketli, sakallı adam kahverengi bir atın yanından geçerken atı eliyle sıvazlıyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E10",
+   "t": 114.0,
+   "t_end": 125.0,
+   "text": "Adam beyaz badanalı duvar boyunca eve doğru yürüyor; at yanında duruyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E11",
+   "t": 126.0,
+   "t_end": 130.0,
+   "text": "Adam ağır adımlarla evin kapısından içeri giriyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E12",
+   "t": 133.0,
+   "t_end": 140.0,
+   "text": "İçeride dumanlı, karanlık bir odaya giriyor; sobada kızıl kor parlıyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E13",
+   "t": 141.0,
+   "t_end": 147.0,
+   "text": "Yerde, beyaz battaniyeye sarınmış oturan başka bir adam televizyon izlerken şaşkın şaşkın etrafına bakıyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E14",
+   "t": 147.0,
+   "t_end": 150.0,
+   "text": "Dışarıda, avluda kahverengi bir at duruyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E15",
+   "t": 150.0,
+   "t_end": 157.0,
+   "text": "Küçük bir çocuk evden çıkıp bahçeye gidiyor, ot alıp eve geri giriyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E16",
+   "t": 157.0,
+   "t_end": 162.0,
+   "text": "Bahçeye siyah bir inek geliyor ve yerde otluyor; at sakin sakin etrafı izliyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E17",
+   "t": 162.0,
+   "t_end": 165.0,
+   "text": "Atın başı yakından görünüyor; atın yularında renkli püsküller var.",
+   "importance": "orta"
+  },
+  {
+   "id": "E18",
+   "t": 166.0,
+   "t_end": 170.0,
+   "text": "Evdeki çizgili gömlekli adam ceketini çıkarıp askıya asıyor.",
+   "importance": "yuksek",
+   "core": true
+  },
+  {
+   "id": "E19",
+   "t": 170.0,
+   "t_end": 173.0,
+   "text": "Gri sakallı adam kameraya dönüp öfkeyle elini sallayarak bağırıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E20",
+   "t": 173.0,
+   "t_end": 174.0,
+   "text": "Adam odadan sağa doğru yürüyüp çıkıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E21",
+   "t": 174.0,
+   "t_end": 180.0,
+   "text": "Battaniyeli adam yine görünüyor; sola bakıyor, sonra kameraya dönüyor.",
+   "importance": "orta"
+  }
+ ]
+}

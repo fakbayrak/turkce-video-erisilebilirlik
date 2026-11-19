@@ -1,0 +1,162 @@
+{
+ "clip": "teamul_3HFwnZfNlSs_300",
+ "split": "test",
+ "annotator": "Claude taslağı (2026-11-17), kullanıcı onayı bekliyor",
+ "note": "Zaman damgalı; klipte sesli betimlemede anlatılması gereken görünür olaylar.",
+ "events": [
+  {
+   "id": "E1",
+   "t": 0.0,
+   "t_end": 6.0,
+   "text": "Alacakaranlıkta beyaz yelekli bir adam, bir el arabasını evlerin yanından iterek ilerliyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E2",
+   "t": 8.0,
+   "t_end": 18.0,
+   "text": "Kaldırım taşlı bir sokakta, adam yeşil el arabasını itip yokuş aşağı yürüyor; arabanın üstünde kovalar ve kaplar var.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E3",
+   "t": 19.0,
+   "t_end": 26.0,
+   "text": "Sokağın ucunda uzun elbiseli bir kadın beliriyor ve adama doğru yürüyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E4",
+   "t": 26.0,
+   "t_end": 30.0,
+   "text": "Adam, güneş ışığına karşı dar bir sokakta arabasını itmeye devam ediyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E5",
+   "t": 32.0,
+   "t_end": 44.0,
+   "text": "Gün batımında, siluet halindeki adam arabasını yokuş yukarı güçlükle itiyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E6",
+   "t": 45.0,
+   "t_end": 54.0,
+   "text": "Adam arabasını, beyaz bir arabanın park ettiği ahşap evlerle çevrili sokakta itiyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E7",
+   "t": 55.0,
+   "t_end": 60.0,
+   "text": "Adam arabasını ağaçlı, tek katlı bir evin önüne getirip yetişiyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E8",
+   "t": 60.0,
+   "t_end": 64.0,
+   "text": "Kasketli, sakallı, çizgili hırkalı adam arabanın arkasında durup öne doğru eğiliyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E9",
+   "t": 65.0,
+   "t_end": 69.0,
+   "text": "Çöp kutusunun yanında bir kedi görünüp hızla kaçıyor; adam eğilip ona bakıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E10",
+   "t": 69.0,
+   "t_end": 73.0,
+   "text": "Adam arabanın altından mavi bir kutu çıkarıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E11",
+   "t": 74.0,
+   "t_end": 80.0,
+   "text": "Adam kutuyu arabanın üstüne taşıyor; başörtülü yaşlı bir kadın arabanın yanında beliriyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E12",
+   "t": 83.0,
+   "t_end": 88.0,
+   "text": "Çizgili tişörtlü, siyah ceketli bir genç sokakta yürüyerek adamın arabasına yaklaşıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E13",
+   "t": 90.0,
+   "t_end": 100.0,
+   "text": "Kasketli adam arabanın başında genç çocukla konuşuyor; çocuk ciddi bir yüzle onu dinliyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E14",
+   "t": 103.0,
+   "t_end": 108.0,
+   "text": "Genç, kapüşonlu siyah ceketiyle sırtı dönük, sokaktan uzaklaşıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E15",
+   "t": 111.0,
+   "t_end": 114.0,
+   "text": "Adam arabanın yanında eğilip bir şeyleri düzenliyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E16",
+   "t": 120.0,
+   "t_end": 125.0,
+   "text": "Genç, beyaz bir bisikleti yanında yürüterek arabaya doğru geliyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E17",
+   "t": 127.0,
+   "t_end": 132.0,
+   "text": "Adam bisikleti kaldırıp el arabasının üstüne yerleştiriyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E18",
+   "t": 134.0,
+   "t_end": 137.0,
+   "text": "Adam çömelip bisikleti arabaya bağlıyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E19",
+   "t": 139.0,
+   "t_end": 142.0,
+   "text": "Adam elini uzatıp çocukla konuşuyor; çocuk ciddi bir yüzle bakıyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E20",
+   "t": 148.0,
+   "t_end": 160.0,
+   "text": "Adam başını eğip bir şeyler yaparken çocuk gözlerini yere indiriyor.",
+   "importance": "orta"
+  },
+  {
+   "id": "E21",
+   "t": 168.0,
+   "t_end": 170.0,
+   "text": "Çocuk arabadan uzaklaşıp yürüyerek sokakta gidiyor.",
+   "importance": "yuksek"
+  },
+  {
+   "id": "E22",
+   "t": 172.0,
+   "t_end": 180.0,
+   "text": "Adam bir megafonu eline alıp ağzına tutarak seslenmeye başlıyor; çocuk uzakta durup dönüp bakıyor.",
+   "importance": "yuksek"
+  }
+ ]
+}
