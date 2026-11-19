@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;background:#fff}
+  svg{display:block;font-family:"Segoe UI",Arial,sans-serif}
+  .box{fill:#fff;stroke:#c9c7c0;stroke-width:2}
+  .key{fill:#e7eefa;stroke:#2f74d0;stroke-width:3}
+  .t{font-size:24px;font-weight:600;fill:#1f1f1f;text-anchor:middle}
+  .s{font-size:19px;fill:#555;text-anchor:middle}
+  .a{stroke:#a9a7a0;stroke-width:2;fill:none;marker-end:url(#ar)}
+  .d{stroke:#8a8a8a;stroke-width:2;fill:none;stroke-dasharray:7 5;marker-end:url(#ard)}
+  .l{font-size:18px;fill:#555}
+  .lg{font-size:19px;fill:#333}
+</style></head><body>
+<svg width="1340" height="1110" viewBox="0 0 1340 1110" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a9a7a0"/></marker>
+    <marker id="ard" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker>
+  </defs>
+
+  <!-- Girdi -->
+  <rect class="box" x="495" y="30" width="350" height="76" rx="12"/>
+  <text class="t" x="670" y="77">Türkçe video</text>
+  <path class="a" d="M670,106 V138 H335 V172"/>
+  <path class="a" d="M670,138 H1005 V172"/>
+
+  <!-- SOL HAT: görme engelliler -->
+  <rect class="box" x="70" y="175" width="530" height="100" rx="12"/>
+  <text class="t" x="335" y="216">Boşluk ve sahne tespiti</text>
+  <text class="s" x="335" y="250">Konuşma etkinliği (pyannote) + sahne geçişleri</text>
+  <path class="a" d="M335,275 V333"/>
+
+  <rect class="key" x="70" y="335" width="530" height="100" rx="12"/>
+  <text class="t" x="335" y="376">Karakter bağlama</text>
+  <text class="s" x="335" y="410">Yüz kümeleri + diyalogdaki isim, hitap ve unvanlar</text>
+  <path class="a" d="M335,435 V493"/>
+
+  <rect class="box" x="70" y="495" width="530" height="100" rx="12"/>
+  <text class="t" x="335" y="536">Sahne betimleme</text>
+  <text class="s" x="335" y="570">Görsel-dil modeli; adlar görüntüde işaretli</text>
+  <path class="a" d="M335,595 V653"/>
+
+  <rect class="key" x="70" y="655" width="530" height="100" rx="12"/>
+  <text class="t" x="335" y="696">Uzunluk kontrollü sıkıştırma</text>
+  <text class="s" x="335" y="730">Hece hedefiyle boşluğa sığdırma (LLM → TURNA)</text>
+  <path class="a" d="M335,755 V813"/>
+
+  <rect class="box" x="70" y="815" width="530" height="100" rx="12"/>
+  <text class="t" x="335" y="856">Sesli betimleme</text>
+  <text class="s" x="335" y="890">Boşluğa yerleştirilen TTS sesi · görme engelliler için</text>
+  <path class="a" d="M335,915 V973"/>
+
+  <rect class="key" x="70" y="975" width="530" height="100" rx="12"/>
+  <text class="t" x="335" y="1016">Anlambilimsel rol tabanlı değerlendirme</text>
+  <text class="s" x="335" y="1050">Kim, ne yaptı, kime, nerede?</text>
+
+  <!-- SAĞ HAT: işitme engelliler -->
+  <rect class="box" x="740" y="175" width="530" height="100" rx="12"/>
+  <text class="t" x="1005" y="216">Konuşma tanıma</text>
+  <text class="s" x="1005" y="250">WhisperX: kelime zaman damgası + konuşmacı ayrımı</text>
+  <path class="a" d="M1005,275 V333"/>
+
+  <rect class="box" x="740" y="335" width="530" height="100" rx="12"/>
+  <text class="t" x="1005" y="376">Özel isim düzeltme</text>
+  <text class="s" x="1005" y="410">Karakter adları kadro listesiyle onarılır</text>
+  <path class="a" d="M1005,435 V493"/>
+
+  <rect class="box" x="740" y="495" width="530" height="100" rx="12"/>
+  <text class="t" x="1005" y="536">Ses olayı ve ton etiketleme</text>
+  <text class="s" x="1005" y="570">AudioSet etiketleyici (PANNs / AST)</text>
+  <path class="a" d="M1005,595 V813"/>
+
+  <rect class="box" x="740" y="815" width="530" height="100" rx="12"/>
+  <text class="t" x="1005" y="856">Ayrıntılı altyazı</text>
+  <text class="s" x="1005" y="890">Konuşmacı adlı, ses etiketli · işitme engelliler için</text>
+
+  <!-- Hatlar arası diyalog bağları -->
+  <path class="d" d="M740,365 H603"/>
+  <text class="l" x="671" y="355" text-anchor="middle">isimler</text>
+
+  <path class="d" d="M740,410 H712 V545 H603"/>
+  <text class="l" x="668" y="470" text-anchor="middle">diyalog</text>
+  <text class="l" x="668" y="493" text-anchor="middle">bağlamı</text>
+
+  <path class="d" d="M600,420 H628 V865 H737"/>
+  <text class="l" x="640" y="720">konuşmacı</text>
+  <text class="l" x="640" y="743">adları</text>
+
+  <!-- Açıklama -->
+  <rect x="740" y="1003" width="26" height="18" rx="4" fill="#e7eefa" stroke="#2f74d0" stroke-width="2.5"/>
+  <text class="lg" x="778" y="1018">Ana araştırma katkıları</text>
+  <path d="M740,1052 H766" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="7 5"/>
+  <text class="lg" x="778" y="1059">Hatlar arası diyalog bağları</text>
+</svg>
+</body></html>
