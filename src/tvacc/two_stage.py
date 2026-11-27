@@ -4,13 +4,12 @@ Aşama 2: LLM olay günlüğü + diyalog + boşluklardan, her boşluk için son 
 from __future__ import annotations
 
 import json
-import subprocess
 from pathlib import Path
 
-from tvacc.describe import _parse_json
 from tvacc.fit import fit
 from tvacc.gaps import count_syllables, video_duration
-from tvacc.llm import _image_part, chat
+from tvacc.llm import _image_part, chat, parse_json
+from tvacc.media import extract_frame
 
 WINDOW = 20.0  # aşama 1 pencere uzunluğu (sn)
 FPS = 1.0
@@ -57,7 +56,7 @@ def classify(log: dict, provider: str = "deepseek", model: str | None = None) ->
     lines = "\n".join(f'{i}: [{e["t"]:.1f}] {e["olay"]}' for i, e in enumerate(log["olaylar"]))
     raw = chat(provider, [{"role": "system", "content": CLASSIFY_PROMPT}, {"role": "user", "content": lines}],
                model=model, json_mode=True, max_tokens=4096)
-    cls = {int(c["i"]): int(c["s"]) for c in (_parse_json(raw) or {}).get("siniflar", []) if "i" in c and "s" in c}
+    cls = {int(c["i"]): int(c["s"]) for c in (parse_json(raw) or {}).get("siniflar", []) if "i" in c and "s" in c}
     return [cls.get(i, 4) for i in range(len(log["olaylar"]))]
 
 
@@ -97,14 +96,9 @@ def pack(sentences: list[str], max_syl: int) -> str:
 
 
 def _frames(video: str | Path, t0: float, t1: float, out_dir: Path) -> list[tuple[float, Path]]:
-    out_dir.mkdir(parents=True, exist_ok=True)
     res, t = [], t0 + 0.5 / FPS
     while t < t1:
-        p = out_dir / f"s{t:08.2f}.jpg"
-        if not p.exists():
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", str(video), "-frames:v", "1",
-                            "-vf", f"scale={FRAME_WIDTH}:-2", "-q:v", "4", str(p)], check=True)
-        res.append((t, p))
+        res.append((t, extract_frame(video, t, out_dir / f"s{t:08.2f}.jpg", FRAME_WIDTH, quality=4)))
         t += 1.0 / FPS
     return res
 
@@ -132,7 +126,7 @@ def event_log(video: str | Path, segments: list[dict], frame_dir: Path, provider
             content += [{"type": "text", "text": f"t={t:.1f}"}, _image_part(p)]
         raw = chat(provider, [{"role": "system", "content": EVENTS_PROMPT}, {"role": "user", "content": content}],
                    model=model, max_tokens=4096)
-        parsed = _parse_json(raw) or {}
+        parsed = parse_json(raw) or {}
         people.update(parsed.get("kisiler", {}))
         events += [e for e in parsed.get("olaylar", []) if isinstance(e, dict) and "t" in e]
         t0 = t1
@@ -155,7 +149,7 @@ def write_descriptions(log: dict, segments: list[dict], gaps: list[dict], provid
     user = f"Kişiler:\n{people}\n\nBoşluklar ve seçilen olaylar:\n" + "\n".join(blocks)
     raw = chat(provider, [{"role": "system", "content": WRITE_PROMPT}, {"role": "user", "content": user}],
                model=model, json_mode=True, max_tokens=4096)
-    by_id = {d.get("id"): d for d in (_parse_json(raw) or {}).get("betimlemeler", [])}
+    by_id = {d.get("id"): d for d in (parse_json(raw) or {}).get("betimlemeler", [])}
     out = []
     for g, pick in zip(gaps, plan):
         sents = [str(x) for x in (by_id.get(g["id"], {}).get("cumleler") or [])] if pick else []

@@ -1,9 +1,8 @@
 """Betimlemeyi boşluğun hece kapasitesine sığdırma tabanı (M3 tabanı): LLM + sayaçla doğrulama."""
 from __future__ import annotations
 
-from tvacc.describe import _parse_json
 from tvacc.gaps import count_syllables
-from tvacc.llm import chat
+from tvacc.llm import chat, parse_json
 
 MIN_CAPACITY = 4  # bundan az hecelik boşluğa betimleme konmaz
 
@@ -39,7 +38,7 @@ def fit(desc: str, max_syl: int, provider: str = "deepseek", model: str | None =
     text, syl = "", 0
     for attempt in range(1, max_retries + 2):
         raw = chat(provider, messages, model=model, json_mode=True)
-        text = ((_parse_json(raw) or {}).get("metin") or "").strip()
+        text = ((parse_json(raw) or {}).get("metin") or "").strip()
         syl = count_syllables(text)
         if text and syl <= max_syl:
             return {**base, "text": text, "syl": syl, "fits": True, "attempts": attempt, "skipped": None}

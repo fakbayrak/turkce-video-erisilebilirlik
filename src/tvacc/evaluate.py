@@ -2,11 +2,10 @@
 from __future__ import annotations
 
 import json
-import subprocess
 from pathlib import Path
 
-from tvacc.describe import _parse_json
-from tvacc.llm import _image_part, chat
+from tvacc.llm import _image_part, chat, parse_json
+from tvacc.media import extract_frame
 
 FRAME_WIDTH = 512
 LOOKBACK_MAX = 20.0  # betimleme, önceki betimlemeden beri olanları anlatabilir; en çok bu kadar geriye bakılır
@@ -34,7 +33,7 @@ def event_recall(events: list[dict], ads: list[dict], provider: str = "gemini", 
     raw = chat(provider, [{"role": "system", "content": RECALL_PROMPT},
                           {"role": "user", "content": f"Referans olaylar:\n{ref}\n\nBetimlemeler:\n{hyp}"}],
                model=model, json_mode=True)
-    items = (_parse_json(raw) or {}).get("olaylar", [])
+    items = (parse_json(raw) or {}).get("olaylar", [])
     weight = {"tam": 1.0, "kismi": 0.5}
     got = {i.get("id"): weight.get(i.get("durum"), 0.0) for i in items}
     score = sum(got.values()) / max(1, len(events))
@@ -46,16 +45,11 @@ def event_recall(events: list[dict], ads: list[dict], provider: str = "gemini", 
 
 
 def _frames(video: str | Path, t0: float, t1: float, out_dir: Path) -> list[tuple[float, Path]]:
-    out_dir.mkdir(parents=True, exist_ok=True)
     n = max(2, min(MAX_FRAMES, int(t1 - t0) + 1))
     res = []
     for k in range(n):
         t = t0 + (t1 - t0) * (k + 0.5) / n
-        p = out_dir / f"e{t:08.2f}.jpg"
-        if not p.exists():
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", str(video), "-frames:v", "1",
-                            "-vf", f"scale={FRAME_WIDTH}:-2", "-q:v", "4", str(p)], check=True)
-        res.append((t, p))
+        res.append((t, extract_frame(video, t, out_dir / f"e{t:08.2f}.jpg", FRAME_WIDTH, quality=4)))
     return res
 
 
@@ -72,7 +66,7 @@ def hallucination(video: str | Path, ads: list[dict], frame_dir: Path, provider:
             content += [{"type": "text", "text": f"t={t:.1f} sn"}, _image_part(p)]
         raw = chat(provider, [{"role": "system", "content": HALLUC_PROMPT}, {"role": "user", "content": content}],
                    model=model, json_mode=True)
-        claims = (_parse_json(raw) or {}).get("iddialar", [])
+        claims = (parse_json(raw) or {}).get("iddialar", [])
         results.append({"id": a["id"], "text": a["text"], "window": [round(t0, 2), round(end, 2)], "claims": claims})
         prev_end = end
     flat = [c for r in results for c in r["claims"]]

@@ -1,13 +1,11 @@
 """Taban sahne betimleme: boşluk ve öncesindeki karelerden VLM ile Türkçe sesli betimleme (M1'siz)."""
 from __future__ import annotations
 
-import json
-import re
-import subprocess
 from pathlib import Path
 
 from tvacc.gaps import count_syllables
-from tvacc.llm import chat
+from tvacc.llm import chat, parse_json
+from tvacc.media import extract_frame
 
 MIN_SHOT = 0.3  # kesimden sonraki parça bundan kısaysa kesimden önceki parça kullanılır
 LOOKBACK = 3.0  # boşluktan önce, konuşma sırasındaki tepkileri görmek için geriye bakılan süre (sn)
@@ -50,18 +48,8 @@ def frame_times(gap: dict, n_before: int = 2, n_gap: int = 2) -> list[tuple[str,
 def sample_frames(video: str | Path, gap: dict, out_dir: str | Path, n_before: int = 2, n_gap: int = 2) -> list[tuple[str, Path]]:
     """Kareleri diske çıkarır (zamana göre adlandırılır, tekrar kullanılabilir). (etiket, yol) listesi döndürür."""
     out_dir = Path(out_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    frames = []
-    for label, t in frame_times(gap, n_before, n_gap):
-        out = out_dir / f"t{t:08.2f}.jpg"
-        if not out.exists():
-            subprocess.run(
-                ["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", str(video),
-                 "-frames:v", "1", "-vf", f"scale={FRAME_WIDTH}:-2", "-q:v", "3", str(out)],
-                check=True,
-            )
-        frames.append((label, out))
-    return frames
+    return [(label, extract_frame(video, t, out_dir / f"t{t:08.2f}.jpg", FRAME_WIDTH, quality=3))
+            for label, t in frame_times(gap, n_before, n_gap)]
 
 
 def _user_prompt(gap: dict, frames: list[tuple[str, Path]], max_syl: int, context: bool) -> str:
@@ -83,17 +71,6 @@ def _user_prompt(gap: dict, frames: list[tuple[str, Path]], max_syl: int, contex
     return "\n".join(parts)
 
 
-def _parse_json(text: str) -> dict | None:
-    """Yanıttaki ilk JSON nesnesini çıkarır (kod bloğu ya da düşünme metni olsa da)."""
-    m = re.search(r"\{.*\}", text, re.S)
-    if not m:
-        return None
-    try:
-        return json.loads(m.group(0))
-    except json.JSONDecodeError:
-        return None
-
-
 def describe_gap(frames: list[tuple[str, Path]], gap: dict, provider: str, model: str | None = None,
                  context: bool = True, max_syl: int | None = None) -> dict:
     max_syl = max_syl or gap["capacity_syl_fast"]
@@ -102,7 +79,7 @@ def describe_gap(frames: list[tuple[str, Path]], gap: dict, provider: str, model
         {"role": "user", "content": _user_prompt(gap, frames, max_syl, context)},
     ]
     raw = chat(provider, messages, model=model, images=[p for _, p in frames], max_tokens=2048)
-    parsed = _parse_json(raw) or {}
+    parsed = parse_json(raw) or {}
     desc = (parsed.get("betimleme") or "").strip()
     syl = count_syllables(desc)
     return {

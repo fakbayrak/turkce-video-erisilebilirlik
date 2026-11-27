@@ -6,6 +6,7 @@ import hashlib
 import json
 import mimetypes
 import os
+import re
 import tomllib
 from pathlib import Path
 
@@ -43,6 +44,17 @@ def _image_part(path: str | Path) -> dict:
     mime = mimetypes.guess_type(path.name)[0] or "image/jpeg"
     data = base64.b64encode(path.read_bytes()).decode()
     return {"type": "image_url", "image_url": {"url": f"data:{mime};base64,{data}"}}
+
+
+def parse_json(text: str) -> dict | None:
+    """Yanıttaki ilk JSON nesnesini çıkarır (kod bloğu ya da düşünme metni olsa da)."""
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(0))
+    except json.JSONDecodeError:
+        return None
 
 
 def chat(
