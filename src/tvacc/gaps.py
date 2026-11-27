@@ -8,10 +8,10 @@ import subprocess
 from pathlib import Path
 
 VOWELS = set("aeıioöuüâîûAEIİOÖUÜÂÎÛ")
-SYL_PER_SEC = 5.0  # motor bilinmiyorsa (gaps.json'daki capacity_syl alanları)
+SYL_PER_SEC = 5.0  # motor bilinmiyorsa (gaps.json'daki capacity_syl alanları; capacity() yedek hızı)
 # Sessizlik kırpılmış ölçümler (2026-11-17, scripts/tts_compare.py); duraklamalı cümleler için temkinli
 ENGINE_SYL_PER_SEC = {"eleven": 4.6, "yazgi": 4.4, "edge": 5.8, "piper": 5.0}
-MAX_TTS_RATE = 1.2  # kapasite hesabında izin verilen hızlandırma
+MAX_TTS_RATE = 1.2  # tek kaynak: ElevenLabs hız sınırı; kapasite ve mix.voice_gaps bunu kullanır
 PAD = 0.15  # betimleme öncesi/sonrası pay (mix.LEAD + mix.TAIL)
 MAX_DESC_SYL = 30  # tek betimleme en çok bu kadar hece (uzun boşlukta monolog olmasın)
 MERGE_PAUSE = 0.3  # bundan kısa duraklamalar konuşmanın parçası sayılır
@@ -23,6 +23,11 @@ def capacity(duration: float, engine: str = "eleven", fast: bool = True) -> int:
     """Boşluğa sığacak en çok hece: motorun konuşma hızına göre, betimleme başına üst sınırla."""
     rate = ENGINE_SYL_PER_SEC.get(engine, SYL_PER_SEC) * (MAX_TTS_RATE if fast else 1.0)
     return max(0, min(MAX_DESC_SYL, int((duration - PAD) * rate)))
+
+def _capacity_fields(duration: float) -> dict:
+    """gaps.json kapasite alanları: motor bilinmiyor (SYL_PER_SEC); PAD ve MAX_DESC_SYL capacity()'den gelir."""
+    return {"capacity_syl": capacity(duration, "", fast=False), "capacity_syl_fast": capacity(duration, "", fast=True)}
+
 
 _ONES = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
 _TENS = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
@@ -118,8 +123,7 @@ def find_gaps(video: str | Path, transcript: str | Path, min_gap: float = 0.0) -
             "start": round(g_start, 3),
             "end": round(g_end, 3),
             "duration": round(d, 3),
-            "capacity_syl": int(d * SYL_PER_SEC),
-            "capacity_syl_fast": int(d * SYL_PER_SEC * 1.25),
+            **_capacity_fields(d),
             "scene_cuts": [c for c in cuts if g_start <= c <= g_end],
             "prev": {"speaker": prev.get("speaker"), "text": prev["text"].strip()} if prev else None,
             "next": {"speaker": nxt.get("speaker"), "text": nxt["text"].strip()} if nxt else None,
@@ -149,7 +153,7 @@ def split_long(gaps: list[dict], max_gap: float = MAX_GAP, min_part: float = MIN
             out.append({
                 **g,
                 "start": round(s, 3), "end": round(e, 3), "duration": round(d, 3),
-                "capacity_syl": int(d * SYL_PER_SEC), "capacity_syl_fast": int(d * SYL_PER_SEC * 1.25),
+                **_capacity_fields(d),
                 "scene_cuts": [c for c in g["scene_cuts"] if s < c < e],
                 "lookback": i == 0,
                 "part": f"{i + 1}/{len(bounds) - 1}",

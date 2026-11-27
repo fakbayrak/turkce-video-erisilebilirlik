@@ -2,14 +2,17 @@
 from __future__ import annotations
 
 import math
+import os
 import subprocess
+import tempfile
 from pathlib import Path
 
+from tvacc.gaps import MAX_TTS_RATE
 from tvacc.tts import synthesize
 
 LEAD = 0.1  # betimleme boşluk başından bu kadar sonra başlar (sn)
 TAIL = 0.05  # sonraki replikten önce bırakılan pay (sn)
-MAX_RATE = 1.25
+MAX_CMD_CHARS = 30000  # Windows CreateProcess sınırı 32767; pay bırakılır
 DUCK = 0.316  # betimleme sırasında orijinal ses çarpanı (~ -10 dB)
 
 
@@ -26,7 +29,7 @@ def voice_gaps(fit_results: list[dict], out_dir: str | Path, engine: str = "elev
         dur = synthesize(g["text"], wav, engine=engine, voice=voice, rate=rate)
         if dur > avail:
             # süre hızla ters orantılı; %5'lik adımlara yuvarla
-            rate = min(MAX_RATE, math.ceil(dur / avail * 20) / 20)
+            rate = min(MAX_TTS_RATE, math.ceil(dur / avail * 20) / 20)
             dur = synthesize(g["text"], wav, engine=engine, voice=voice, rate=rate)
         clips.append({
             "id": g["id"], "text": g["text"], "wav": str(wav), "at": round(g["start"] + LEAD, 3),
@@ -50,16 +53,27 @@ def render(video: str | Path, clips: list[dict], out_mp4: str | Path) -> None:
     inputs = "[orig]" + "".join(f"[d{i}]" for i in range(1, len(placed) + 1))
     parts.append(f"{inputs}amix=inputs={len(placed) + 1}:duration=first:normalize=0[mix]")
 
-    cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(video)]
-    for c in placed:
-        cmd += ["-i", c["wav"]]
-    cmd += [
-        "-filter_complex", ";".join(parts),
-        "-map", "0:v", "-map", "[mix]", "-map", "0:a",
-        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-        "-metadata:s:a:0", "language=tur", "-metadata:s:a:0", "title=Sesli betimlemeli",
-        "-metadata:s:a:1", "language=tur", "-metadata:s:a:1", "title=Orijinal",
-        "-disposition:a:0", "default", "-disposition:a:1", "0",
-        str(out_mp4),
-    ]
-    subprocess.run(cmd, check=True)
+    # Filtre zinciri argv'ye girmez (Windows komut satırı sınırı): geçici dosyadan okunur.
+    fd, script = tempfile.mkstemp(suffix=".txt", prefix="filter_")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(";".join(parts))
+        cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(video)]
+        for c in placed:
+            cmd += ["-i", c["wav"]]
+        cmd += [
+            "-/filter_complex", script,
+            "-map", "0:v", "-map", "[mix]", "-map", "0:a",
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+            "-metadata:s:a:0", "language=tur", "-metadata:s:a:0", "title=Sesli betimlemeli",
+            "-metadata:s:a:1", "language=tur", "-metadata:s:a:1", "title=Orijinal",
+            "-disposition:a:0", "default", "-disposition:a:1", "0",
+            str(out_mp4),
+        ]
+        length = len(subprocess.list2cmdline(cmd))
+        if length > MAX_CMD_CHARS:
+            raise ValueError(f"ffmpeg komutu {length} karakter (sınır ~{MAX_CMD_CHARS}): {len(placed)} betimleme "
+                             "çok fazla; girdi yolları kısaltılmalı ya da wav'lar tek dosyada birleştirilmeli")
+        subprocess.run(cmd, check=True)
+    finally:
+        os.unlink(script)

@@ -1,4 +1,4 @@
-"""Türkçe TTS: edge-tts (ana) ve Piper (çevrimdışı yedek). Çıktı 22.05/24 kHz mono wav; süre döner."""
+"""Türkçe TTS: ElevenLabs multilingual_v2 (ana), yazgi-tts (yerel yedek); edge-tts ve Piper ek seçenek. Çıktı 22.05/24 kHz mono wav; süre döner."""
 from __future__ import annotations
 
 import asyncio
@@ -85,21 +85,20 @@ def _eleven(text: str, out_wav: Path, voice: str, rate: float) -> None:
 
     load_dotenv(ROOT / ".env")
     speed = max(0.7, min(1.2, rate))
-    r = requests.post(
-        f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN_VOICES.get(voice, voice)}",
-        params={"output_format": "pcm_24000"},
-        headers={"xi-api-key": os.environ["ELEVENLAB_API_KEY"]},
-        json={"text": text, "model_id": ELEVEN_MODEL, "language_code": "tr", "voice_settings": {"speed": speed}},
-        timeout=120,
-    )
-    if r.status_code == 400 and "language_code" in r.text:
-        r = requests.post(
+    body = {"text": text, "model_id": ELEVEN_MODEL, "voice_settings": {"speed": speed}}
+
+    def _post(json_body: dict):
+        return requests.post(
             f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN_VOICES.get(voice, voice)}",
             params={"output_format": "pcm_24000"},
             headers={"xi-api-key": os.environ["ELEVENLAB_API_KEY"]},
-            json={"text": text, "model_id": ELEVEN_MODEL, "voice_settings": {"speed": speed}},
+            json=json_body,
             timeout=120,
         )
+
+    r = _post({**body, "language_code": "tr"})
+    if r.status_code == 400 and "language_code" in r.text:
+        r = _post(body)
     r.raise_for_status()
     with tempfile.TemporaryDirectory() as tmp:
         raw = Path(tmp) / "raw.wav"

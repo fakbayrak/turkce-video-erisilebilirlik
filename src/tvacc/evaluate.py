@@ -35,7 +35,15 @@ def event_recall(events: list[dict], ads: list[dict], provider: str = "gemini", 
                model=model, json_mode=True)
     items = (parse_json(raw) or {}).get("olaylar", [])
     weight = {"tam": 1.0, "kismi": 0.5}
-    got = {i.get("id"): weight.get(i.get("durum"), 0.0) for i in items}
+    def norm(x) -> str:  # hakem "e1", " E1" ya da 1/"1" döndürebilir
+        return str(x).strip().upper()
+
+    valid = {norm(e["id"]): e["id"] for e in events}
+    got: dict = {}
+    for i in items:  # yalnız referans kimlikleri; tekrarda en yüksek ağırlık
+        if isinstance(i, dict) and norm(i.get("id")) in valid:
+            k = valid[norm(i.get("id"))]
+            got[k] = max(got.get(k, 0.0), weight.get(i.get("durum"), 0.0))
     score = sum(got.values()) / max(1, len(events))
     high = [e["id"] for e in events if e.get("importance") == "yuksek"]
     res = {"score": round(score, 3), "items": items}

@@ -107,7 +107,7 @@ def chat(
                 raise
             time.sleep(20 * (attempt + 1))
     text = resp.choices[0].message.content or ""
-    if use_cache:
+    if use_cache and text.strip():  # boş yanıt önbelleğe yazılmaz
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         cache_file.write_text(
             json.dumps({"provider": provider, "model": model, "text": text}, ensure_ascii=False), encoding="utf-8"
