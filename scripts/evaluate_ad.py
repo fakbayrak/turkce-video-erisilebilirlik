@@ -43,7 +43,7 @@ if ref.exists():
 if not args.no_halluc:
     h = hallucination(args.video, ads, Path("data/interim/frames") / clip, args.judge, args.judge_model)
     report["hallucination"] = h
-    print(f"Halüsinasyon: kesinlik {h['precision']:.2f} (destek {h['supported']}, çelişen {h['contradicted']}, belirsiz {h['unverifiable']})")
+    print(f"Halüsinasyon: kesinlik {h['precision']:.2f} (destek {h['supported']}, çelişen {h['contradicted']}, belirsiz {h['unverifiable']}, hakemsiz {h.get('failed', 0)})")
     for r in h["items"]:
         for c in r["claims"]:
             if c.get("durum") == "celisiyor":

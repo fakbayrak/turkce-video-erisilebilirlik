@@ -32,6 +32,10 @@ Betimlemeyi tek tek iddialara ayır (kişi, özellik, eylem, nesne, yer) ve her 
 Yanıtı yalnız JSON ver: {"iddialar": [{"iddia": "...", "durum": "destekleniyor|celisiyor|dogrulanamaz", "aciklama": "kısa"}]}"""
 
 
+CLAUDE_MODEL = "sonnet"
+CLAUDE_TIMEOUT = 300  # sn; tek ızgara çağrısı ~9 sn sürüyor
+
+
 def _claude(prompt_text: str, image_path: Path | None = None) -> str:
     """Claude Code başsız modu (abonelik, sonnet). Önbellekli; boş/ayrıştırılamayan yanıt yazılmaz, bir kez yeniden denenir."""
     h = hashlib.sha256(prompt_text.encode("utf-8"))
@@ -41,11 +45,18 @@ def _claude(prompt_text: str, image_path: Path | None = None) -> str:
     cache = CACHE_DIR / f"claude_{h.hexdigest()}.json"
     if cache.exists():
         return json.loads(cache.read_text(encoding="utf-8"))["result"]
-    exe = shutil.which("claude") or "claude"
-    cmd = [exe, "-p", "--output-format", "json", "--model", "sonnet", "--allowedTools", "Read"]
+    exe = shutil.which("claude")
+    if not exe:
+        raise RuntimeError("claude komutu bulunamadı (Claude Code kurulu ve PATH'te olmalı)")
+    cmd = [exe, "-p", "--output-format", "json", "--model", CLAUDE_MODEL, "--allowedTools", "Read"]
+    why = ""
     for _ in range(2):
-        p = subprocess.run(cmd, input=prompt_text, capture_output=True, text=True, encoding="utf-8",
-                           timeout=300, cwd=Path(image_path).parent if image_path else None)
+        try:
+            p = subprocess.run(cmd, input=prompt_text, capture_output=True, text=True, encoding="utf-8",
+                               timeout=CLAUDE_TIMEOUT, cwd=Path(image_path).parent if image_path else None)
+        except subprocess.TimeoutExpired:
+            why = f"zaman aşımı ({CLAUDE_TIMEOUT} sn)"
+            continue
         try:
             result = json.loads(p.stdout).get("result") or ""
         except ValueError:
@@ -54,6 +65,9 @@ def _claude(prompt_text: str, image_path: Path | None = None) -> str:
             cache.parent.mkdir(parents=True, exist_ok=True)
             cache.write_text(json.dumps({"result": result}, ensure_ascii=False), encoding="utf-8")
             return result
+        why = (result or p.stderr or p.stdout or f"çıkış {p.returncode}").strip()[:200]
+    # sessizce boş dönmek puanı bozar (iddiasız betimleme): neden yazılır, çağıran boş yanıtı ayrı sayar
+    print(f"UYARI: claude hakemi yanıt vermedi: {why}")
     return ""
 
 
@@ -140,7 +154,7 @@ def hallucination(video: str | Path, ads: list[dict], frame_dir: Path, provider:
     sup = sum(c.get("durum") == "destekleniyor" for c in flat)
     con = sum(c.get("durum") == "celisiyor" for c in flat)
     return {"precision": round(sup / max(1, sup + con), 3), "supported": sup, "contradicted": con,
-            "unverifiable": len(flat) - sup - con, "items": results}
+            "unverifiable": len(flat) - sup - con, "failed": sum(not r["claims"] for r in results), "items": results}
 
 
 def overlap(ads: list[dict], vad: list[list[float]]) -> list[dict]:
