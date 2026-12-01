@@ -66,7 +66,17 @@ def parse_json(text: str) -> dict | None:
     try:
         return json.loads(m.group(0))
     except json.JSONDecodeError:
-        return None
+        pass
+    # nesneden sonra açıklama ya da ikinci bir nesne varsa: ilk çözülebilen nesne
+    dec = json.JSONDecoder()
+    for i in (k for k, ch in enumerate(text) if ch == "{"):
+        try:
+            obj, _ = dec.raw_decode(text, i)
+            if isinstance(obj, dict):
+                return obj
+        except json.JSONDecodeError:
+            continue
+    return None
 
 
 def chat(
@@ -117,7 +127,8 @@ def chat(
                 raise
             time.sleep(20 * (attempt + 1))
     text = resp.choices[0].message.content or ""
-    if use_cache and text.strip():  # boş yanıt önbelleğe yazılmaz
+    # boş ya da sınıra takılıp yarım kalmış yanıt önbelleğe yazılmaz
+    if use_cache and text.strip() and getattr(resp.choices[0], "finish_reason", None) != "length":
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         cache_file.write_text(
             json.dumps({"provider": provider, "model": model, "text": text}, ensure_ascii=False), encoding="utf-8"

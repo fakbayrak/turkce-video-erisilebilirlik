@@ -168,8 +168,11 @@ def write_descriptions(log: dict, segments: list[dict], gaps: list[dict], provid
         blocks.append(f'id={g["id"]} ({g["start"]:.1f}-{g["end"]:.1f} sn, hedef en çok {target_syl(g["max_syl"])} hece):\n{lines}')
     user = f"Kişiler:\n{people}\n\nBoşluklar ve olaylar:\n" + "\n".join(blocks)
     raw = chat(provider, [{"role": "system", "content": WRITE_PROMPT}, {"role": "user", "content": user}],
-               model=model, json_mode=True, max_tokens=4096)
-    by_id = {d.get("id"): d for d in (parse_json(raw) or {}).get("betimlemeler", [])}
+               model=model, json_mode=True, max_tokens=16384)  # düşünen modellerde düşünme de sınıra sayılır
+    parsed = parse_json(raw)
+    if parsed is None:
+        print(f"UYARI: {provider} yazarının yanıtı okunamadı; tüm boşluklar boş kalacak")
+    by_id = {d.get("id"): d for d in (parsed or {}).get("betimlemeler", [])}
     out, seen = [], set()
     for g, pick in zip(gaps, plan):
         desc = str(by_id.get(g["id"], {}).get("metin") or "").strip() if pick else ""

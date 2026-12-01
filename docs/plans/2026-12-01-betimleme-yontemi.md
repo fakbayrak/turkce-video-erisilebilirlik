@@ -19,3 +19,9 @@ Kök nedenler (`src/tvacc/two_stage.py`): seçim önem sınıfına göre sıral�
 - Halüsinasyon hakemi Claude Code: betimleme başına kare ızgarası (boşluk sonuna kadar), puanlar JSON'a kaydedilir. Qwen iddiaların %85'ine "belirsiz" dedi; OpenAI'da kredi yok; Gemini üretici olduğundan hakem olamaz.
 - Hakem penceresi boşluğun sonunda kapanır (betimleme boşluk başında okunur ama boşluk sonuna kadar olanı anlatır).
 - Aşama 1, GCP kredisi için Vertex AI üzerinden (`--vlm vertex`, gcloud ADC belirteci).
+
+## Ek 3 (2026-12-02, onaylı): yazar seçimi
+- Aşama 2 yazarı DeepSeek (`deepseek-chat`) kalır; hakem Claude Code (Sonnet). Aynı olay günlüğüyle yerdekiler + Sivas, Claude sadakat hakemi + Sivas olay yakalama.
+- DeepSeek 4 çalıştırma: Sivas olay yakalama 0,55–0,70 (ort. 0,64); kritik sahne (bıçak, polis) dördünde de doğru.
+- Diğerleri tek çalıştırma, Sivas olay yakalama: Gemini 3.1 Pro 0,60 (daha çok boş boşluk, pahalı), Claude 0,55 (anlam hatası), Qwen 0,50 (en çok kritik kayıp), GLM-5.2 0,55 (rol karışıklığı, bıçak yok), Kimi-K3 0,50 (boş boşluk, kaçış yok), DeepSeek-V4-Pro 0,50 (metne K1/K13 kimlikleri sızıyor).
+- GLM-5.3 kullanılamaz: düşünme kapatılamıyor, 16k sınırında yanıt kesiliyor. GLM/Kimi/DeepSeek-V4 DashScope (Qwen anahtarı) üzerinden erişilebilir.
