@@ -1,5 +1,5 @@
 """Betimlemeli çıktının ölçümü. Kullanım (proje kökünden):
-python scripts/evaluate_ad.py VIDEO data/processed/<klip>.ad.<etiket>.json [--judge gemini] [--judge-model M]
+python scripts/evaluate_ad.py VIDEO data/processed/<klip>.ad.<etiket>.json [--judge qwen] [--judge-model M]
 Referans: data/annotations/<klip>.events.json; VAD: data/interim/<klip>.vad.json."""
 import argparse
 import json
@@ -10,7 +10,7 @@ from tvacc.evaluate import event_recall, hallucination, load_ads, overlap
 ap = argparse.ArgumentParser()
 ap.add_argument("video")
 ap.add_argument("ads")
-ap.add_argument("--judge", default="gemini")
+ap.add_argument("--judge", default="qwen")  # üretici (Gemini) hakem olamaz
 ap.add_argument("--judge-model")
 ap.add_argument("--ref", help="referans olay dosyası (varsayılan data/annotations/<klip>.events.json)")
 ap.add_argument("--no-halluc", action="store_true", help="halüsinasyon ölçümünü atla (kota)")

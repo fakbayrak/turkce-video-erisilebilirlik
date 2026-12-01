@@ -27,7 +27,7 @@ Betimlemeyi tek tek iddialara ayır (kişi, özellik, eylem, nesne, yer) ve her 
 Yanıtı yalnız JSON ver: {"iddialar": [{"iddia": "...", "durum": "destekleniyor|celisiyor|dogrulanamaz", "aciklama": "kısa"}]}"""
 
 
-def event_recall(events: list[dict], ads: list[dict], provider: str = "gemini", model: str | None = None) -> dict:
+def event_recall(events: list[dict], ads: list[dict], provider: str = "qwen", model: str | None = None) -> dict:
     ref = "\n".join(f'{e["id"]}' + (f' [t={e["t"]:.0f} sn]' if "t" in e else "") + f': {e["text"]}' for e in events)
     hyp = "\n".join(f'{a["id"]} [t={a["at"]:.1f} sn]: {a["text"]}' for a in ads)
     raw = chat(provider, [{"role": "system", "content": RECALL_PROMPT},
@@ -61,7 +61,7 @@ def _frames(video: str | Path, t0: float, t1: float, out_dir: Path) -> list[tupl
     return res
 
 
-def hallucination(video: str | Path, ads: list[dict], frame_dir: Path, provider: str = "gemini",
+def hallucination(video: str | Path, ads: list[dict], frame_dir: Path, provider: str = "qwen",
                   model: str | None = None) -> dict:
     results, prev_end = [], 0.0
     for a in ads:
