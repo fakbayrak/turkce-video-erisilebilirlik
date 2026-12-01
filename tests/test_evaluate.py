@@ -8,7 +8,22 @@ ADS = [{"id": "A1", "at": 1.0, "text": "x"}]
 
 def _run(monkeypatch, olaylar):
     monkeypatch.setattr(evaluate, "chat", lambda *a, **k: json.dumps({"olaylar": olaylar}))
-    return evaluate.event_recall(EVENTS, ADS)
+    return evaluate.event_recall(EVENTS, ADS, "qwen")
+
+
+def test_claude_cache_and_parse(monkeypatch, tmp_path):
+    monkeypatch.setattr(evaluate, "CACHE_DIR", tmp_path)
+    calls = []
+
+    def fake(cmd, **k):
+        calls.append(1)
+        out = json.dumps({"result": "```json\n" + json.dumps({"olaylar": [{"id": "E1", "durum": "tam"}]}) + "\n```"})
+        return type("P", (), {"stdout": out})()
+
+    monkeypatch.setattr(evaluate.subprocess, "run", fake)
+    r = evaluate.event_recall(EVENTS, ADS)
+    r2 = evaluate.event_recall(EVENTS, ADS)
+    assert r["score"] == 0.5 and r2 == r and len(calls) == 1
 
 
 def test_normal(monkeypatch):

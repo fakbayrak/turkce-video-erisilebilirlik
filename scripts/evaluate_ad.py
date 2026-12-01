@@ -10,7 +10,7 @@ from tvacc.evaluate import event_recall, hallucination, load_ads, overlap
 ap = argparse.ArgumentParser()
 ap.add_argument("video")
 ap.add_argument("ads")
-ap.add_argument("--judge", default="qwen")  # üretici (Gemini) hakem olamaz
+ap.add_argument("--judge", default="claude")  # claude = Claude Code başsız modu (sonnet); üretici (Gemini) hakem olamaz
 ap.add_argument("--judge-model")
 ap.add_argument("--ref", help="referans olay dosyası (varsayılan data/annotations/<klip>.events.json)")
 ap.add_argument("--no-halluc", action="store_true", help="halüsinasyon ölçümünü atla (kota)")
@@ -27,7 +27,7 @@ if desc.exists():
     times = {g["id"]: g.get("olay_zamanlari") for g in json.loads(desc.read_text(encoding="utf-8"))["gaps"]}
     for a in ads:
         a["event_times"] = times.get(a["id"]) or []
-report = {"clip": clip, "system": ads_path.stem.split(".ad.")[1], "judge": args.judge,
+report = {"clip": clip, "system": ads_path.stem.split(".ad.")[1], "judge": "claude-sonnet" if args.judge == "claude" else args.judge,
           "placed": len(ads), "total": len(all_clips)}
 
 ref = Path(args.ref) if args.ref else Path("data/annotations") / f"{clip}.events.json"

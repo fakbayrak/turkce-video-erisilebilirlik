@@ -1,10 +1,15 @@
 """Betimleme değerlendirmesi: referans olay yakalama (LLM hakem) ve halüsinasyon (VLM hakem, karelerle)."""
 from __future__ import annotations
 
+import hashlib
 import json
+import shutil
+import subprocess
 from pathlib import Path
 
-from tvacc.llm import _image_part, chat, parse_json
+from PIL import Image, ImageDraw
+
+from tvacc.llm import CACHE_DIR, _image_part, chat, parse_json
 from tvacc.media import extract_frame
 
 FRAME_WIDTH = 512
@@ -27,12 +32,58 @@ Betimlemeyi tek tek iddialara ayır (kişi, özellik, eylem, nesne, yer) ve her 
 Yanıtı yalnız JSON ver: {"iddialar": [{"iddia": "...", "durum": "destekleniyor|celisiyor|dogrulanamaz", "aciklama": "kısa"}]}"""
 
 
-def event_recall(events: list[dict], ads: list[dict], provider: str = "qwen", model: str | None = None) -> dict:
+def _claude(prompt_text: str, image_path: Path | None = None) -> str:
+    """Claude Code başsız modu (abonelik, sonnet). Önbellekli; boş/ayrıştırılamayan yanıt yazılmaz, bir kez yeniden denenir."""
+    h = hashlib.sha256(prompt_text.encode("utf-8"))
+    if image_path:
+        h.update(hashlib.sha256(Path(image_path).read_bytes()).digest())
+    h.update(b"claude-sonnet")
+    cache = CACHE_DIR / f"claude_{h.hexdigest()}.json"
+    if cache.exists():
+        return json.loads(cache.read_text(encoding="utf-8"))["result"]
+    exe = shutil.which("claude") or "claude"
+    cmd = [exe, "-p", "--output-format", "json", "--model", "sonnet", "--allowedTools", "Read"]
+    for _ in range(2):
+        p = subprocess.run(cmd, input=prompt_text, capture_output=True, text=True, encoding="utf-8",
+                           timeout=300, cwd=Path(image_path).parent if image_path else None)
+        try:
+            result = json.loads(p.stdout).get("result") or ""
+        except ValueError:
+            result = ""
+        if parse_json(result):
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            cache.write_text(json.dumps({"result": result}, ensure_ascii=False), encoding="utf-8")
+            return result
+    return ""
+
+
+def _grid(frames: list[tuple[float, Path]], out: Path, cols: int = 4, w: int = 320) -> Path:
+    """Kareleri zaman damgalı tek ızgara JPEG'inde birleştirir."""
+    tiles = []
+    for t, p in frames:
+        im = Image.open(p).convert("RGB")
+        im = im.resize((w, round(im.height * w / im.width)))
+        ImageDraw.Draw(im).text((4, 4), f"t={t:.1f}", fill="yellow", stroke_width=2, stroke_fill="black")
+        tiles.append(im)
+    h = max(i.height for i in tiles)
+    rows = -(-len(tiles) // cols)
+    g = Image.new("RGB", (cols * w, rows * h))
+    for k, im in enumerate(tiles):
+        g.paste(im, ((k % cols) * w, (k // cols) * h))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    g.save(out, quality=88)
+    return out
+
+
+def event_recall(events: list[dict], ads: list[dict], provider: str = "claude", model: str | None = None) -> dict:
     ref = "\n".join(f'{e["id"]}' + (f' [t={e["t"]:.0f} sn]' if "t" in e else "") + f': {e["text"]}' for e in events)
     hyp = "\n".join(f'{a["id"]} [t={a["at"]:.1f} sn]: {a["text"]}' for a in ads)
-    raw = chat(provider, [{"role": "system", "content": RECALL_PROMPT},
-                          {"role": "user", "content": f"Referans olaylar:\n{ref}\n\nBetimlemeler:\n{hyp}"}],
-               model=model, json_mode=True)
+    body = f"Referans olaylar:\n{ref}\n\nBetimlemeler:\n{hyp}"
+    if provider == "claude":
+        raw = _claude(f"{RECALL_PROMPT}\n\n{body}")
+    else:
+        raw = chat(provider, [{"role": "system", "content": RECALL_PROMPT}, {"role": "user", "content": body}],
+                   model=model, json_mode=True)
     items = (parse_json(raw) or {}).get("olaylar", [])
     weight = {"tam": 1.0, "kismi": 0.5}
     def norm(x) -> str:  # hakem "e1", " E1" ya da 1/"1" döndürebilir
@@ -61,7 +112,7 @@ def _frames(video: str | Path, t0: float, t1: float, out_dir: Path) -> list[tupl
     return res
 
 
-def hallucination(video: str | Path, ads: list[dict], frame_dir: Path, provider: str = "qwen",
+def hallucination(video: str | Path, ads: list[dict], frame_dir: Path, provider: str = "claude",
                   model: str | None = None) -> dict:
     results, prev_end = [], 0.0
     for a in ads:
@@ -70,11 +121,18 @@ def hallucination(video: str | Path, ads: list[dict], frame_dir: Path, provider:
         t0 = max(prev_end, a["at"] - LOOKBACK_MAX)
         if a.get("event_times"):  # iki aşamalı hat: betimlenen olay daha önce olmuş olabilir (devreden olay)
             t0 = min(t0, max(0.0, min(a["event_times"]) - 1.0))
-        content = [{"type": "text", "text": f'Betimleme: "{a["text"]}"\nKareler ({t0:.1f}-{end:.1f} sn):'}]
-        for t, p in _frames(video, t0, end, frame_dir):
-            content += [{"type": "text", "text": f"t={t:.1f} sn"}, _image_part(p)]
-        raw = chat(provider, [{"role": "system", "content": HALLUC_PROMPT}, {"role": "user", "content": content}],
-                   model=model, json_mode=True)
+        frames = _frames(video, t0, end, frame_dir)
+        if provider == "claude":
+            grid = _grid(frames, frame_dir / f"judge_{a['id']}_{t0:.1f}_{end:.1f}.jpg").resolve()
+            raw = _claude(f'{HALLUC_PROMPT}\n\nBetimleme: "{a["text"]}"\nKareler ({t0:.1f}-{end:.1f} sn) zaman '
+                          f'damgalı ızgara olarak tek dosyada, her karenin sol üstünde t değeri yazıyor. '
+                          f'Bu dosyayı Read ile aç: {grid}', grid)
+        else:
+            content = [{"type": "text", "text": f'Betimleme: "{a["text"]}"\nKareler ({t0:.1f}-{end:.1f} sn):'}]
+            for t, p in frames:
+                content += [{"type": "text", "text": f"t={t:.1f} sn"}, _image_part(p)]
+            raw = chat(provider, [{"role": "system", "content": HALLUC_PROMPT}, {"role": "user", "content": content}],
+                       model=model, json_mode=True)
         claims = (parse_json(raw) or {}).get("iddialar", [])
         results.append({"id": a["id"], "text": a["text"], "window": [round(t0, 2), round(end, 2)], "claims": claims})
         prev_end = end
