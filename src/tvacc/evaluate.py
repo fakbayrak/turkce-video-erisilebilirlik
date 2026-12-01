@@ -65,7 +65,8 @@ def hallucination(video: str | Path, ads: list[dict], frame_dir: Path, provider:
                   model: str | None = None) -> dict:
     results, prev_end = [], 0.0
     for a in ads:
-        end = a["at"] + a["duration"]
+        # betimleme boşluğun başında okunur ama boşluğun sonuna kadar olanı anlatabilir: pencere boşluk sonunda kapanır
+        end = a["at"] + max(a["duration"], a.get("available", 0.0))
         t0 = max(prev_end, a["at"] - LOOKBACK_MAX)
         if a.get("event_times"):  # iki aşamalı hat: betimlenen olay daha önce olmuş olabilir (devreden olay)
             t0 = min(t0, max(0.0, min(a["event_times"]) - 1.0))

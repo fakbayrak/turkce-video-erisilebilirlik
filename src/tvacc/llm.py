@@ -1,4 +1,4 @@
-"""OpenAI uyumlu tek istemci katmanı (OpenAI, Qwen, GLM, DeepSeek) + disk önbelleği."""
+"""OpenAI uyumlu tek istemci katmanı (OpenAI, Qwen, GLM, DeepSeek, Gemini, Vertex) + disk önbelleği."""
 from __future__ import annotations
 
 import base64
@@ -7,6 +7,9 @@ import json
 import mimetypes
 import os
 import re
+import shutil
+import subprocess
+import time
 import tomllib
 from pathlib import Path
 
@@ -21,6 +24,7 @@ load_dotenv(ROOT / ".env")
 CACHE_DIR = ROOT / "data" / "interim" / "llm_cache"
 _CONFIG = tomllib.loads((ROOT / "configs" / "models.toml").read_text(encoding="utf-8"))["providers"]
 _clients: dict[str, OpenAI] = {}
+_token_time: dict[str, float] = {}
 
 
 def default_model(provider: str, vision: bool = False) -> str:
@@ -30,8 +34,16 @@ def default_model(provider: str, vision: bool = False) -> str:
 def _client(provider: str) -> OpenAI:
     if provider not in _CONFIG:
         raise ValueError(f"Bilinmeyen sağlayıcı: {provider}. Seçenekler: {list(_CONFIG)}")
+    cfg = _CONFIG[provider]
+    if cfg.get("auth") == "gcloud":  # Vertex AI: API anahtarı yok, saatlik OAuth belirteci; 50 dk'da bir yenilenir
+        if provider not in _clients or time.time() - _token_time.get(provider, 0) > 3000:
+            gcloud = shutil.which("gcloud") or str(Path(os.environ["LOCALAPPDATA"]) / "Google/Cloud SDK/google-cloud-sdk/bin/gcloud.cmd")
+            token = subprocess.run([gcloud, "auth", "application-default", "print-access-token"],
+                                   capture_output=True, text=True, check=True).stdout.strip()
+            _clients[provider] = OpenAI(api_key=token, base_url=cfg["base_url"], max_retries=3, timeout=300)
+            _token_time[provider] = time.time()
+        return _clients[provider]
     if provider not in _clients:
-        cfg = _CONFIG[provider]
         key = os.getenv(cfg["key_env"])
         if not key:
             raise RuntimeError(f"{cfg['key_env']} .env içinde boş.")
@@ -93,8 +105,6 @@ def chat(
     cache_file = CACHE_DIR / f"{key}.json"
     if use_cache and cache_file.exists():
         return json.loads(cache_file.read_text(encoding="utf-8"))["text"]
-
-    import time
 
     from openai import RateLimitError
 

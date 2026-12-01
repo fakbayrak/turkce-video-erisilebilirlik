@@ -14,3 +14,8 @@ Kök nedenler (`src/tvacc/two_stage.py`): seçim önem sınıfına göre sıral�
 - Aşama 1 (olay günlüğü) varsayılanı `gemini-3.1-pro-preview` (`models.toml` gemini.vision_model; `--vlm gemini`).
 - Hakem varsayılanı Qwen (`--judge qwen`: olay yakalama `qwen-plus`, halüsinasyon `qwen3-vl-plus`); üretici model hakem olamaz.
 - Aşama 1 `max_tokens=16384` + bozuk yanıtta bir yeniden deneme (düşünme token'ları sınıra sayılıyor).
+
+## Ek 2 (2026-12-01, onaylı): hakem ve Vertex
+- Halüsinasyon hakemi Claude Code: betimleme başına kare ızgarası (boşluk sonuna kadar), puanlar JSON'a kaydedilir. Qwen iddiaların %85'ine "belirsiz" dedi; OpenAI'da kredi yok; Gemini üretici olduğundan hakem olamaz.
+- Hakem penceresi boşluğun sonunda kapanır (betimleme boşluk başında okunur ama boşluk sonuna kadar olanı anlatır).
+- Aşama 1, GCP kredisi için Vertex AI üzerinden (`--vlm vertex`, gcloud ADC belirteci).

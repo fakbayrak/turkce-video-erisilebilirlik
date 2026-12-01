@@ -1,5 +1,5 @@
 """İki aşamalı betimleme. Kullanım (proje kökünden, göreli yollarla):
-python scripts/describe_two_stage.py VIDEO data/interim/<klip>.gaps.json [--vlm gemini] [--vlm-model M] [--writer deepseek] [--engine eleven]
+python scripts/describe_two_stage.py VIDEO data/interim/<klip>.gaps.json [--vlm vertex] [--vlm-model M] [--writer deepseek] [--engine eleven]
 Çıktı fit_descriptions.py ile uyumlu: data/interim/<klip>.desc.2a-<vlm_model>.json (+ olay günlüğü .events.<vlm_model>.json)"""
 import argparse
 import json
@@ -13,7 +13,7 @@ from tvacc.two_stage import event_log, write_descriptions
 ap = argparse.ArgumentParser()
 ap.add_argument("video")
 ap.add_argument("gaps")
-ap.add_argument("--vlm", default="gemini")
+ap.add_argument("--vlm", default="vertex")
 ap.add_argument("--vlm-model")
 ap.add_argument("--writer", default="deepseek")
 ap.add_argument("--writer-model")

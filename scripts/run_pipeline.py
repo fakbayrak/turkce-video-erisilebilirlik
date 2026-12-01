@@ -1,5 +1,5 @@
 """Uçtan uca hat: video -> betimlemeli ses + altyazılı MP4. Kullanım (proje kökünden, göreli yolla):
-python scripts/run_pipeline.py data/raw/<klip>.mp4 [--force] [--vlm gemini] [--writer deepseek] [--fitter deepseek] [--engine eleven]
+python scripts/run_pipeline.py data/raw/<klip>.mp4 [--force] [--vlm vertex] [--writer deepseek] [--fitter deepseek] [--engine eleven]
 
 Mevcut betikleri sırayla çağırır; çıktısı olan adımı atlar (--force hepsini yeniden çalıştırır).
 Çıktı: data/processed/<klip>.final.mp4 (betimleme sesi + kapatılabilir Türkçe altyazı izi)."""
@@ -15,7 +15,7 @@ from tvacc.llm import default_model
 ap = argparse.ArgumentParser()
 ap.add_argument("video")
 ap.add_argument("--force", action="store_true")
-ap.add_argument("--vlm", default="gemini")
+ap.add_argument("--vlm", default="vertex")
 ap.add_argument("--writer", default="deepseek")
 ap.add_argument("--fitter", default="deepseek")
 ap.add_argument("--engine", default="eleven")
