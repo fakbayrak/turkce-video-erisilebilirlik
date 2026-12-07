@@ -1,5 +1,5 @@
 """Uçtan uca hat: video -> betimlemeli ses + altyazılı MP4. Kullanım (proje kökünden, göreli yolla):
-python scripts/run_pipeline.py data/raw/<klip>.mp4 [--force] [--vlm vertex] [--writer deepseek] [--fitter deepseek] [--engine eleven]
+python scripts/run_pipeline.py data/raw/<klip>.mp4 [--force] [--vlm vertex] [--stage1 video|frames] [--writer vertex] [--fitter deepseek] [--engine eleven]
 
 Mevcut betikleri sırayla çağırır; çıktısı olan adımı atlar (--force hepsini yeniden çalıştırır).
 Çıktı: data/processed/<klip>.final.mp4 (betimleme sesi + kapatılabilir Türkçe altyazı izi)."""
@@ -11,14 +11,18 @@ import time
 from pathlib import Path
 
 from tvacc.llm import default_model
+from tvacc.two_stage import stage1_tag
 
 ap = argparse.ArgumentParser()
 ap.add_argument("video")
 ap.add_argument("--force", action="store_true")
 ap.add_argument("--vlm", default="vertex")
-ap.add_argument("--writer", default="deepseek")
+ap.add_argument("--stage1", choices=["video", "frames"], default="video")
+ap.add_argument("--sparse", action="store_true", help="video günlüğü: seyrek istem (varsayılan sık)")
+ap.add_argument("--writer", default="vertex")
 ap.add_argument("--fitter", default="deepseek")
 ap.add_argument("--engine", default="eleven")
+ap.add_argument("--until", help="bu adıma kadar çalış (dahil), sonrasını atla; örn. fit = render öncesi")
 ap.add_argument("--min-speakers", type=int)
 args = ap.parse_args()
 
@@ -34,7 +38,7 @@ transcript = interim / f"{clip}.json"
 wav = interim / f"{clip}.wav"
 sounds = interim / f"{clip}.sounds.json"
 gaps = interim / f"{clip}.gaps.json"
-vlm_tag = f"2a-{safe(default_model(args.vlm, vision=True))}"
+vlm_tag = stage1_tag(args.stage1, args.vlm, dense=not args.sparse)
 desc = interim / f"{clip}.desc.{vlm_tag}.json"
 fit_model = safe(default_model(args.fitter))
 fit = interim / f"{clip}.fit.{vlm_tag}.{fit_model}.json"
@@ -49,7 +53,7 @@ steps = [
     ("detect_sounds", sounds, py + ["scripts/detect_sounds.py", str(wav)]),
     ("find_gaps", gaps, py + ["scripts/find_gaps.py", str(video), str(transcript)]),
     ("describe", desc, py + ["scripts/describe_two_stage.py", str(video), str(gaps),
-                             "--vlm", args.vlm, "--writer", args.writer, "--engine", args.engine]),
+                             "--stage1", args.stage1, *(["--sparse"] if args.sparse else []), "--vlm", args.vlm, "--writer", args.writer, "--engine", args.engine]),
     ("fit", fit, py + ["scripts/fit_descriptions.py", str(desc), "--provider", args.fitter]),
     ("render", ad_mp4, py + ["scripts/render_ad.py", str(video), str(fit), "--engine", args.engine]),
     ("srt", srt, py + ["scripts/make_srt.py", str(transcript), "--sounds", str(sounds), "--out", str(srt)]),
@@ -61,6 +65,8 @@ steps = [
 timings = []
 dirty = args.force
 for name, out, cmd in steps:
+    if args.until and name not in [n for n, _, _ in steps[: [n for n, _, _ in steps].index(args.until) + 1]]:
+        break
     # Bir adım yeniden çalıştıysa sonrakiler de eski girdiyle kalmasın diye yeniden çalışır.
     if out.exists() and not dirty:
         print(f"[{name}] atlandı, mevcut: {out}")

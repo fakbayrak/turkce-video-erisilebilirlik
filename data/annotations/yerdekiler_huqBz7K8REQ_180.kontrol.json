@@ -1,0 +1,16 @@
+{
+  "kaynak": "Kullanıcı geri bildirimi 2026-12-07, video: data/processed/yerdekiler_huqBz7K8REQ_180.final.mp4 (2a-gemini-3.1-pro-preview + deepseek-chat)",
+  "maddeler": [
+    {"id": 1, "t": 7, "asama": "yazar", "hata": "Çömelen adam ile ekmeği direğe asan farklı kişiler; tek kişi gibi anlatılmış.", "beklenen": "Çömelen adam ve poşeti asan başka biri ayrı anlatılır."},
+    {"id": 2, "t": 25, "asama": "yazar/baglam", "hata": "'Adam ekmeği çocuğa uzatıyor' zayıf; çocuk 'Baba!' diye seslenmiş.", "beklenen": "Babası ekmek poşetini oğluna veriyor."},
+    {"id": 3, "t": 61, "asama": "gorsel+yazar", "hata": "Ekmeği bölme iki kez anlatılmış; çocuk yemeğini kendi yiyor (adam yedirmiyor); baba-oğul denmemiş.", "beklenen": "Bölme bir kez; çocuk kendi yiyor; baba ve oğlu diye anılır."},
+    {"id": 4, "t": 71, "asama": "gorsel", "hata": "Kız çocuklara bakıp gitmiyor, simit arabasındaki simitlere bakıyor.", "beklenen": "Kız simit arabasındaki simitlere bakıp gidiyor."},
+    {"id": 5, "t": 90, "asama": "yazar", "hata": "Erkek çocuğun simidi adama değil kıza verdiği anlatılamamış.", "beklenen": "Çocuk simidi kıza veriyor."},
+    {"id": 6, "t": 124, "asama": "gorsel", "hata": "Yüksek bir tepeden şehri seyrettiği belirtilmemiş.", "beklenen": "Adam yüksek bir tepede oturmuş şehri seyrediyor."},
+    {"id": 7, "t": 134, "asama": "yazar", "hata": "Çöp kutusundan çöp toplama kaçmış; 'ikisi itişiyor' muallak.", "beklenen": "Adam çöp konteynerinden çöp topluyor; arkada iki adam itişiyor."},
+    {"id": 8, "t": 147, "asama": "gorsel", "hata": "Adamlardan birinin cebinden bıçak çıkarıp diğerini bıçakladığı atlanmış; yerine gereksiz 'çuvalın içine bakıyor'.", "beklenen": "Adamlardan biri cebinden bıçak çıkarıp diğerini bıçaklıyor."},
+    {"id": 9, "t": 150, "asama": "tasarim", "hata": "2:30'dan sonra anlatım sahneden 1-2 sn önce geliyor.", "beklenen": "Betimleme olay anında ya da hemen sonra başlar."},
+    {"id": 10, "t": 160, "asama": "gorsel", "hata": "Polisin adamı kelepçeleyip tutukladığı anlaşılmamış.", "beklenen": "Polis adamı kelepçeleyip tutukluyor."},
+    {"id": 11, "t": 172, "asama": "bosluk/yazar", "hata": "Son sahnede anlamlı betimleme yok.", "beklenen": "Adam karanlık bir hücreye atılmış, çaresizce derdini anlatmaya çalışıyor."}
+  ]
+}

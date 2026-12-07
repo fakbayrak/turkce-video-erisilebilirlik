@@ -4,10 +4,11 @@ Aşama 2: LLM olay günlüğü + diyalog + boşluklardan, her boşluk için son 
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from tvacc.fit import fit
-from tvacc.gaps import count_syllables, video_duration
+from tvacc.gaps import ENGINE_SYL_PER_SEC, MAX_TTS_RATE, PAD, SYL_PER_SEC, capacity, count_syllables, video_duration
 from tvacc.llm import _image_part, chat, parse_json
 from tvacc.media import extract_frame
 
@@ -31,19 +32,22 @@ Yanıtı yalnız JSON ver:
 {"kisiler": {"K1": "tanım"}, "olaylar": [{"t": 12.0, "t_bitis": 15.0, "olay": "K1 ... yapıyor", "kisiler": ["K1"]},
  {"t": 20.0, "t_bitis": 23.0, "tur": "yazi", "yazi": "Seni seviyorum", "olay": "tahtada"}]}"""
 
-WRITE_PROMPT = """Sen Türkçe sesli betimleme yazarısın. Görme engelli izleyici diyaloğu duyuyor ama görüntüyü göremiyor; diyalog aralarındaki boşluklara okunacak betimlemeyi yazarsın.
-Boşluklar film sırasıyla verilir. Her boşluk için, önceki boşluktan bu yana olan olaylar zaman sırasıyla ve bir hece hedefi verilir.
-- Bu olaylardan izleyicinin hikâyeyi izlemesi için bilmesi gerekeni anlat: kim, nerede, ne yapıyor. Saniyelik ayrıntıyı, tekrarı ve küçük hareketleri at; aynı eylemin adımlarını tek eylem olarak anlat ("çöpleri toplayıp çuvalı omzuna alıyor").
-- 1, en çok 2 kısa cümle; hece hedefini aşma (hece = ünlü sayısı). Kısaltırken anlamı taşıyan sözcüğü atma.
-- Olayları zaman sırasıyla anlat; hepsi sığmıyorsa boşluğun sonuna yakın olana, yani o an ekranda olana öncelik ver.
-- YAZI satırları ekrandaki yazıdır ve kodla ayrıca okunur: onları metne yazma, yazıdan söz etme; yalnız eylemleri anlat.
-- Önceki boşluklarda anlattığını tekrarlama. Anlatmaya değer yeni bir şey yoksa boş metin ver.
-- Bakış, baş çevirme, yüz ifadesi, dinleme, konuşma gibi küçük hareketleri yalnız hikâye için gerekliyse yaz. Mekân ve kişiler tanıtılmış bir diyalog sahnesinde boşluğu boş bırakmak çoğu zaman en iyisidir.
-- Doğal Türkçe, şimdiki zaman; renk, yön, sağ/sol gibi ayrıntı yalnız ayırt etmek için gerekiyorsa. Konuşmayı alıntılama.
-- Kişileri kısa tanımlarıyla an ("sakallı adam", "çocuk"); K1 gibi kimlikleri ve karakter adlarını yazma. Kişi tanımları benzerse aynı kişi say.
-- Bir kişiyi ilk anışta kısaca tanıt, sonra kısalt ("adam", "çocuk").
-- Olayda olmayan bilgi ekleme. Film terimi kullanma (kamera, kadraj, çekim, profil, ön plan yok).
-Yanıtı yalnız JSON ver: {"betimlemeler": [{"id": 0, "metin": "..."}]}"""
+WRITE_PROMPT = """Sen Türkçe sesli betimleme yazarısın. Görme engelli izleyici diyaloğu duyuyor ama görüntüyü göremiyor; diyalog aralarındaki boşluğa okunacak betimlemeyi yazarsın.
+Her çağrıda tek boşluk verilir: kişiler, yakın diyalog, bu boşluğa kadar okunan betimlemeler, boşluğun olayları ve hece hedefi.
+- Hikâyeyi izlemek için bilinmesi gerekeni anlat: kim, nerede, ne yapıyor. Hikâyeyi değiştiren eylemi (suç, şiddet, polis, bir şeyi alıp verme, mekân değişimi) küçük hareketlere tercih et; saniyelik ayrıntıyı ve yüz ifadesi/bakış gibi küçük hareketleri yalnız gerekiyorsa yaz.
+- 1, en çok 2 kısa cümle; hece hedefini aşma (hece = ünlü sayısı). Hepsi sığmıyorsa boşluğun sonuna yakın olana öncelik ver.
+- Olay günlüğünde ayrı kimlikli kişileri birleştirme; kimden kime olduğunu koru (alıcıyı da yaz). "ikisi", "o" gibi muallak gönderim kullanma; kişiyi tanımıyla an.
+- Metinde K1, K2 gibi kimlik kodu ASLA geçmesin: Kişiler listesindeki tanımı kullan ("kırmızı eldivenli adam", "polis").
+- Köşeli parantezdeki zaman olayın anıdır; olay boşluktan önceyse (az önce) diye anlatabilirsin.
+- [KRİTİK] işaretli olay varsa önce onu anlat, ayırt edici ayrıntısıyla (kelepçe, bıçak, yükseklik, kim kime); hece yetmezse diğerlerini at.
+- Her cümlenin öznesi açık olsun: "Biri", öznesiz "Bıçaklayıp kaçıyor" yok; kişiyi görünüşüyle ya da ilişkisiyle an ("siyah ceketli adam", "babası"). Günlükte olmayan bilgi ekleme.
+- Daha önce okunan betimlemelerde anlatılan olayı tekrarlama; yeni bir şey yoksa metni boş ver. Olayda olmayan bilgi ekleme, anlamsız cümle kurma.
+- İlişkiyi diyalogdaki hitaptan çıkar ("Baba!" diyen çocuk -> "babası", "oğlu"); kişiyi ilk anışta kısaca tanıt, sonra kısalt. Karakter adı yazma.
+- YAZI satırları (Y1, Y2...) kodla okunur, metne yazma. Yalnız hikâyeyi taşıyanları (okul/yer adı, anlamlı söz, mesaj) "oku" listesine ekle; plaka, reklam, marka, etiket, çöp kutusu yazısı gibi katkısızları ekleme.
+- Hece hedefi yetiyorsa tam, bilgilendirici cümle kur (kim, ne yapıyor, kime/neyle); "Adam çömeliyor" gibi eksik, telgraf cümle yazma.
+- "İpucu" satırları diyalogdaki hitaplardır; sahnedeki kişiyle eşleştirebiliyorsan o kişiyi ilişkisiyle an (babası, oğlu, annesi).
+- Doğal Türkçe, şimdiki zaman; konuşmayı alıntılama; film terimi (kamera, kadraj, çekim) kullanma.
+Yanıtı yalnız JSON ver: {"metin": "...", "t": betimlemede ilk anlattığın olayın köşeli parantezdeki zamanı, "oku": [1]}"""
 
 CARRY_MAX = 10.0  # diyalog sırasında olan olay en çok bu kadar sn sonra anlatılabilir; daha geçi yanlış sahnenin üstüne düşer
 TARGET = 0.7  # hece hedefi = kapasitenin bu oranı; boşluğu doldurmak amaç değil
@@ -104,10 +108,30 @@ def with_text(desc: str, picked: list[dict], max_syl: int, seen: set) -> str:
     return both if count_syllables(both) <= max_syl else head
 
 
-def _line(e: dict) -> str:
+def is_critical(e: dict) -> bool:
+    return e.get("onem") == "kritik"
+
+
+def gap_limit(max_syl: int, picked: list[dict]) -> int:
+    """Hece hedefi: kritik olay varsa tam kapasite (ayırt edici ayrıntı sığsın), yoksa TARGET oranı."""
+    return max_syl if any(is_critical(e) for e in picked) else target_syl(max_syl)
+
+
+def _line(e: dict, n: int = 0) -> str:
+    if is_critical(e):
+        return "[KRİTİK] " + _line({k: v for k, v in e.items() if k != "onem"}, n)
     if e.get("tur") in ("yazi", "altyazi") and e.get("yazi"):
-        return f'YAZI ({e.get("olay", "ekranda")}): "{e["yazi"]}"'
+        return f'YAZI{f" Y{n}" if n else ""} ({e.get("olay", "ekranda")}): "{e["yazi"]}"'
     return e["olay"]
+
+
+ADDRESS = re.compile(r"\b(baba|babacığım|anne|annecim|abi|abla|oğlum|kızım|evladım|hocam|komiserim|amca|dede|nine|anneanne|babaanne)\b", re.I)
+
+
+def address_hints(segments: list[dict], t0: float, t1: float) -> str:
+    """Diyalogdaki hitaplar (baba, oğlum...) kişi ilişkisi için ipucu olarak."""
+    return NL.join(f'{s["start"]:.1f} sn: biri "{m.group(1)}" diye sesleniyor/söz ediyor'
+                   for s in segments if s["end"] > t0 and s["start"] < t1 for m in [ADDRESS.search(s["text"])] if m)
 
 
 def _frames(video: str | Path, t0: float, t1: float, out_dir: Path) -> list[tuple[float, Path]]:
@@ -156,33 +180,122 @@ def event_log(video: str | Path, segments: list[dict], frame_dir: Path, provider
     return {"kisiler": people, "olaylar": drop_heard_subtitles(events, segments)}
 
 
+NL = chr(10)  # f-string ifadesinde ters eğik çizgi kullanmamak için
+WRITER_MODEL = "google/gemini-3.1-pro-preview"  # varsayılan yazar (vertex)
+
+
+def stage1_tag(stage1: str, vlm: str, vlm_model: str | None = None, dense: bool = True) -> str:
+    """Çıktı dosya etiketi: video ve kare günlüğü ayrı dosyalara yazılır."""
+    from tvacc.llm import default_model
+    if stage1 == "video":
+        from tvacc.video_events import MODEL
+        return ("2v5-" if dense else "2v-") + re.sub(r"[^A-Za-z0-9.-]", "_", MODEL)
+    return "2a-" + re.sub(r"[^A-Za-z0-9.-]", "_", vlm_model or default_model(vlm, vision=True))
+
+
+MIN_SYL = 6  # kapasite bundan darsa betimleme yazılmaz (anlamlı cümle sığmaz)
+
+
+def capacity_rate(engine: str) -> float:
+    return ENGINE_SYL_PER_SEC.get(engine, SYL_PER_SEC) * MAX_TTS_RATE  # capacity(fast=True) ile aynı
+
+
+def read_time(syl: int, engine: str = "eleven") -> float:
+    """Betimlemenin tahmini okuma süresi (sn): capacity()'nin tersi (aynı hız ve pay)."""
+    return syl / capacity_rate(engine) + PAD
+
+
+LEAD_EVENT = 0.5  # betimleme anlattığı ana olaydan en çok bu kadar sn önce başlar
+MIN_BUDGET = 8  # bütçe bundan azsa başlangıç 1 sn daha öne alınır; hâlâ azsa olay sonraki boşluğa devredilir
+EXTRA_EARLY = 1.0
+
+
+def key_event(events: list[dict], pick: list[int]) -> dict:
+    """Betimlemenin başlayacağı olay: boşlukta ilk kritik olay, yoksa ilk olay."""
+    return next((events[i] for i in pick if is_critical(events[i])), events[pick[0]])
+
+
+def plan_start(g: dict, t_event: float, engine: str = "eleven") -> tuple[float, int]:
+    """Hedef başlangıç s = max(boşluk başı, olay - LEAD_EVENT) ve o başlangıca göre hece bütçesi. Bütçe MIN_BUDGET'tan
+    azsa s en çok EXTRA_EARLY sn öne alınır (boşluk başından önce değil)."""
+    s = max(g["start"], t_event - LEAD_EVENT)
+    budget = capacity(g["end"] - s, engine)
+    if budget < MIN_BUDGET:
+        s = max(g["start"], s - EXTRA_EARLY)
+        budget = capacity(g["end"] - s, engine)
+    return s, budget
+
+
+def final_start(g: dict, s: float, syl: int, engine: str = "eleven") -> float:
+    """Güvenlik: yazılan metin s'den okununca boşluğu aşıyorsa başlangıcı öne al (boşluk başından önce değil)."""
+    return max(g["start"], min(s, g["end"] - read_time(syl, engine)))
+
+
+def earliness_summary(descs: list[dict]) -> str:
+    v = [d["erkenlik"] for d in descs if d.get("erkenlik") is not None and d["betimleme"]]
+    if not v:
+        return "erkenlik: veri yok"
+    return f"erkenlik (olay - başlangıç, + = erken): ort {sum(v) / len(v):.2f} sn, en kötü {max(v):.2f} sn, >1,5 sn: {sum(x > 1.5 for x in v)}/{len(v)}"
+
+
 def write_descriptions(log: dict, segments: list[dict], gaps: list[dict], provider: str = "deepseek",
-                       model: str | None = None) -> list[dict]:
-    """Aşama 2: boşluk başına zaman pencereli olaylar (kod) -> boşluk başına 1-2 cümlelik özet (LLM, tek çağrı)."""
+                       model: str | None = None, engine: str = "eleven", fit_provider: str | None = None, use_cache: bool = True) -> list[dict]:
+    """Aşama 2: boşluk başına zaman pencereli olaylar (kod) -> boşluk başına 1-2 cümlelik özet (LLM, boşluk başına
+    bir çağrı; önceki betimlemeler bağlam olarak verilir). Başlangıç ana olaya göre seçilir (plan_start); bütçe
+    dar kalırsa olaylar sonraki boşluğa devredilir."""
     events = log["olaylar"]
     plan = gap_events(events, gaps)
-    people = "\n".join(f"{k}: {v}" for k, v in log["kisiler"].items())
-    blocks = []
-    for g, pick in zip(gaps, plan):
-        lines = "\n".join(f'  - [{events[i]["t"]:.1f}] {_line(events[i])}' for i in pick) or "  (yeni olay yok)"
-        blocks.append(f'id={g["id"]} ({g["start"]:.1f}-{g["end"]:.1f} sn, hedef en çok {target_syl(g["max_syl"])} hece):\n{lines}')
-    user = f"Kişiler:\n{people}\n\nBoşluklar ve olaylar:\n" + "\n".join(blocks)
-    raw = chat(provider, [{"role": "system", "content": WRITE_PROMPT}, {"role": "user", "content": user}],
-               model=model, json_mode=True, max_tokens=16384)  # düşünen modellerde düşünme de sınıra sayılır
-    parsed = parse_json(raw)
-    if parsed is None:
-        print(f"UYARI: {provider} yazarının yanıtı okunamadı; tüm boşluklar boş kalacak")
-    by_id = {d.get("id"): d for d in (parsed or {}).get("betimlemeler", [])}
-    out, seen = [], set()
-    for g, pick in zip(gaps, plan):
-        desc = str(by_id.get(g["id"], {}).get("metin") or "").strip() if pick else ""
+    people = NL.join(f"{k}: {v}" for k, v in log["kisiler"].items())
+    out, seen, said, deferred = [], set(), [], []
+    for gi, (g, pick) in enumerate(zip(gaps, plan)):
+        pick = sorted(set(pick) | set(deferred), key=lambda i: events[i]["t"])
+        deferred = []
+        desc, parsed, ytxt, s0, key_t = "", {}, [], g["start"], None
+        max_syl = capacity(g["duration"], engine)
+        if pick:
+            key = key_event(events, pick)
+            key_t = key["t"]
+            s0, max_syl = plan_start(g, key_t, engine)
+        if pick and max_syl < MIN_BUDGET and gi + 1 < len(gaps):
+            nxt = gaps[gi + 1]  # telgraf yazma: olayları sonraki boşluğa devret (<=CARRY_MAX sn geride kalanlar)
+            deferred = [i for i in pick if events[i]["t"] >= nxt["start"] - CARRY_MAX and not events[i].get("yazi")]
+            pick_text = [i for i in pick if i not in deferred]
+        else:
+            pick_text = pick
+        if pick_text and max_syl >= MIN_SYL:
+            ytxt = [i for i in pick if events[i].get("tur") in ("yazi", "altyazi") and events[i].get("yazi")]
+            lines = NL.join(f'  - [{events[i]["t"]:.1f}] {_line(events[i], ytxt.index(i) + 1 if i in ytxt else 0)}' for i in pick_text)
+            hint = address_hints(segments, g["start"] - 20, g["end"] + 10)
+            hist = NL.join(said[-6:]) or "(yok)"
+            near = _dialogue(segments, g["start"] - 20, g["end"] + 10)
+            lim = gap_limit(max_syl, [events[i] for i in pick_text])
+            user = (f"Kişiler:{NL}{people}{NL}{NL}Yakın diyalog:{NL}{near}{NL}{NL}İpucu:{NL}{hint or '(yok)'}{NL}{NL}Şimdiye kadar okunan betimlemeler:{NL}{hist}"
+                    f"{NL}{NL}Boşluk ({g['start']:.1f}-{g['end']:.1f} sn); betimleme [{key_t:.1f}] olayıyla başlasın ve bu an okunacak, "
+                    f"hedef en çok {lim} hece. Olaylar:{NL}{lines}")
+            raw = chat(provider, [{"role": "system", "content": WRITE_PROMPT}, {"role": "user", "content": user}],
+                       model=model, json_mode=True, max_tokens=16384, use_cache=use_cache)  # düşünen modellerde düşünme de sınıra sayılır
+            parsed = parse_json(raw)
+            if parsed is None:
+                print(f"UYARI: {provider} yazarının yanıtı #{g['id']} için okunamadı; boşluk boş kalacak")
+            parsed = parsed or {}
+            desc = str(parsed.get("metin") or "").strip()
         # LLM heceyi sayamıyor: hedefi aşanı geri bildirimli kısaltıcıdan geçir (gereksiz ayrıntıyı kod keser)
-        limit = target_syl(g["max_syl"])
+        limit = gap_limit(max_syl, [events[i] for i in pick_text])
         if count_syllables(desc) > limit:
-            desc = fit(desc, limit, provider, model)["text"] or desc
-        desc = with_text(desc, [events[i] for i in pick], g["max_syl"], seen)
+            desc = fit(desc, limit, fit_provider or provider, None if fit_provider else model)["text"] or desc
+        # yalnız yazarın "oku" dediği yazılar okunur
+        oku = {int(x) for x in re.findall(r"\d+", str(parsed.get("oku")))}
+        keep = [events[i] for i in pick if i not in ytxt or ytxt.index(i) + 1 in oku]
+        desc = with_text(desc, keep, max_syl, seen)
+        if desc:
+            said.append(f"[{g['start']:.0f} sn] {desc}")
         syl = count_syllables(desc)
+        t0 = final_start(g, s0, syl, engine) if pick else g["start"]
+        max_syl = capacity(g["end"] - t0 + 0.01, engine)  # +0.01: kayan nokta int() kesmesi syl-1 vermesin
         out.append({"betimleme": desc, "onemli_an": desc, "cumleler": [desc] if desc else [],
                     "olay_zamanlari": [events[i]["t"] for i in pick],
-                    "syllables": syl, "fits": syl <= g["max_syl"], "raw": None})
+                    "erkenlik": round(key_t - t0, 2) if desc and key_t is not None else None,
+                    "devredilen": len(deferred),
+                    "start": round(t0, 2), "duration": round(g["end"] - t0, 2), "max_syl": max_syl,
+                    "syllables": syl, "fits": syl <= max_syl, "raw": None})
     return out

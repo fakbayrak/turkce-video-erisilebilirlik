@@ -52,3 +52,37 @@ def test_target_syl():
 
 def test_empty_gap():
     assert gap_events(ev(50), [gap(5, 10)]) == [[]]
+
+
+def test_plan_start_three_cases():
+    from tvacc.two_stage import MIN_BUDGET, final_start, plan_start
+    g = {"start": 100.0, "end": 108.0}
+    assert plan_start(g, 100.2)[0] == 100.0  # olay boşluk başında
+    s, b = plan_start(g, 103.0)  # ortada: olaydan 0,5 önce, bütçe kalan süreye göre
+    assert s == 102.5 and 8 <= b <= plan_start(g, 100.2)[1]
+    s, b = plan_start(g, 107.8)  # sonda: bütçe dar, en çok 1 sn öne alınır, boşluk başından önce değil
+    assert abs(s - 106.3) < 1e-9 and b == 8
+    assert plan_start(g, 99.0)[0] == 100.0
+    assert final_start(g, 102.5, 8) == 102.5 and final_start(g, 107.0, 60) == 100.0  # sığmazsa öne alınır
+
+
+def test_address_hints():
+    from tvacc.two_stage import address_hints
+    seg = [{"start": 21.3, "end": 22, "text": "Baba!"}, {"start": 40, "end": 41, "text": "Gel"}]
+    assert "21.3 sn" in address_hints(seg, 0, 30) and "baba" in address_hints(seg, 0, 30).lower()
+    assert address_hints(seg, 35, 50) == ""
+
+
+def test_stage1_tag_separates_video_and_frames():
+    from tvacc.two_stage import stage1_tag
+    assert stage1_tag("video", "vertex").startswith("2v5-")
+    assert stage1_tag("video", "vertex", dense=False).startswith("2v-")
+    assert stage1_tag("frames", "vertex", "gemini-3.1-pro-preview") == "2a-gemini-3.1-pro-preview"
+
+
+def test_critical_events_marked_and_get_full_budget():
+    from tvacc.two_stage import gap_limit
+    normal, crit = {"t": 1, "olay": "x", "onem": "normal"}, {"t": 2, "olay": "Adam bıçak çıkarıyor", "onem": "kritik"}
+    assert _line(crit) == "[KRİTİK] Adam bıçak çıkarıyor" and _line(normal) == "x"
+    assert gap_limit(30, [normal]) == target_syl(30) and gap_limit(30, [normal, crit]) == 30
+    assert gap_limit(30, [{"t": 1, "olay": "x"}]) == target_syl(30)  # alan yoksa eski davranış
