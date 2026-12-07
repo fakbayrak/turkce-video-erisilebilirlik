@@ -26,13 +26,15 @@ text_model = "deepseek-chat"
 vision_model = ""        # DeepSeek API'si görsel girdiyi desteklemiyor
 
 [providers.gemini]
+# KULLANMA → vertex. Projede faturalama açık, ücretsiz katman yok: her çağrı (flash-lite görsel dahil) ücretli
+# ve GCP kredisinden DÜŞMEZ, karttan ödenir (2026-12-07 fatura).
 base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"
 key_env = "GEMINI_API_KEY"
 text_model = "gemini-3.5-flash-lite"  # eski hakem; 3.5-flash ücretsiz günlük kotası ~17 çağrıda doldu (2.5-flash: 404)
-vision_model = "gemini-3.1-pro-preview"  # 2026-12-01 ücretli; aşama 1 (olay günlüğü) varsayılanı
+vision_model = "gemini-3.5-flash-lite"  # yanlışlıkla seçilirse en ucuzu; pro → --vlm vertex
 
 [providers.vertex]
-# GCP kredisiyle Gemini (AI Studio kredisi değil). Kimlik: gcloud auth application-default login
+# Gemini'nin ücretli kullanımı buradan: GCP Free Credit (~14.9k ₺, bitiş 27 Şub 2027) yalnız Vertex'i karşılar. Kimlik: gcloud auth application-default login
 base_url = "https://aiplatform.googleapis.com/v1/projects/gen-lang-client-0931051363/locations/global/endpoints/openapi"
 auth = "gcloud"
 key_env = ""
