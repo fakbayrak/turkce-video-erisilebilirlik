@@ -1,0 +1,971 @@
+[
+ {
+  "no": 1,
+  "cumle": "Genç adam ekmek asıyor.",
+  "onerilen": [
+   {
+    "yuklem": "asmak",
+    "yuklem_yuzey": "asıyor",
+    "ozne": "Genç adam",
+    "ozne_dusuk": false,
+    "nesne": "ekmek",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 2,
+  "cumle": "Genç adam çöp kutusu arkasında çömeliyor.",
+  "onerilen": [
+   {
+    "yuklem": "çömelmek",
+    "yuklem_yuzey": "çömeliyor",
+    "ozne": "Genç adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "çöp kutusu arkasında",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 3,
+  "cumle": "Adam beklerken, sokakta bir çocuk el sallayarak koşuyor.",
+  "onerilen": [
+   {
+    "yuklem": "beklemek",
+    "yuklem_yuzey": "beklerken",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "diğer",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşuyor",
+    "ozne": "bir çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": "el sallayarak",
+    "yer": "sokakta",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 4,
+  "cumle": "Babası ekmek poşetini oğluna veriyor.",
+  "onerilen": [
+   {
+    "yuklem": "vermek",
+    "yuklem_yuzey": "veriyor",
+    "ozne": "Babası",
+    "ozne_dusuk": false,
+    "nesne": "ekmek poşetini",
+    "alici": "oğluna",
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 5,
+  "cumle": "Biri elini yıkıyor.",
+  "onerilen": [
+   {
+    "yuklem": "yıkamak",
+    "yuklem_yuzey": "yıkıyor",
+    "ozne": "Biri",
+    "ozne_dusuk": false,
+    "nesne": "elini",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 6,
+  "cumle": "Kirli lavaboda el yıkanıyor. Tepside çorba var.",
+  "onerilen": [
+   {
+    "yuklem": "yıkamak",
+    "yuklem_yuzey": "yıkanıyor",
+    "ozne": null,
+    "ozne_dusuk": false,
+    "nesne": "el",
+    "alici": null,
+    "arac": null,
+    "yer": "Kirli lavaboda",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": true
+   },
+   {
+    "yuklem": "olmak",
+    "yuklem_yuzey": "var",
+    "ozne": "Tepside çorba",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "Tepside",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 7,
+  "cumle": "Adam ekmeği bölüyor.",
+  "onerilen": [
+   {
+    "yuklem": "bölmek",
+    "yuklem_yuzey": "bölüyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "ekmeği",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 8,
+  "cumle": "Adam çorba içiyor.",
+  "onerilen": [
+   {
+    "yuklem": "içmek",
+    "yuklem_yuzey": "içiyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "çorba",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 9,
+  "cumle": "Çorbayı karıştırıyor.",
+  "onerilen": [
+   {
+    "yuklem": "karıştırmak",
+    "yuklem_yuzey": "karıştırıyor",
+    "ozne": "Adam",
+    "ozne_dusuk": true,
+    "nesne": "Çorbayı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 10,
+  "cumle": "Çocuklar simitçide.",
+  "onerilen": [
+   {
+    "yuklem": "olmak",
+    "yuklem_yuzey": "simitçide",
+    "ozne": "Çocuklar",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "simitçide",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 11,
+  "cumle": "Tezgâhta simitler var.",
+  "onerilen": [
+   {
+    "yuklem": "olmak",
+    "yuklem_yuzey": "var",
+    "ozne": "Tezgâhta simitler",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "Tezgâhta",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 12,
+  "cumle": "Eldivene para ekleniyor.",
+  "onerilen": [
+   {
+    "yuklem": "eklemek",
+    "yuklem_yuzey": "ekleniyor",
+    "ozne": null,
+    "ozne_dusuk": false,
+    "nesne": "para",
+    "alici": null,
+    "arac": null,
+    "yer": "Eldivene",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": true
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 13,
+  "cumle": "Adam paraya bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "paraya",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 14,
+  "cumle": "Adam etrafa bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "etrafa",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 15,
+  "cumle": "Çocuk adama simit verir.",
+  "onerilen": [
+   {
+    "yuklem": "vermek",
+    "yuklem_yuzey": "verir",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": "simit",
+    "alici": "adama",
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 16,
+  "cumle": "Erkek çocuğu simidi küçük kıza verip uzaklaşıyor.",
+  "onerilen": [
+   {
+    "yuklem": "vermek",
+    "yuklem_yuzey": "verip",
+    "ozne": "Erkek çocuğu",
+    "ozne_dusuk": false,
+    "nesne": "simidi",
+    "alici": "küçük kıza",
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "uzaklaşmak",
+    "yuklem_yuzey": "uzaklaşıyor",
+    "ozne": "Erkek çocuğu",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 17,
+  "cumle": "Küçük çocuk duvarın arkasından eve bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Küçük çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "eve",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 18,
+  "cumle": "Adam çocuğa bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": "çocuğa",
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 19,
+  "cumle": "Adam yerinde duruyor.",
+  "onerilen": [
+   {
+    "yuklem": "durmak",
+    "yuklem_yuzey": "duruyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "yerinde",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 20,
+  "cumle": "Adam çocuğa bakmayı sürdürüyor.",
+  "onerilen": [
+   {
+    "yuklem": "sürdürmek",
+    "yuklem_yuzey": "sürdürüyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "çocuğa bakmayı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 21,
+  "cumle": "Küçük çocuk gözlerini kırparak bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "kırpmak",
+    "yuklem_yuzey": "kırparak",
+    "ozne": "Küçük çocuk",
+    "ozne_dusuk": false,
+    "nesne": "gözlerini",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Küçük çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 22,
+  "cumle": "Çocuk bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 23,
+  "cumle": "Çocuk duvardan bakar.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakar",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "duvardan",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 24,
+  "cumle": "Çocuk göz kırpar.",
+  "onerilen": [
+   {
+    "yuklem": "kırpmak",
+    "yuklem_yuzey": "kırpar",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": "göz",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 25,
+  "cumle": "Duvardan bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Çocuk",
+    "ozne_dusuk": true,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "duvardan",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 26,
+  "cumle": "Çocuk bakışlarını aşağı indirir.",
+  "onerilen": [
+   {
+    "yuklem": "indirmek",
+    "yuklem_yuzey": "indirir",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": "bakışlarını",
+    "alici": null,
+    "arac": null,
+    "yer": "aşağı",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 27,
+  "cumle": "Çocuk karşıya bakar.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakar",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "karşıya",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 28,
+  "cumle": "Çocuk duvara tutunur. Babası karşıda, tel örgünün arkasında durur.",
+  "onerilen": [
+   {
+    "yuklem": "tutunmak",
+    "yuklem_yuzey": "tutunur",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "duvara",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "durmak",
+    "yuklem_yuzey": "durur",
+    "ozne": "Babası",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "tel örgünün arkasında",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 29,
+  "cumle": "Çocuk bakarken babası balkondadır.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakarken",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "balkonda olmak",
+    "yuklem_yuzey": "balkondadır",
+    "ozne": "babası",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "balkonda",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 30,
+  "cumle": "Bıyıklı adam atı geçer.",
+  "onerilen": [
+   {
+    "yuklem": "geçmek",
+    "yuklem_yuzey": "geçer",
+    "ozne": "Bıyıklı adam",
+    "ozne_dusuk": false,
+    "nesne": "atı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 31,
+  "cumle": "Bıyıklı adam beyaz binaya ilerliyor.",
+  "onerilen": [
+   {
+    "yuklem": "ilerlemek",
+    "yuklem_yuzey": "ilerliyor",
+    "ozne": "Bıyıklı adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "beyaz binaya",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 32,
+  "cumle": "Bıyıklı adam binanın kapısını açıyor.",
+  "onerilen": [
+   {
+    "yuklem": "açmak",
+    "yuklem_yuzey": "açıyor",
+    "ozne": "Bıyıklı adam",
+    "ozne_dusuk": false,
+    "nesne": "binanın kapısını",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 33,
+  "cumle": "Kadın kapıyı açmıyor.",
+  "onerilen": [
+   {
+    "yuklem": "açmak",
+    "yuklem_yuzey": "açmıyor",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": "kapıyı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": true,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 34,
+  "cumle": "Çocuk yemeği yemeden masadan kalkıyor.",
+  "onerilen": [
+   {
+    "yuklem": "yemek",
+    "yuklem_yuzey": "yemeden",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": "yemeği",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": true,
+    "kip": "diğer",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "kalkmak",
+    "yuklem_yuzey": "kalkıyor",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "masadan",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 35,
+  "cumle": "Adam telefona cevap vermiyor.",
+  "onerilen": [
+   {
+    "yuklem": "cevap vermek",
+    "yuklem_yuzey": "vermiyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "cevap",
+    "alici": "telefona",
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": true,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ },
+ {
+  "no": 36,
+  "cumle": "Odada kimse yok.",
+  "onerilen": [
+   {
+    "yuklem": "yok",
+    "yuklem_yuzey": "yok",
+    "ozne": "kimse",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "Odada",
+    "zaman": null,
+    "olumsuz": true,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": "",
+  "duzeltilmis": null,
+  "not": ""
+ }
+]

@@ -1,0 +1,914 @@
+{
+ "sivas_bzOjtoGhtqM_3000|0|B": [
+  0.0,
+  5.913
+ ],
+ "sivas_bzOjtoGhtqM_3000|0|A": [
+  0.0,
+  5.913
+ ],
+ "sivas_bzOjtoGhtqM_3000|0|C": [
+  0.0,
+  5.913
+ ],
+ "sivas_bzOjtoGhtqM_3000|1|C": [
+  5.913,
+  11.827
+ ],
+ "sivas_bzOjtoGhtqM_3000|1|A": [
+  6.0,
+  11.827
+ ],
+ "sivas_bzOjtoGhtqM_3000|1|B": [
+  9.5,
+  11.827
+ ],
+ "sivas_bzOjtoGhtqM_3000|2|B": [
+  16.11,
+  20.16
+ ],
+ "sivas_bzOjtoGhtqM_3000|2|A": [
+  16.11,
+  20.16
+ ],
+ "sivas_bzOjtoGhtqM_3000|2|C": [
+  16.113,
+  20.16
+ ],
+ "sivas_bzOjtoGhtqM_3000|3|B": [
+  22.5,
+  24.208
+ ],
+ "sivas_bzOjtoGhtqM_3000|3|A": [
+  20.16,
+  24.208
+ ],
+ "sivas_bzOjtoGhtqM_3000|3|C": [
+  20.16,
+  24.208
+ ],
+ "sivas_bzOjtoGhtqM_3000|4|C": [
+  24.208,
+  28.285
+ ],
+ "sivas_bzOjtoGhtqM_3000|4|A": [
+  24.21,
+  28.285
+ ],
+ "sivas_bzOjtoGhtqM_3000|4|B": [
+  25.5,
+  28.285
+ ],
+ "sivas_bzOjtoGhtqM_3000|5|A": [
+  30.0,
+  32.363
+ ],
+ "sivas_bzOjtoGhtqM_3000|5|B": [
+  28.29,
+  32.363
+ ],
+ "sivas_bzOjtoGhtqM_3000|5|C": [
+  28.285,
+  32.363
+ ],
+ "sivas_bzOjtoGhtqM_3000|6|A": [
+  38.52,
+  42.632
+ ],
+ "sivas_bzOjtoGhtqM_3000|6|C": [
+  38.523,
+  42.632
+ ],
+ "sivas_bzOjtoGhtqM_3000|6|B": [
+  38.52,
+  42.632
+ ],
+ "sivas_bzOjtoGhtqM_3000|7|C": [
+  42.632,
+  46.741
+ ],
+ "sivas_bzOjtoGhtqM_3000|7|A": [
+  43.0,
+  46.741
+ ],
+ "sivas_bzOjtoGhtqM_3000|7|B": [
+  44.5,
+  46.741
+ ],
+ "sivas_bzOjtoGhtqM_3000|8|B": [
+  48.5,
+  50.825
+ ],
+ "sivas_bzOjtoGhtqM_3000|8|A": [
+  48.43,
+  50.825
+ ],
+ "sivas_bzOjtoGhtqM_3000|8|C": [
+  48.428,
+  50.825
+ ],
+ "sivas_bzOjtoGhtqM_3000|9|C": [
+  51.938,
+  58.385
+ ],
+ "sivas_bzOjtoGhtqM_3000|9|A": [
+  54.0,
+  58.385
+ ],
+ "sivas_bzOjtoGhtqM_3000|9|B": [
+  56.0,
+  58.385
+ ],
+ "sivas_bzOjtoGhtqM_3000|10|A": [
+  70.74,
+  73.876
+ ],
+ "sivas_bzOjtoGhtqM_3000|10|C": [
+  70.737,
+  73.876
+ ],
+ "sivas_bzOjtoGhtqM_3000|10|B": [
+  70.74,
+  73.876
+ ],
+ "sivas_bzOjtoGhtqM_3000|11|A": [
+  74.52,
+  76.93
+ ],
+ "sivas_bzOjtoGhtqM_3000|11|C": [
+  74.517,
+  76.93
+ ],
+ "sivas_bzOjtoGhtqM_3000|11|B": [
+  74.52,
+  76.93
+ ],
+ "sivas_bzOjtoGhtqM_3000|12|C": [
+  78.258,
+  83.421
+ ],
+ "sivas_bzOjtoGhtqM_3000|12|A": [
+  79.0,
+  83.421
+ ],
+ "sivas_bzOjtoGhtqM_3000|12|B": [
+  78.26,
+  83.421
+ ],
+ "sivas_bzOjtoGhtqM_3000|13|C": [
+  83.421,
+  88.583
+ ],
+ "sivas_bzOjtoGhtqM_3000|13|B": [
+  86.0,
+  88.583
+ ],
+ "sivas_bzOjtoGhtqM_3000|13|A": [
+  83.42,
+  88.583
+ ],
+ "sivas_bzOjtoGhtqM_3000|14|A": [
+  89.0,
+  94.875
+ ],
+ "sivas_bzOjtoGhtqM_3000|14|B": [
+  89.5,
+  94.875
+ ],
+ "sivas_bzOjtoGhtqM_3000|14|C": [
+  88.583,
+  94.875
+ ],
+ "sivas_bzOjtoGhtqM_3000|15|C": [
+  94.875,
+  99.333
+ ],
+ "sivas_bzOjtoGhtqM_3000|15|A": [
+  95.0,
+  99.333
+ ],
+ "sivas_bzOjtoGhtqM_3000|15|B": [
+  97.0,
+  99.333
+ ],
+ "sivas_bzOjtoGhtqM_3000|16|A": [
+  99.33,
+  103.441
+ ],
+ "sivas_bzOjtoGhtqM_3000|16|B": [
+  99.33,
+  103.441
+ ],
+ "sivas_bzOjtoGhtqM_3000|16|C": [
+  99.333,
+  103.441
+ ],
+ "sivas_bzOjtoGhtqM_3000|17|B": [
+  104.4,
+  108.892
+ ],
+ "sivas_bzOjtoGhtqM_3000|17|C": [
+  104.403,
+  108.892
+ ],
+ "sivas_bzOjtoGhtqM_3000|17|A": [
+  104.4,
+  108.892
+ ],
+ "sivas_bzOjtoGhtqM_3000|18|A": [
+  127.1,
+  133.565
+ ],
+ "sivas_bzOjtoGhtqM_3000|18|C": [
+  127.1,
+  133.565
+ ],
+ "sivas_bzOjtoGhtqM_3000|18|B": [
+  127.1,
+  133.565
+ ],
+ "sivas_bzOjtoGhtqM_3000|19|A": [
+  136.0,
+  140.029
+ ],
+ "sivas_bzOjtoGhtqM_3000|19|C": [
+  133.565,
+  140.029
+ ],
+ "sivas_bzOjtoGhtqM_3000|19|B": [
+  134.5,
+  140.029
+ ],
+ "sivas_bzOjtoGhtqM_3000|20|A": [
+  140.03,
+  146.493
+ ],
+ "sivas_bzOjtoGhtqM_3000|20|C": [
+  140.029,
+  146.493
+ ],
+ "sivas_bzOjtoGhtqM_3000|20|B": [
+  144.5,
+  146.493
+ ],
+ "sivas_bzOjtoGhtqM_3000|21|A": [
+  146.49,
+  152.958
+ ],
+ "sivas_bzOjtoGhtqM_3000|21|B": [
+  150.5,
+  152.958
+ ],
+ "sivas_bzOjtoGhtqM_3000|21|C": [
+  146.493,
+  152.958
+ ],
+ "sivas_bzOjtoGhtqM_3000|22|C": [
+  152.958,
+  158.082
+ ],
+ "sivas_bzOjtoGhtqM_3000|22|B": [
+  153.5,
+  158.082
+ ],
+ "sivas_bzOjtoGhtqM_3000|22|A": [
+  153.0,
+  158.082
+ ],
+ "sivas_bzOjtoGhtqM_3000|23|C": [
+  159.01,
+  165.457
+ ],
+ "sivas_bzOjtoGhtqM_3000|23|B": [
+  162.5,
+  165.457
+ ],
+ "sivas_bzOjtoGhtqM_3000|23|A": [
+  159.01,
+  165.457
+ ],
+ "sivas_bzOjtoGhtqM_3000|24|C": [
+  169.0,
+  171.785
+ ],
+ "sivas_bzOjtoGhtqM_3000|24|A": [
+  169.0,
+  171.785
+ ],
+ "sivas_bzOjtoGhtqM_3000|24|B": [
+  169.0,
+  171.785
+ ],
+ "sivas_bzOjtoGhtqM_3000|25|B": [
+  173.56,
+  180.0
+ ],
+ "sivas_bzOjtoGhtqM_3000|25|C": [
+  173.557,
+  180.0
+ ],
+ "sivas_bzOjtoGhtqM_3000|25|A": [
+  175.0,
+  180.0
+ ],
+ "bavul_hYKtmYgIqZo_30|0|C": [
+  1.0,
+  6.333
+ ],
+ "bavul_hYKtmYgIqZo_30|0|B": [
+  0.0,
+  6.333
+ ],
+ "bavul_hYKtmYgIqZo_30|0|A": [
+  0.0,
+  6.333
+ ],
+ "bavul_hYKtmYgIqZo_30|1|A": [
+  6.333,
+  12.666
+ ],
+ "bavul_hYKtmYgIqZo_30|1|B": [
+  9.0,
+  12.666
+ ],
+ "bavul_hYKtmYgIqZo_30|1|C": [
+  7.0,
+  12.666
+ ],
+ "bavul_hYKtmYgIqZo_30|2|A": [
+  12.666,
+  19.0
+ ],
+ "bavul_hYKtmYgIqZo_30|2|C": [
+  15.0,
+  19.0
+ ],
+ "bavul_hYKtmYgIqZo_30|2|B": [
+  14.5,
+  19.0
+ ],
+ "bavul_hYKtmYgIqZo_30|3|B": [
+  19.5,
+  25.333
+ ],
+ "bavul_hYKtmYgIqZo_30|3|C": [
+  19.0,
+  25.333
+ ],
+ "bavul_hYKtmYgIqZo_30|3|A": [
+  19.0,
+  25.333
+ ],
+ "bavul_hYKtmYgIqZo_30|4|B": [
+  28.0,
+  29.967
+ ],
+ "bavul_hYKtmYgIqZo_30|4|C": [
+  25.33,
+  29.967
+ ],
+ "bavul_hYKtmYgIqZo_30|4|A": [
+  25.333,
+  29.967
+ ],
+ "bavul_hYKtmYgIqZo_30|5|A": [
+  30.035,
+  35.982
+ ],
+ "bavul_hYKtmYgIqZo_30|5|C": [
+  30.04,
+  35.982
+ ],
+ "bavul_hYKtmYgIqZo_30|5|B": [
+  33.5,
+  35.982
+ ],
+ "bavul_hYKtmYgIqZo_30|6|C": [
+  36.0,
+  41.928
+ ],
+ "bavul_hYKtmYgIqZo_30|6|B": [
+  39.5,
+  41.928
+ ],
+ "bavul_hYKtmYgIqZo_30|6|A": [
+  35.982,
+  41.928
+ ],
+ "bavul_hYKtmYgIqZo_30|7|C": [
+  41.93,
+  47.875
+ ],
+ "bavul_hYKtmYgIqZo_30|7|B": [
+  46.0,
+  47.875
+ ],
+ "bavul_hYKtmYgIqZo_30|7|A": [
+  41.928,
+  47.875
+ ],
+ "bavul_hYKtmYgIqZo_30|8|C": [
+  48.0,
+  54.894
+ ],
+ "bavul_hYKtmYgIqZo_30|8|B": [
+  49.5,
+  54.894
+ ],
+ "bavul_hYKtmYgIqZo_30|8|A": [
+  47.875,
+  54.894
+ ],
+ "bavul_hYKtmYgIqZo_30|9|C": [
+  60.0,
+  61.912
+ ],
+ "bavul_hYKtmYgIqZo_30|9|A": [
+  54.894,
+  61.912
+ ],
+ "bavul_hYKtmYgIqZo_30|9|B": [
+  55.5,
+  61.912
+ ],
+ "bavul_hYKtmYgIqZo_30|10|C": [
+  68.29,
+  72.087
+ ],
+ "bavul_hYKtmYgIqZo_30|10|B": [
+  68.29,
+  72.087
+ ],
+ "bavul_hYKtmYgIqZo_30|10|A": [
+  68.29,
+  72.087
+ ],
+ "bavul_hYKtmYgIqZo_30|11|B": [
+  85.81,
+  88.777
+ ],
+ "bavul_hYKtmYgIqZo_30|11|A": [
+  85.807,
+  88.777
+ ],
+ "bavul_hYKtmYgIqZo_30|11|C": [
+  85.81,
+  88.777
+ ],
+ "bavul_hYKtmYgIqZo_30|12|B": [
+  93.48,
+  96.083
+ ],
+ "bavul_hYKtmYgIqZo_30|12|C": [
+  93.48,
+  96.083
+ ],
+ "bavul_hYKtmYgIqZo_30|12|A": [
+  93.485,
+  96.083
+ ],
+ "bavul_hYKtmYgIqZo_30|13|A": [
+  96.083,
+  103.375
+ ],
+ "bavul_hYKtmYgIqZo_30|13|B": [
+  100.5,
+  103.375
+ ],
+ "bavul_hYKtmYgIqZo_30|13|C": [
+  96.08,
+  103.375
+ ],
+ "bavul_hYKtmYgIqZo_30|14|A": [
+  103.375,
+  110.666
+ ],
+ "bavul_hYKtmYgIqZo_30|14|B": [
+  105.5,
+  110.666
+ ],
+ "bavul_hYKtmYgIqZo_30|14|C": [
+  103.38,
+  110.666
+ ],
+ "bavul_hYKtmYgIqZo_30|15|A": [
+  110.666,
+  117.958
+ ],
+ "bavul_hYKtmYgIqZo_30|15|B": [
+  116.0,
+  117.958
+ ],
+ "bavul_hYKtmYgIqZo_30|15|C": [
+  110.67,
+  117.958
+ ],
+ "bavul_hYKtmYgIqZo_30|16|A": [
+  117.958,
+  125.483
+ ],
+ "bavul_hYKtmYgIqZo_30|16|B": [
+  120.5,
+  125.483
+ ],
+ "bavul_hYKtmYgIqZo_30|16|C": [
+  118.0,
+  125.483
+ ],
+ "bavul_hYKtmYgIqZo_30|17|A": [
+  125.483,
+  133.008
+ ],
+ "bavul_hYKtmYgIqZo_30|17|B": [
+  125.5,
+  133.008
+ ],
+ "bavul_hYKtmYgIqZo_30|17|C": [
+  128.0,
+  133.008
+ ],
+ "bavul_hYKtmYgIqZo_30|18|B": [
+  134.5,
+  140.533
+ ],
+ "bavul_hYKtmYgIqZo_30|18|A": [
+  133.008,
+  140.533
+ ],
+ "bavul_hYKtmYgIqZo_30|18|C": [
+  135.0,
+  140.533
+ ],
+ "bavul_hYKtmYgIqZo_30|19|A": [
+  140.533,
+  148.058
+ ],
+ "bavul_hYKtmYgIqZo_30|19|B": [
+  143.0,
+  148.058
+ ],
+ "bavul_hYKtmYgIqZo_30|19|C": [
+  144.0,
+  148.058
+ ],
+ "bavul_hYKtmYgIqZo_30|20|B": [
+  156.55,
+  158.42
+ ],
+ "bavul_hYKtmYgIqZo_30|20|A": [
+  156.547,
+  158.42
+ ],
+ "bavul_hYKtmYgIqZo_30|20|C": [
+  156.55,
+  158.42
+ ],
+ "bavul_hYKtmYgIqZo_30|21|C": [
+  164.04,
+  172.019
+ ],
+ "bavul_hYKtmYgIqZo_30|21|A": [
+  164.039,
+  172.019
+ ],
+ "bavul_hYKtmYgIqZo_30|21|B": [
+  164.04,
+  172.019
+ ],
+ "bavul_hYKtmYgIqZo_30|22|C": [
+  172.02,
+  180.0
+ ],
+ "bavul_hYKtmYgIqZo_30|22|A": [
+  172.019,
+  180.0
+ ],
+ "bavul_hYKtmYgIqZo_30|22|B": [
+  172.02,
+  180.0
+ ],
+ "teamul_3HFwnZfNlSs_300|0|B": [
+  0.0,
+  4.192
+ ],
+ "teamul_3HFwnZfNlSs_300|0|C": [
+  0.0,
+  4.192
+ ],
+ "teamul_3HFwnZfNlSs_300|0|A": [
+  0.0,
+  4.192
+ ],
+ "teamul_3HFwnZfNlSs_300|1|C": [
+  4.192,
+  8.384
+ ],
+ "teamul_3HFwnZfNlSs_300|1|B": [
+  4.19,
+  8.384
+ ],
+ "teamul_3HFwnZfNlSs_300|1|A": [
+  6.5,
+  8.384
+ ],
+ "teamul_3HFwnZfNlSs_300|2|B": [
+  21.98,
+  26.24
+ ],
+ "teamul_3HFwnZfNlSs_300|2|C": [
+  21.985,
+  26.24
+ ],
+ "teamul_3HFwnZfNlSs_300|2|A": [
+  24.5,
+  26.24
+ ],
+ "teamul_3HFwnZfNlSs_300|3|B": [
+  26.24,
+  30.28
+ ],
+ "teamul_3HFwnZfNlSs_300|3|A": [
+  28.5,
+  30.28
+ ],
+ "teamul_3HFwnZfNlSs_300|3|C": [
+  26.24,
+  30.28
+ ],
+ "teamul_3HFwnZfNlSs_300|4|B": [
+  30.28,
+  37.76
+ ],
+ "teamul_3HFwnZfNlSs_300|4|C": [
+  30.28,
+  37.76
+ ],
+ "teamul_3HFwnZfNlSs_300|4|A": [
+  34.5,
+  37.76
+ ],
+ "teamul_3HFwnZfNlSs_300|5|A": [
+  39.5,
+  45.24
+ ],
+ "teamul_3HFwnZfNlSs_300|5|C": [
+  37.76,
+  45.24
+ ],
+ "teamul_3HFwnZfNlSs_300|5|B": [
+  40.0,
+  45.24
+ ],
+ "teamul_3HFwnZfNlSs_300|6|C": [
+  45.24,
+  47.313
+ ],
+ "teamul_3HFwnZfNlSs_300|6|B": [
+  45.24,
+  47.313
+ ],
+ "teamul_3HFwnZfNlSs_300|6|A": [
+  45.24,
+  47.313
+ ],
+ "teamul_3HFwnZfNlSs_300|7|B": [
+  49.8,
+  51.972
+ ],
+ "teamul_3HFwnZfNlSs_300|7|A": [
+  49.8,
+  51.972
+ ],
+ "teamul_3HFwnZfNlSs_300|7|C": [
+  49.795,
+  51.972
+ ],
+ "teamul_3HFwnZfNlSs_300|8|A": [
+  53.32,
+  58.541
+ ],
+ "teamul_3HFwnZfNlSs_300|8|C": [
+  53.322,
+  58.541
+ ],
+ "teamul_3HFwnZfNlSs_300|8|B": [
+  55.0,
+  58.541
+ ],
+ "teamul_3HFwnZfNlSs_300|9|C": [
+  58.541,
+  63.76
+ ],
+ "teamul_3HFwnZfNlSs_300|9|B": [
+  60.0,
+  63.76
+ ],
+ "teamul_3HFwnZfNlSs_300|9|A": [
+  59.5,
+  63.76
+ ],
+ "teamul_3HFwnZfNlSs_300|10|A": [
+  64.5,
+  67.48
+ ],
+ "teamul_3HFwnZfNlSs_300|10|B": [
+  63.76,
+  67.48
+ ],
+ "teamul_3HFwnZfNlSs_300|10|C": [
+  63.76,
+  67.48
+ ],
+ "teamul_3HFwnZfNlSs_300|11|B": [
+  67.48,
+  75.42
+ ],
+ "teamul_3HFwnZfNlSs_300|11|A": [
+  68.0,
+  75.42
+ ],
+ "teamul_3HFwnZfNlSs_300|11|C": [
+  67.48,
+  75.42
+ ],
+ "teamul_3HFwnZfNlSs_300|12|B": [
+  77.0,
+  83.36
+ ],
+ "teamul_3HFwnZfNlSs_300|12|C": [
+  75.42,
+  83.36
+ ],
+ "teamul_3HFwnZfNlSs_300|12|A": [
+  78.5,
+  83.36
+ ],
+ "teamul_3HFwnZfNlSs_300|13|B": [
+  83.36,
+  85.705
+ ],
+ "teamul_3HFwnZfNlSs_300|13|C": [
+  83.36,
+  85.705
+ ],
+ "teamul_3HFwnZfNlSs_300|13|A": [
+  83.5,
+  85.705
+ ],
+ "teamul_3HFwnZfNlSs_300|14|B": [
+  97.65,
+  99.525
+ ],
+ "teamul_3HFwnZfNlSs_300|14|A": [
+  97.65,
+  99.525
+ ],
+ "teamul_3HFwnZfNlSs_300|14|C": [
+  97.653,
+  99.525
+ ],
+ "teamul_3HFwnZfNlSs_300|15|B": [
+  104.25,
+  105.854
+ ],
+ "teamul_3HFwnZfNlSs_300|15|C": [
+  104.251,
+  105.854
+ ],
+ "teamul_3HFwnZfNlSs_300|15|A": [
+  104.25,
+  105.854
+ ],
+ "teamul_3HFwnZfNlSs_300|16|A": [
+  108.5,
+  110.56
+ ],
+ "teamul_3HFwnZfNlSs_300|16|C": [
+  106.732,
+  110.56
+ ],
+ "teamul_3HFwnZfNlSs_300|16|B": [
+  108.0,
+  110.56
+ ],
+ "teamul_3HFwnZfNlSs_300|17|B": [
+  110.56,
+  115.96
+ ],
+ "teamul_3HFwnZfNlSs_300|17|C": [
+  110.56,
+  115.96
+ ],
+ "teamul_3HFwnZfNlSs_300|17|A": [
+  113.5,
+  115.96
+ ],
+ "teamul_3HFwnZfNlSs_300|18|A": [
+  117.5,
+  119.68
+ ],
+ "teamul_3HFwnZfNlSs_300|18|C": [
+  115.96,
+  119.68
+ ],
+ "teamul_3HFwnZfNlSs_300|18|B": [
+  116.0,
+  119.68
+ ],
+ "teamul_3HFwnZfNlSs_300|19|B": [
+  120.0,
+  124.04
+ ],
+ "teamul_3HFwnZfNlSs_300|19|C": [
+  119.68,
+  124.04
+ ],
+ "teamul_3HFwnZfNlSs_300|19|A": [
+  121.5,
+  124.04
+ ],
+ "teamul_3HFwnZfNlSs_300|20|B": [
+  124.04,
+  131.594
+ ],
+ "teamul_3HFwnZfNlSs_300|20|C": [
+  124.04,
+  131.594
+ ],
+ "teamul_3HFwnZfNlSs_300|20|A": [
+  127.5,
+  131.594
+ ],
+ "teamul_3HFwnZfNlSs_300|21|A": [
+  131.59,
+  139.148
+ ],
+ "teamul_3HFwnZfNlSs_300|21|C": [
+  131.594,
+  139.148
+ ],
+ "teamul_3HFwnZfNlSs_300|21|B": [
+  133.0,
+  139.148
+ ],
+ "teamul_3HFwnZfNlSs_300|22|C": [
+  144.303,
+  148.244
+ ],
+ "teamul_3HFwnZfNlSs_300|22|A": [
+  144.3,
+  148.244
+ ],
+ "teamul_3HFwnZfNlSs_300|22|B": [
+  144.3,
+  148.244
+ ],
+ "teamul_3HFwnZfNlSs_300|23|C": [
+  149.02,
+  151.315
+ ],
+ "teamul_3HFwnZfNlSs_300|23|A": [
+  149.02,
+  151.315
+ ],
+ "teamul_3HFwnZfNlSs_300|23|B": [
+  149.02,
+  151.315
+ ],
+ "teamul_3HFwnZfNlSs_300|24|C": [
+  157.829,
+  161.886
+ ],
+ "teamul_3HFwnZfNlSs_300|24|A": [
+  157.83,
+  161.886
+ ],
+ "teamul_3HFwnZfNlSs_300|24|B": [
+  157.83,
+  161.886
+ ],
+ "teamul_3HFwnZfNlSs_300|25|B": [
+  168.0,
+  173.05
+ ],
+ "teamul_3HFwnZfNlSs_300|25|A": [
+  167.06,
+  173.05
+ ],
+ "teamul_3HFwnZfNlSs_300|25|C": [
+  167.06,
+  173.05
+ ],
+ "teamul_3HFwnZfNlSs_300|26|C": [
+  173.827,
+  176.51
+ ],
+ "teamul_3HFwnZfNlSs_300|26|A": [
+  174.0,
+  176.51
+ ],
+ "teamul_3HFwnZfNlSs_300|26|B": [
+  174.0,
+  176.51
+ ]
+}

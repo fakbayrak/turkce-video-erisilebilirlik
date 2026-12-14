@@ -1,6 +1,18 @@
 {
- "note": "Ayarlar yalnız dev kliplerinde yapılır; test klipleri yalnız ölçüm içindir, sonuçlarına göre ayar yapılmaz.",
- "dev": ["sivas_bzOjtoGhtqM_900", "cd_8qpR3Xbqq6A_1416"],
- "test": ["sivas_bzOjtoGhtqM_3000", "bavul_hYKtmYgIqZo_30", "teamul_3HFwnZfNlSs_300"],
- "reserve": ["azad_sJ88qm8SaJ4_300", "babamin_4sF4KLj9qYg_300", "yerdekiler_huqBz7K8REQ_180", "zeytin_wtBOL4AnGC4_60"]
+ "note": "Ayarlar yalnız dev kliplerinde yapılır; test klipleri yalnız ölçüm içindir, sonuçlarına göre ayar yapılmaz. yerdekiler 2026-12-08 dev'e taşındı (betimleme düzeltme 2 ayarları onda yapıldı).",
+ "dev": [
+  "sivas_bzOjtoGhtqM_900",
+  "cd_8qpR3Xbqq6A_1416",
+  "yerdekiler_huqBz7K8REQ_180"
+ ],
+ "test": [
+  "sivas_bzOjtoGhtqM_3000",
+  "bavul_hYKtmYgIqZo_30",
+  "teamul_3HFwnZfNlSs_300"
+ ],
+ "reserve": [
+  "azad_sJ88qm8SaJ4_300",
+  "babamin_4sF4KLj9qYg_300",
+  "zeytin_wtBOL4AnGC4_60"
+ ]
 }
