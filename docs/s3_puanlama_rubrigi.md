@@ -17,27 +17,30 @@ Her satır, bir diyalog boşluğu için bir sistemin yazdığı betimlemedir. Ay
 ## 3. Boyutlar ve çapalar
 
 2 ve 4 ara durumlardır: iki çapa arasında kalıyorsa ara değeri verin.
+Örnekler dev klibi *Sivas* 15:00–18:00'dan (`sivas_bzOjtoGhtqM_900`, puanlanacak kliplerde yok) gerçek sistem çıktılarıdır; köşeli parantez klip içi saniyedir. "Olay" atıfları bu klibin elle yazılmış olay listesine (`data/annotations/sivas_bzOjtoGhtqM_900.events.json`) aittir.
 
 ### Doğruluk: söylenen ekranda gerçekten var mı?
-- **5:** Her söylenen ekranda var; kişi, eylem, nesne doğru. *"Kadın kapıyı açıp içeri giriyor."* (kadın gerçekten giriyor)
-- **3:** Çoğu doğru, bir parça yanlış ya da kesin olmayan tahmin. *"Kadın kapıyı açıp ağlayarak giriyor."* (girişi doğru, ağlama yok)
-- **1:** Ana içerik uydurma ya da yanlış kişi/eylem. *"Çocuk arabaya biniyor."* (sahnede çocuk yok, kadın yürüyor)
+- **5:** Her söylenen ekranda var; kişi, eylem, nesne doğru. *"Bıyıklı adam kahverengi bir atın yanından geçiyor."* [105–112] (adam gerçekten atın yanından geçiyor)
+- **3:** Çoğu doğru, bir parça yanlış ya da kesin olmayan tahmin. *"Sakallı adam pencereden dışarı bakıp çocuğa yöneliyor."* [4–9] (adam bakıyor, ama çocuğa yönelmiyor)
+- **1:** Ana içerik uydurma ya da yanlış kişi/eylem. *"Adam yıkık duvarların arasında yürüyor."* [89–105] (o aralıkta yürüyen bir adam ve yıkık duvar yok)
 
 ### Önem: o anda anlatılması gereken en önemli görsel bilgi seçilmiş mi?
-- **5:** Hikâyeyi ya da anlamı belirleyen olay anlatılmış. *"Adam cebinden bir silah çıkarıp masaya bırakıyor."*
-- **3:** Sahneyle ilgili ama ikincil bir bilgi; asıl olay anlatılmamış ya da yalnız kısmen. *"Adam elini cebine atıyor."* (cepten çıkan şey söylenmemiş)
-- **1:** Önemsiz ayrıntı; asıl olay kaçmış. *"Masanın üstünde mavi bir örtü var."* (aynı anda silah çıkıyor)
+- **5:** Hikâyeyi ya da anlamı belirleyen olay anlatılmış. *"Bıyıklı adam ceketini asıyor."* [145–168] (eve dönen adamın yerleşmesi; olay E10)
+- **3:** Sahneyle ilgili ama ikincil bir bilgi; asıl olay anlatılmamış ya da yalnız kısmen. *"Bıyıklı adam kahverengi bir atın yanından geçiyor."* [105–112] (doğru, ama atı eliyle sıvazlaması, yani adamın ata yakınlığı söylenmemiş; olay E4)
+- **1:** Önemsiz ayrıntı; asıl olay kaçmış. *"İnek yeri eşeliyor, at başı eğik."* [144–168] (aynı aralıkta adam ceketini çıkarıp asıyor, söylenmemiş)
+
+Aynı cümle bir boyutta 5, diğerinde 3 olabilir (yukarıdaki at cümlesi gibi): boyutlar birbirinden bağımsızdır.
 
 ### Anlaşılırlık: görmeyen dinleyici kimin ne yaptığını anlıyor mu?
-- **5:** Özne ve eylem açık, Türkçe doğal, tek dinlemede anlaşılır. *"Yaşlı adam bahçe kapısını kapatıp eve yürüyor."*
-- **3:** Anlaşılır ama özne belirsiz, cümle ağır ya da biraz yapay. *"Kapatılıp yürünüyor ve eve doğru gidiliyor."*
-- **1:** Kimin ne yaptığı anlaşılmıyor; bozuk ya da çevrilmiş gibi Türkçe. *"O ona onu verdiği şeyle orada olan."*
+- **5:** Özne ve eylem açık, Türkçe doğal, tek dinlemede anlaşılır. *"Bıyıklı adam içeri giriyor, at dışarıda bekliyor."* [125–132]
+- **3:** Anlaşılır ama özne belirsiz, cümle ağır ya da biraz yapay. *"Karanlıkta sobada ateş yakan el seçilir."* [132–138] (kimin eli belirsiz, "seçilir" yapay)
+- **1:** Kimin ne yaptığı anlaşılmıyor; bozuk ya da çevrilmiş gibi Türkçe. *"O ona onu verdiği şeyle orada olan."* (uydurma örnek: sistemlerde bu düzeyde bozuk cümle görülmedi)
 
 ### Zamanlama: anlatılan olay bu boşluğun zamanına mı ait?
 Sayfa betimlemenin boşluk içinde tam hangi saniyede başladığını göstermez (gizlilik için). Bu yüzden yalnız şuna bakın: anlatılan olay bu boşlukta (Başlangıç–Bitiş arasında) ya da hemen çevresinde mi oluyor? Boşluk içindeki saniye düzeyinde yerleşim otomatik ölçülür.
-- **5:** Anlatılan olay tam bu boşlukta ya da hemen ardından gerçekleşiyor. *(Betimleme "kız merdivenden iniyor" derken kız iniyor.)*
-- **3:** Olaydan belirgin erken ya da geç, ama dinleyici ilişkiyi kurabilir. *("Kız merdivenden iniyor" deniyor, kız birkaç saniye sonra iniyor.)*
-- **1:** Olay boşluktan çok önce/sonra; dinleyiciyi yanıltır. *("Adam kapıdan çıkıyor" deniyor, adam çoktan çıkmış ve diyalog başka konuda.)*
+- **5:** Anlatılan olay tam bu boşlukta ya da hemen ardından gerçekleşiyor. *"Bıyıklı adam ceketini asıyor."* [145–168] (adam bu aralıkta ceketini asıyor)
+- **3:** Olaydan belirgin erken ya da geç, ama dinleyici ilişkiyi kurabilir. *(Uydurma örnek: "Kız merdivenden iniyor" deniyor, kız birkaç saniye sonra iniyor.)*
+- **1:** Olay boşluktan çok önce/sonra; dinleyiciyi yanıltır. *(Uydurma örnek: "Adam kapıdan çıkıyor" deniyor, adam çoktan çıkmış ve diyalog başka konuda.)*
 
 ## 4. "(boş)" satırı
 
@@ -59,4 +62,10 @@ Boşluk başına bir kez, o boşluğun **ilk satırına** A/B/C yazın. Eşitlik
 
 ## 7. Ön deneme
 
-İki puanlayıcı önce aynı ~20 satırı birbirinden bağımsız puanlar. Uyuşma Krippendorff alfa ile ölçülür; düşük çıkan boyutların çapaları tartışılıp düzeltilir, sonra asıl puanlamaya geçilir. Uyuşmayı ölçenler insan puanlayıcılardır; LLM hakemi ayrı bir ölçüttür ve bu uyuşmaya dahil değildir.
+İki puanlayıcı önce aynı 20 satırı birbirinden bağımsız puanlar. Uyuşma her boyut için Krippendorff alfa (sıralı) ile ölçülür; alfa 0,67'nin altında kalan boyutların çapaları tartışılıp düzeltilir, sonra asıl puanlamaya geçilir. Uyuşmayı ölçenler insan puanlayıcılardır; LLM hakemi ayrı bir ölçüttür ve bu uyuşmaya dahil değildir.
+
+## 8. Puanlayıcılar ve iş bölümü
+
+- **Puanlayıcı 1 (Faruk):** 228 satırın tamamı (76 boşluk). Tahmini süre ~3 saat, 2 oturum.
+- **Puanlayıcı 2 (ikinci insan):** 20 satırlık ön deneme + rastgele seçilmiş 25 boşluk (75 satır). Tahmini süre ~1–1,5 saat. İnsanlar arası alfa bu ortak satırlardan hesaplanır.
+- **LLM paneli (3–4 model):** 228 satırın tamamı, aynı rubrikle. Video gören model (Gemini, Vertex) ile kare gören modeller (Qwen-VL, GLM-4.6V) ve Claude. Panel insan puanlayıcı sayılmaz: panelin insanlarla uyuşması raporda ayrı bir bulgudur ve #29'daki LLM-hakem metriğine girer. Not: Gemini S2'nin yazar modelidir; panel sonuçları Gemini'li ve Gemini'siz ayrıca raporlanır.
