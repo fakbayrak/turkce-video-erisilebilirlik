@@ -1,0 +1,2653 @@
+[
+ {
+  "no": 37,
+  "cumle": "Eller kırmızı telefonu tutuyor; ekranda kayıtlar yarın bitiyor.",
+  "onerilen": [
+   {
+    "yuklem": "tutmak",
+    "yuklem_yuzey": "tutuyor",
+    "ozne": "Eller",
+    "ozne_dusuk": false,
+    "nesne": "kırmızı telefonu",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "bitmek",
+    "yuklem_yuzey": "bitiyor",
+    "ozne": "kayıtlar",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "ekranda",
+    "zaman": "yarın",
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S0",
+   "bosluk": 4
+  }
+ },
+ {
+  "no": 38,
+  "cumle": "Siyah giysili, başörtülü kadın çantayı kucağında tutup odanın içine girer, durur.",
+  "onerilen": [
+   {
+    "yuklem": "tutmak",
+    "yuklem_yuzey": "tutup",
+    "ozne": "Siyah giysili, başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": "çantayı",
+    "alici": null,
+    "arac": null,
+    "yer": "kucağında",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "girmek",
+    "yuklem_yuzey": "girer",
+    "ozne": "Siyah giysili, başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "odanın içine",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "durmak",
+    "yuklem_yuzey": "durur",
+    "ozne": "Siyah giysili, başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S0",
+   "bosluk": 8
+  }
+ },
+ {
+  "no": 39,
+  "cumle": "Kadın çantadan cep telefonunu çıkarır, açar ve sağ kulağına götürür.",
+  "onerilen": [
+   {
+    "yuklem": "çıkarmak",
+    "yuklem_yuzey": "çıkarır",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": "cep telefonunu",
+    "alici": null,
+    "arac": null,
+    "yer": "çantadan",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "açmak",
+    "yuklem_yuzey": "açar",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": "cep telefonunu",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "götürmek",
+    "yuklem_yuzey": "götürür",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": "cep telefonunu",
+    "alici": null,
+    "arac": null,
+    "yer": "sağ kulağına",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S0",
+   "bosluk": 9
+  }
+ },
+ {
+  "no": 40,
+  "cumle": "Gri bir valiz, desenli halının ortasında sessizce duruyor.",
+  "onerilen": [
+   {
+    "yuklem": "durmak",
+    "yuklem_yuzey": "duruyor",
+    "ozne": "Gri bir valiz",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "desenli halının ortasında",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S0",
+   "bosluk": 15
+  }
+ },
+ {
+  "no": 41,
+  "cumle": "Başörtülü kadın balkona girip ellerini silkeliyor.",
+  "onerilen": [
+   {
+    "yuklem": "girmek",
+    "yuklem_yuzey": "girip",
+    "ozne": "Başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "balkona",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "silkelemek",
+    "yuklem_yuzey": "silkeliyor",
+    "ozne": "Başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": "ellerini",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S1",
+   "bosluk": 0
+  }
+ },
+ {
+  "no": 42,
+  "cumle": "Başörtülü kadın kıyafeti asıp telefonuna bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "asmak",
+    "yuklem_yuzey": "asıp",
+    "ozne": "Başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": "kıyafeti",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "telefonuna",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S1",
+   "bosluk": 3
+  }
+ },
+ {
+  "no": 43,
+  "cumle": "Kadın sağa yürür.",
+  "onerilen": [
+   {
+    "yuklem": "yürümek",
+    "yuklem_yuzey": "yürür",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "sağa",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S1",
+   "bosluk": 9
+  }
+ },
+ {
+  "no": 44,
+  "cumle": "Kadın giysiyi bavula koyar.",
+  "onerilen": [
+   {
+    "yuklem": "koymak",
+    "yuklem_yuzey": "koyar",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": "giysiyi",
+    "alici": null,
+    "arac": null,
+    "yer": "bavula",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S1",
+   "bosluk": 11
+  }
+ },
+ {
+  "no": 45,
+  "cumle": "Gri başörtülü kadın aynaya bakıp başörtüsünü düzeltiyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıp",
+    "ozne": "Gri başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "aynaya",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "düzeltmek",
+    "yuklem_yuzey": "düzeltiyor",
+    "ozne": "Gri başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": "başörtüsünü",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S1",
+   "bosluk": 16
+  }
+ },
+ {
+  "no": 46,
+  "cumle": "Kadın bavuluyla çıkıp ayakkabıları bırakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "çıkmak",
+    "yuklem_yuzey": "çıkıp",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": "bavuluyla",
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "bırakmak",
+    "yuklem_yuzey": "bırakıyor",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": "ayakkabıları",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S1",
+   "bosluk": 18
+  }
+ },
+ {
+  "no": 47,
+  "cumle": "Hırkalı kadın balkona çıkıp hortumu leğene koyuyor.",
+  "onerilen": [
+   {
+    "yuklem": "çıkmak",
+    "yuklem_yuzey": "çıkıp",
+    "ozne": "Hırkalı kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "balkona",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "koymak",
+    "yuklem_yuzey": "koyuyor",
+    "ozne": "Hırkalı kadın",
+    "ozne_dusuk": false,
+    "nesne": "hortumu",
+    "alici": null,
+    "arac": null,
+    "yer": "leğene",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 0
+  }
+ },
+ {
+  "no": 48,
+  "cumle": "Telefon ekranında: Birgül: Okul işini ne yaptın? Kayıtlar yarın sona eriyo.",
+  "onerilen": [
+   {
+    "yuklem": "yapmak",
+    "yuklem_yuzey": "yaptın",
+    "ozne": "Birgül",
+    "ozne_dusuk": false,
+    "nesne": "Okul işini",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "soru",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "sona ermek",
+    "yuklem_yuzey": "sona eriyo",
+    "ozne": "Kayıtlar",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": "yarın",
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 3
+  }
+ },
+ {
+  "no": 49,
+  "cumle": "Kadın ekrana bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "ekrana",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 4
+  }
+ },
+ {
+  "no": 50,
+  "cumle": "Yaşlı kadın telefonu alıp kulağına götürüyor.",
+  "onerilen": [
+   {
+    "yuklem": "almak",
+    "yuklem_yuzey": "alıp",
+    "ozne": "Yaşlı kadın",
+    "ozne_dusuk": false,
+    "nesne": "telefonu",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "götürmek",
+    "yuklem_yuzey": "götürüyor",
+    "ozne": "Yaşlı kadın",
+    "ozne_dusuk": false,
+    "nesne": "telefonu",
+    "alici": null,
+    "arac": null,
+    "yer": "kulağına",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 9
+  }
+ },
+ {
+  "no": 51,
+  "cumle": "Kadın sepetle gelip diz çöker.",
+  "onerilen": [
+   {
+    "yuklem": "gelmek",
+    "yuklem_yuzey": "gelip",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": "sepetle",
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "diz çökmek",
+    "yuklem_yuzey": "çöker",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 10
+  }
+ },
+ {
+  "no": 52,
+  "cumle": "Yazı: Aleyküm selam, selamımı söyle.",
+  "onerilen": [
+   {
+    "yuklem": "söylemek",
+    "yuklem_yuzey": "söyle",
+    "ozne": "Kadın",
+    "ozne_dusuk": true,
+    "nesne": "selamımı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "emir",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 11
+  }
+ },
+ {
+  "no": 53,
+  "cumle": "Yazı: Allaha emanet olun.",
+  "onerilen": [
+   {
+    "yuklem": "emanet olmak",
+    "yuklem_yuzey": "emanet olun",
+    "ozne": "Kadın",
+    "ozne_dusuk": true,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "emir",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 12
+  }
+ },
+ {
+  "no": 54,
+  "cumle": "Kadın aynada başörtüsünü düzeltiyor.",
+  "onerilen": [
+   {
+    "yuklem": "düzeltmek",
+    "yuklem_yuzey": "düzeltiyor",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": "başörtüsünü",
+    "alici": null,
+    "arac": null,
+    "yer": "aynada",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 16
+  }
+ },
+ {
+  "no": 55,
+  "cumle": "Kadın aralık kapıdan çıkıp valizi yere bırakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "çıkmak",
+    "yuklem_yuzey": "çıkıp",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "aralık kapıdan",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "bırakmak",
+    "yuklem_yuzey": "bırakıyor",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": "valizi",
+    "alici": null,
+    "arac": null,
+    "yer": "yere",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 18
+  }
+ },
+ {
+  "no": 56,
+  "cumle": "Kadın kapıya dönüyor, genç adam çıkıyor.",
+  "onerilen": [
+   {
+    "yuklem": "dönmek",
+    "yuklem_yuzey": "dönüyor",
+    "ozne": "Kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "kapıya",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "çıkmak",
+    "yuklem_yuzey": "çıkıyor",
+    "ozne": "genç adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 19
+  }
+ },
+ {
+  "no": 57,
+  "cumle": "Genç ayakkabılarını giyip asansör düğmesine basıyor.",
+  "onerilen": [
+   {
+    "yuklem": "giymek",
+    "yuklem_yuzey": "giyip",
+    "ozne": "Genç",
+    "ozne_dusuk": false,
+    "nesne": "ayakkabılarını",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "basmak",
+    "yuklem_yuzey": "basıyor",
+    "ozne": "Genç",
+    "ozne_dusuk": false,
+    "nesne": "asansör düğmesine",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 21
+  }
+ },
+ {
+  "no": 58,
+  "cumle": "Genç valizi alıp asansöre yürür. Kadınlar ardından bakar.",
+  "onerilen": [
+   {
+    "yuklem": "almak",
+    "yuklem_yuzey": "alıp",
+    "ozne": "Genç",
+    "ozne_dusuk": false,
+    "nesne": "valizi",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "yürümek",
+    "yuklem_yuzey": "yürür",
+    "ozne": "Genç",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "asansöre",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakar",
+    "ozne": "Kadınlar",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "bavul_hYKtmYgIqZo_30",
+   "sistem": "S2",
+   "bosluk": 22
+  }
+ },
+ {
+  "no": 59,
+  "cumle": "İki çocuk mavi örtüde yatıyor; sağdaki yavaşça dönüyor.",
+  "onerilen": [
+   {
+    "yuklem": "yatmak",
+    "yuklem_yuzey": "yatıyor",
+    "ozne": "İki çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "mavi örtüde",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "dönmek",
+    "yuklem_yuzey": "dönüyor",
+    "ozne": "sağdaki",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": "yavaşça",
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 0
+  }
+ },
+ {
+  "no": 60,
+  "cumle": "Küçük çocuk mavi örtüde yüzüstü, kıpırdamadan bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "Küçük çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": "kıpırdamadan",
+    "yer": "mavi örtüde",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 2
+  }
+ },
+ {
+  "no": 61,
+  "cumle": "Çocuk mavi kapıya koşar.",
+  "onerilen": [
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşar",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "mavi kapıya",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 8
+  }
+ },
+ {
+  "no": 62,
+  "cumle": "Bir çocuk mavi kapılı çitten kaçar; ardından mezarlıkta iki çocuk ve beyaz köpek koşar.",
+  "onerilen": [
+   {
+    "yuklem": "kaçmak",
+    "yuklem_yuzey": "kaçar",
+    "ozne": "Bir çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "mavi kapılı çitten",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşar",
+    "ozne": "iki çocuk ve beyaz köpek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "mezarlıkta",
+    "zaman": "ardından",
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 9
+  }
+ },
+ {
+  "no": 63,
+  "cumle": "İki çocuk ve köpek çöplükte koşup tepedeki çocuklara yaklaşır.",
+  "onerilen": [
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşup",
+    "ozne": "İki çocuk ve köpek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "çöplükte",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "yaklaşmak",
+    "yuklem_yuzey": "yaklaşır",
+    "ozne": "İki çocuk ve köpek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": "tepedeki çocuklara",
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 12
+  }
+ },
+ {
+  "no": 64,
+  "cumle": "Çocuklar beton yapıda duruyor. Bir çocuk kayıp düşer, diğerleri hareketlenir.",
+  "onerilen": [
+   {
+    "yuklem": "durmak",
+    "yuklem_yuzey": "duruyor",
+    "ozne": "Çocuklar",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "beton yapıda",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "kayıp düşmek",
+    "yuklem_yuzey": "düşer",
+    "ozne": "Bir çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "hareketlenmek",
+    "yuklem_yuzey": "hareketlenir",
+    "ozne": "diğerleri",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 13
+  }
+ },
+ {
+  "no": 65,
+  "cumle": "Çocuk köpeğin ipini tutuyor, köpek başını kaldırıp bakıyor.",
+  "onerilen": [
+   {
+    "yuklem": "tutmak",
+    "yuklem_yuzey": "tutuyor",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": "köpeğin ipini",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "kaldırmak",
+    "yuklem_yuzey": "kaldırıp",
+    "ozne": "köpek",
+    "ozne_dusuk": false,
+    "nesne": "başını",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıyor",
+    "ozne": "köpek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 17
+  }
+ },
+ {
+  "no": 66,
+  "cumle": "Beyaz köpek koşarak ilerler, sonra kahverengi köpekle çarpışır ve kavga eder.",
+  "onerilen": [
+   {
+    "yuklem": "ilerlemek",
+    "yuklem_yuzey": "ilerler",
+    "ozne": "Beyaz köpek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": "koşarak",
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "çarpışmak",
+    "yuklem_yuzey": "çarpışır",
+    "ozne": "Beyaz köpek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": "kahverengi köpekle",
+    "yer": null,
+    "zaman": "sonra",
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "kavga etmek",
+    "yuklem_yuzey": "kavga eder",
+    "ozne": "Beyaz köpek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 18
+  }
+ },
+ {
+  "no": 67,
+  "cumle": "Yeşil ceketli kişi köpekleri ayırmaya çalışırken düşer.",
+  "onerilen": [
+   {
+    "yuklem": "ayırmak",
+    "yuklem_yuzey": "ayırmaya",
+    "ozne": "Yeşil ceketli kişi",
+    "ozne_dusuk": false,
+    "nesne": "köpekleri",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "çalışmak",
+    "yuklem_yuzey": "çalışırken",
+    "ozne": "Yeşil ceketli kişi",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "düşmek",
+    "yuklem_yuzey": "düşer",
+    "ozne": "Yeşil ceketli kişi",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 19
+  }
+ },
+ {
+  "no": 68,
+  "cumle": "Kız ve bir erkek çocuk, tepenin üstünden yamaçtan aşağı koşarak uzaklaşıyor.",
+  "onerilen": [
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşarak",
+    "ozne": "Kız ve bir erkek çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "tepenin üstünden yamaçtan aşağı",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "uzaklaşmak",
+    "yuklem_yuzey": "uzaklaşıyor",
+    "ozne": "Kız ve bir erkek çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 23
+  }
+ },
+ {
+  "no": 69,
+  "cumle": "Çocuklar koyunu tutuyor, biri başına dokunuyor.",
+  "onerilen": [
+   {
+    "yuklem": "tutmak",
+    "yuklem_yuzey": "tutuyor",
+    "ozne": "Çocuklar",
+    "ozne_dusuk": false,
+    "nesne": "koyunu",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "dokunmak",
+    "yuklem_yuzey": "dokunuyor",
+    "ozne": "biri",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "başına",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S0",
+   "bosluk": 24
+  }
+ },
+ {
+  "no": 70,
+  "cumle": "İki çocuk yatıyor; biri diğerinin elini tutuyor.",
+  "onerilen": [
+   {
+    "yuklem": "yatmak",
+    "yuklem_yuzey": "yatıyor",
+    "ozne": "İki çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "tutmak",
+    "yuklem_yuzey": "tutuyor",
+    "ozne": "biri",
+    "ozne_dusuk": false,
+    "nesne": "diğerinin elini",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S1",
+   "bosluk": 0
+  }
+ },
+ {
+  "no": 71,
+  "cumle": "Mavi kapüşonlu çocuk doğrulup oturuyor, sonra kayıp gidiyor.",
+  "onerilen": [
+   {
+    "yuklem": "doğrulmak",
+    "yuklem_yuzey": "doğrulup",
+    "ozne": "Mavi kapüşonlu çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "oturmak",
+    "yuklem_yuzey": "oturuyor",
+    "ozne": "Mavi kapüşonlu çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "kayıp gitmek",
+    "yuklem_yuzey": "kayıp gidiyor",
+    "ozne": "Mavi kapüşonlu çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": "sonra",
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S1",
+   "bosluk": 1
+  }
+ },
+ {
+  "no": 72,
+  "cumle": "Çocuk sağa koşuyor.",
+  "onerilen": [
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşuyor",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "sağa",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S1",
+   "bosluk": 8
+  }
+ },
+ {
+  "no": 73,
+  "cumle": "Köpek çocuğu sürüklüyor.",
+  "onerilen": [
+   {
+    "yuklem": "sürüklemek",
+    "yuklem_yuzey": "sürüklüyor",
+    "ozne": "Köpek",
+    "ozne_dusuk": false,
+    "nesne": "çocuğu",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S1",
+   "bosluk": 10
+  }
+ },
+ {
+  "no": 74,
+  "cumle": "Çocuklar yüksekten köpekleri izliyor.",
+  "onerilen": [
+   {
+    "yuklem": "izlemek",
+    "yuklem_yuzey": "izliyor",
+    "ozne": "Çocuklar",
+    "ozne_dusuk": false,
+    "nesne": "köpekleri",
+    "alici": null,
+    "arac": null,
+    "yer": "yüksekten",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S1",
+   "bosluk": 22
+  }
+ },
+ {
+  "no": 75,
+  "cumle": "Çocuklar köpeği seviyor.",
+  "onerilen": [
+   {
+    "yuklem": "sevmek",
+    "yuklem_yuzey": "seviyor",
+    "ozne": "Çocuklar",
+    "ozne_dusuk": false,
+    "nesne": "köpeği",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S1",
+   "bosluk": 24
+  }
+ },
+ {
+  "no": 76,
+  "cumle": "Boz renkli köpek çimenlikte yürüyor.",
+  "onerilen": [
+   {
+    "yuklem": "yürümek",
+    "yuklem_yuzey": "yürüyor",
+    "ozne": "Boz renkli köpek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "çimenlikte",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S1",
+   "bosluk": 25
+  }
+ },
+ {
+  "no": 77,
+  "cumle": "Köpeğin ardından, çocuklar aşağıdaki mavi kapıdan çıkar.",
+  "onerilen": [
+   {
+    "yuklem": "çıkmak",
+    "yuklem_yuzey": "çıkar",
+    "ozne": "çocuklar",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "aşağıdaki mavi kapıdan",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S2",
+   "bosluk": 5
+  }
+ },
+ {
+  "no": 78,
+  "cumle": "Tepedeki beton yapıda bekleyen çocuklara koşarlar.",
+  "onerilen": [
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşarlar",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": "Tepedeki beton yapıda bekleyen çocuklara",
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S2",
+   "bosluk": 12
+  }
+ },
+ {
+  "no": 79,
+  "cumle": "Mavi montlu çocuk köpekle koşuyor.",
+  "onerilen": [
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşuyor",
+    "ozne": "Mavi montlu çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": "köpekle",
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S2",
+   "bosluk": 14
+  }
+ },
+ {
+  "no": 80,
+  "cumle": "İki çocuk beyaz köpeği tutuyor.",
+  "onerilen": [
+   {
+    "yuklem": "tutmak",
+    "yuklem_yuzey": "tutuyor",
+    "ozne": "İki çocuk",
+    "ozne_dusuk": false,
+    "nesne": "beyaz köpeği",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S2",
+   "bosluk": 17
+  }
+ },
+ {
+  "no": 81,
+  "cumle": "Beyaz köpek onu bastırıyor.",
+  "onerilen": [
+   {
+    "yuklem": "bastırmak",
+    "yuklem_yuzey": "bastırıyor",
+    "ozne": "Beyaz köpek",
+    "ozne_dusuk": false,
+    "nesne": "onu",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "sivas_bzOjtoGhtqM_3000",
+   "sistem": "S2",
+   "bosluk": 20
+  }
+ },
+ {
+  "no": 82,
+  "cumle": "Erkek arabayı iterek ilerlerken, kadın ona doğru yürüyor.",
+  "onerilen": [
+   {
+    "yuklem": "itmek",
+    "yuklem_yuzey": "iterek",
+    "ozne": "Erkek",
+    "ozne_dusuk": false,
+    "nesne": "arabayı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "ilerlemek",
+    "yuklem_yuzey": "ilerlerken",
+    "ozne": "Erkek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "yürümek",
+    "yuklem_yuzey": "yürüyor",
+    "ozne": "kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "ona doğru",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S0",
+   "bosluk": 2
+  }
+ },
+ {
+  "no": 83,
+  "cumle": "Gün batımında kişi, arabayı sokakta itiyor.",
+  "onerilen": [
+   {
+    "yuklem": "itmek",
+    "yuklem_yuzey": "itiyor",
+    "ozne": "kişi",
+    "ozne_dusuk": false,
+    "nesne": "arabayı",
+    "alici": null,
+    "arac": null,
+    "yer": "sokakta",
+    "zaman": "Gün batımında",
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S0",
+   "bosluk": 3
+  }
+ },
+ {
+  "no": 84,
+  "cumle": "Şapkalı erkek mavi arabayı iterken durur, eğilip önünü inceler.",
+  "onerilen": [
+   {
+    "yuklem": "itmek",
+    "yuklem_yuzey": "iterken",
+    "ozne": "Şapkalı erkek",
+    "ozne_dusuk": false,
+    "nesne": "mavi arabayı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "durmak",
+    "yuklem_yuzey": "durur",
+    "ozne": "Şapkalı erkek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "eğilmek",
+    "yuklem_yuzey": "eğilip",
+    "ozne": "Şapkalı erkek",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "incelemek",
+    "yuklem_yuzey": "inceler",
+    "ozne": "Şapkalı erkek",
+    "ozne_dusuk": false,
+    "nesne": "önünü",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S0",
+   "bosluk": 9
+  }
+ },
+ {
+  "no": 85,
+  "cumle": "Kahverengi ceketli adam mavi arabayı iter. Yaşlı kadın geçip sola yürür.",
+  "onerilen": [
+   {
+    "yuklem": "itmek",
+    "yuklem_yuzey": "iter",
+    "ozne": "Kahverengi ceketli adam",
+    "ozne_dusuk": false,
+    "nesne": "mavi arabayı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "geçmek",
+    "yuklem_yuzey": "geçip",
+    "ozne": "Yaşlı kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "yürümek",
+    "yuklem_yuzey": "yürür",
+    "ozne": "Yaşlı kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "sola",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S0",
+   "bosluk": 12
+  }
+ },
+ {
+  "no": 86,
+  "cumle": "Adam başını eğiyor.",
+  "onerilen": [
+   {
+    "yuklem": "eğmek",
+    "yuklem_yuzey": "eğiyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "başını",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S0",
+   "bosluk": 14
+  }
+ },
+ {
+  "no": 87,
+  "cumle": "Siyah ceketli genç bisikleti kaldırıp mavi yük arabasına koyuyor.",
+  "onerilen": [
+   {
+    "yuklem": "kaldırmak",
+    "yuklem_yuzey": "kaldırıp",
+    "ozne": "Siyah ceketli genç",
+    "ozne_dusuk": false,
+    "nesne": "bisikleti",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "koymak",
+    "yuklem_yuzey": "koyuyor",
+    "ozne": "Siyah ceketli genç",
+    "ozne_dusuk": false,
+    "nesne": "bisikleti",
+    "alici": null,
+    "arac": null,
+    "yer": "mavi yük arabasına",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S0",
+   "bosluk": 20
+  }
+ },
+ {
+  "no": 88,
+  "cumle": "Sakallı adam başını eğip düşünceli oluyor.",
+  "onerilen": [
+   {
+    "yuklem": "eğmek",
+    "yuklem_yuzey": "eğip",
+    "ozne": "Sakallı adam",
+    "ozne_dusuk": false,
+    "nesne": "başını",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "düşünceli olmak",
+    "yuklem_yuzey": "oluyor",
+    "ozne": "Sakallı adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S0",
+   "bosluk": 24
+  }
+ },
+ {
+  "no": 89,
+  "cumle": "Adam el arabasını güneşe itiyor.",
+  "onerilen": [
+   {
+    "yuklem": "itmek",
+    "yuklem_yuzey": "itiyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "el arabasını",
+    "alici": null,
+    "arac": null,
+    "yer": "güneşe",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S1",
+   "bosluk": 3
+  }
+ },
+ {
+  "no": 90,
+  "cumle": "Şapkalı adam yüklü arabayı yokuş yukarı itiyor.",
+  "onerilen": [
+   {
+    "yuklem": "itmek",
+    "yuklem_yuzey": "itiyor",
+    "ozne": "Şapkalı adam",
+    "ozne_dusuk": false,
+    "nesne": "yüklü arabayı",
+    "alici": null,
+    "arac": null,
+    "yer": "yokuş yukarı",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S1",
+   "bosluk": 5
+  }
+ },
+ {
+  "no": 91,
+  "cumle": "Adam arabayı çekip duruyor.",
+  "onerilen": [
+   {
+    "yuklem": "çekmek",
+    "yuklem_yuzey": "çekip",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "arabayı",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "durmak",
+    "yuklem_yuzey": "duruyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S1",
+   "bosluk": 8
+  }
+ },
+ {
+  "no": 92,
+  "cumle": "Kedi kaçar; kazaklı adam ardından bakıp kutuyu alır.",
+  "onerilen": [
+   {
+    "yuklem": "kaçmak",
+    "yuklem_yuzey": "kaçar",
+    "ozne": "Kedi",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "bakmak",
+    "yuklem_yuzey": "bakıp",
+    "ozne": "kazaklı adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "ardından",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "almak",
+    "yuklem_yuzey": "alır",
+    "ozne": "kazaklı adam",
+    "ozne_dusuk": false,
+    "nesne": "kutuyu",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S1",
+   "bosluk": 11
+  }
+ },
+ {
+  "no": 93,
+  "cumle": "Adam el arabasını çekerken başörtülü kadın ters yöne yürüyor.",
+  "onerilen": [
+   {
+    "yuklem": "çekmek",
+    "yuklem_yuzey": "çekerken",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "el arabasını",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "diğer",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "yürümek",
+    "yuklem_yuzey": "yürüyor",
+    "ozne": "başörtülü kadın",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "ters yöne",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S1",
+   "bosluk": 12
+  }
+ },
+ {
+  "no": 94,
+  "cumle": "Çocuk aşağı koşar.",
+  "onerilen": [
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşar",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "aşağı",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S1",
+   "bosluk": 13
+  }
+ },
+ {
+  "no": 95,
+  "cumle": "Çocuk dönüp gidiyor.",
+  "onerilen": [
+   {
+    "yuklem": "dönmek",
+    "yuklem_yuzey": "dönüp",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "gitmek",
+    "yuklem_yuzey": "gidiyor",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S1",
+   "bosluk": 16
+  }
+ },
+ {
+  "no": 96,
+  "cumle": "Çocuk koşarak kaçıyor. Adam megafonu ağzına götürüyor.",
+  "onerilen": [
+   {
+    "yuklem": "koşmak",
+    "yuklem_yuzey": "koşarak",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "kaçmak",
+    "yuklem_yuzey": "kaçıyor",
+    "ozne": "Çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "götürmek",
+    "yuklem_yuzey": "götürüyor",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "megafonu",
+    "alici": null,
+    "arac": null,
+    "yer": "ağzına",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S1",
+   "bosluk": 25
+  }
+ },
+ {
+  "no": 97,
+  "cumle": "Adam dar sokağa girer.",
+  "onerilen": [
+   {
+    "yuklem": "girmek",
+    "yuklem_yuzey": "girer",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "dar sokağa",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S2",
+   "bosluk": 2
+  }
+ },
+ {
+  "no": 98,
+  "cumle": "Dağ yolundadır.",
+  "onerilen": [
+   {
+    "yuklem": "olmak",
+    "yuklem_yuzey": "yolundadır",
+    "ozne": "Adam",
+    "ozne_dusuk": true,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "Dağ yolunda",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S2",
+   "bosluk": 3
+  }
+ },
+ {
+  "no": 99,
+  "cumle": "Adam kutuyu koyup gider, çocuk yokuş iniyor.",
+  "onerilen": [
+   {
+    "yuklem": "koymak",
+    "yuklem_yuzey": "koyup",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": "kutuyu",
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "gitmek",
+    "yuklem_yuzey": "gider",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   },
+   {
+    "yuklem": "inmek",
+    "yuklem_yuzey": "iniyor",
+    "ozne": "çocuk",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "yokuş",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S2",
+   "bosluk": 12
+  }
+ },
+ {
+  "no": 100,
+  "cumle": "Adam el arabasının önüne geçip çocuğa döner.",
+  "onerilen": [
+   {
+    "yuklem": "geçmek",
+    "yuklem_yuzey": "geçip",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": null,
+    "arac": null,
+    "yer": "el arabasının önüne",
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": true,
+    "edilgen": false
+   },
+   {
+    "yuklem": "dönmek",
+    "yuklem_yuzey": "döner",
+    "ozne": "Adam",
+    "ozne_dusuk": false,
+    "nesne": null,
+    "alici": "çocuğa",
+    "arac": null,
+    "yer": null,
+    "zaman": null,
+    "olumsuz": false,
+    "kip": "bildirme",
+    "bagli": false,
+    "edilgen": false
+   }
+  ],
+  "durum": null,
+  "duzeltilmis": null,
+  "not": null,
+  "kaynak": {
+   "klip": "teamul_3HFwnZfNlSs_300",
+   "sistem": "S2",
+   "bosluk": 21
+  }
+ }
+]

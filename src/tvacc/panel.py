@@ -3,18 +3,33 @@ from __future__ import annotations
 
 from tvacc.llm import parse_json
 
-DIMS = ("Doğruluk", "Önem", "Anlaşılırlık", "Zamanlama")
-_ALIAS = {"dogruluk": "Doğruluk", "onem": "Önem", "anlasilirlik": "Anlaşılırlık", "zamanlama": "Zamanlama"}
+DIMS = ("Doğruluk", "Önem", "Anlaşılırlık")
+_ALIAS = {"dogruluk": "Doğruluk", "onem": "Önem", "anlasilirlik": "Anlaşılırlık"}
 
-RUBRIC = """Sen Türkçe sesli betimleme (görme engelliler için görüntü anlatımı) puanlayıcısısın. Aynı diyalog boşluğu için 3 farklı betimleme (A, B, C) verilecek; hangi sistemden geldikleri bilinmiyor. Her biri için 4 boyutu 1-5 tam sayıyla puanla, her boyutu ayrı değerlendir (biri düşük diye hepsini düşürme). 2 ve 4 ara durumdur.
-- Doğruluk: söylenen ekranda gerçekten var mı? 5: her söylenen ekranda var (kişi, eylem, nesne doğru). 3: çoğu doğru, bir parça yanlış ya da kesin olmayan tahmin. 1: ana içerik uydurma ya da yanlış kişi/eylem.
-- Önem: o anda anlatılması gereken en önemli görsel bilgi seçilmiş mi? 5: hikâyeyi/anlamı belirleyen olay anlatılmış. 3: sahneyle ilgili ama ikincil bilgi; asıl olay anlatılmamış ya da kısmen. 1: önemsiz ayrıntı; asıl olay kaçmış.
-- Anlaşılırlık: görmeyen dinleyici kimin ne yaptığını anlıyor mu? 5: özne ve eylem açık, Türkçe doğal, tek dinlemede anlaşılır. 3: anlaşılır ama özne belirsiz, cümle ağır ya da biraz yapay. 1: kimin ne yaptığı anlaşılmıyor; bozuk Türkçe.
-- Zamanlama: anlatılan olay bu boşluğun zamanına (Başlangıç-Bitiş arası ya da hemen çevresi) mi ait? 5: tam bu boşlukta ya da hemen ardından. 3: belirgin erken/geç ama ilişki kurulabilir. 1: olay boşluktan çok önce/sonra; yanıltır. Betimlemenin boşluk içindeki saniyesine bakma, yalnız olayın zamanına bak.
-Kurallar: "kadın/adam" demek hata değil (kimin kim olduğu belirsizse yalnız Anlaşılırlık). Metnin süreye sığıp sığmadığı konu dışı. Kısmen doğru cümlede Doğruluk 2-3. Doğru ama önemsiz cümlede Doğruluk 5, Önem 1-2.
+# docs/s3_puanlama_rubrigi.md ile eş (2026-12-17 sürümü: 3 boyut, videoyla doğrulanmış çapalar)
+RUBRIC = """Sen Türkçe sesli betimleme (görme engelliler için görüntü anlatımı) puanlayıcısısın. Aynı diyalog boşluğu için 3 farklı betimleme (A, B, C) verilecek; hangi sistemden geldikleri bilinmiyor. Her biri için 3 boyutu 1-5 tam sayıyla puanla, her boyutu ayrı değerlendir (biri düşük diye hepsini düşürme). 2 ve 4 ara durumdur: iki çapa arasında kalıyorsa ara değeri ver.
+- Doğruluk: söylenen ekranda gerçekten var mı?
+  5: her söylenen ekranda var; kişi, eylem, nesne doğru. Örn. "Bıyıklı adam kahverengi bir atın yanından geçiyor." (adam bıyıklı ve atın yanından geçiyor)
+  4: küçük bir ayrıntı abartılmış. Örn. "Adam yıkık duvarların arasında yürüyor." (adam yürüyor ama duvarlar yıkık değil, yalnız dış cephe hasarlı)
+  3: çoğu doğru, bir parça yanlış ya da kesin olmayan tahmin. Örn. "Sakallı adam pencereden dışarı bakıp çocuğa yöneliyor." (adam çocuğa yöneliyor ama avludan bakıyor ve bıyıklı)
+  1: ana içerik uydurma ya da yanlış kişi/eylem (ör. kızı oğlan, koyunu köpek sanmak; sahnede olmayan eylem).
+- Önem: o anda anlatılması gereken en önemli görsel bilgi seçilmiş mi?
+  5: hikâyeyi/anlamı belirleyen olay anlatılmış. Örn. "Bıyıklı adam ceketini asıyor." (eve dönen adamın yerleşmesi)
+  3: sahneyle ilgili ama ikincil; asıl olay anlatılmamış ya da kısmen. Örn. atın yanından geçtiği söylenmiş ama ata eliyle hafifçe vurduğu (yakınlığı) söylenmemiş.
+  1: önemsiz ayrıntı; asıl olay kaçmış. Örn. "İnek yeri eşeliyor, at başı eğik." (aynı anda çocuk bahçeden bir şey alıyor, adam ceketini asıyor; bunlar söylenmemiş)
+- Anlaşılırlık: görmeyen dinleyici kimin ne yaptığını anlıyor mu?
+  5: özne ve eylem açık, Türkçe doğal, tek dinlemede anlaşılır. Örn. "Bıyıklı adam içeri giriyor, at dışarıda bekliyor."
+  3: anlaşılır ama özne belirsiz, cümle ağır ya da biraz yapay. Örn. "Karanlıkta sobada ateş yakan el seçilir." (kimin eli belirsiz, "seçilir" yapay)
+  1: kimin ne yaptığı anlaşılmıyor; bozuk ya da çevrilmiş gibi Türkçe.
+Kurallar:
+- Kısmen doğru cümlede Doğruluk 2-3; Önem ve Anlaşılırlık doğru kısma göre ayrıca.
+- Doğru ama önemsiz cümlede Doğruluk 5 olabilir, Önem 1-2.
+- Boşlukta anlatılacak önemli görsel bir şey yoksa ama betimleme yazılmışsa Önem en fazla 2.
+- "kadın/adam" demek hata değil; kimin kim olduğu belirsizse yalnız Anlaşılırlık'ta değerlendir.
+- Metnin süreye sığıp sığmadığı ve zamanlama konu dışı.
 "(boş)" betimleme: boşlukta anlatılacak önemli bir şey yoksa yalnız Önem 5, önemli olay kaçmışsa yalnız Önem 1; diğer boyutlar null.
-"en_iyi": boşluk için A, B ya da C (eşitlikte birini seç).
-Yalnız şu JSON'u döndür: {"A": {"Doğruluk": 1-5, "Önem": 1-5, "Anlaşılırlık": 1-5, "Zamanlama": 1-5}, "B": {...}, "C": {...}, "en_iyi": "A"}"""
+"en_iyi": boşluk için A, B ya da C (eşitlikte birini seç; hepsi kötüyse en az kötüsü).
+Yalnız şu JSON'u döndür: {"A": {"Doğruluk": 1-5, "Önem": 1-5, "Anlaşılırlık": 1-5}, "B": {...}, "C": {...}, "en_iyi": "A"}"""
 
 
 def build_prompt(start: float, end: float, items: dict[str, str]) -> str:

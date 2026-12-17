@@ -74,14 +74,16 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--judges", default="gemini,qwen,glm,claude")
     ap.add_argument("--clips", default="bavul_hYKtmYgIqZo_30,sivas_bzOjtoGhtqM_3000,teamul_3HFwnZfNlSs_300")
+    ap.add_argument("--xlsx", default=str(XLSX), help="ör. data/annotations/s3_ondeneme.xlsx")
+    ap.add_argument("--tag", default="", help="çıktı adı soneki; eski çıktıları korur (ör. v2)")
     a = ap.parse_args()
-    rows, zaman = read_xlsx(XLSX), json.loads(ZAMAN.read_text(encoding="utf-8"))
+    rows, zaman = read_xlsx(Path(a.xlsx)), json.loads(ZAMAN.read_text(encoding="utf-8"))
     gaps: dict = {}  # (klip, bosluk) -> {kod: metin}; xlsx sirasi korunur
     for r in rows:
         gaps.setdefault((r["clip"], r["gap"]), {})[r["code"]] = r["text"]
     clips = a.clips.split(",")
     for judge in a.judges.split(","):
-        out = Path(f"data/processed/s3_panel_{judge}.json")
+        out = Path(f"data/processed/s3_panel_{judge}{'_' + a.tag if a.tag else ''}.json")
         done = json.loads(out.read_text(encoding="utf-8")) if out.exists() else []
         have = {(r["clip"], r["gap"]) for r in done if r["parsed"]}
         done = [r for r in done if r["parsed"]]  # ayrışmayanlar yeniden denenir
@@ -109,14 +111,14 @@ def main() -> None:
                              "en_iyi": res.get("en_iyi") if res else None, "raw": None if ok else (raw or "")[:1500]})
             out.write_text(json.dumps(done, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"[{judge}] çağrı={calls} ayrışmayan={fails} toplam_satır={len(done)}")
-    summary(a.judges.split(","))
+    summary(a.judges.split(","), a.tag)
 
 
-def summary(judges: list[str]) -> None:
+def summary(judges: list[str], tag: str = "") -> None:
     key = json.loads(KEY.read_text(encoding="utf-8"))
-    print("\nhakem x sistem ortalama (Doğ/Önem/Anl/Zam), n")
+    print("\nhakem x sistem ortalama (" + "/".join(DIMS) + "), n")
     for j in judges:
-        f = Path(f"data/processed/s3_panel_{j}.json")
+        f = Path(f"data/processed/s3_panel_{j}{'_' + tag if tag else ''}.json")
         if not f.exists():
             continue
         by: dict = {}
