@@ -1,0 +1,9 @@
+{
+ "cerceve_cifti": 166,
+ "uyusan": 138,
+ "karar_verilen_ayrisan": 27,
+ "kontrol_n": 20,
+ "birlikte_yanilma": 0.1,
+ "deepseek_dogruluk": 0.7890909090909091,
+ "claude_dogruluk": 0.8496969696969696
+}

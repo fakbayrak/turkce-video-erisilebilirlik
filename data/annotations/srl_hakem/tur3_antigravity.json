@@ -1,0 +1,20 @@
+{
+  "tur": 3,
+  "hakem": "antigravity",
+  "kararlar": [
+    {
+      "id": "K18",
+      "karar": "A",
+      "dogrusu": null,
+      "gerekce": "TDK sözlüğü çekimli biçimleri değil kök maddeleri dizinler: 'ardından', TDK 'art' ('arka, geri') maddesinin ünsüz yumuşamalı iyelik + çıkma hâlli biçimidir (TDK 'ardından gitmek' ve 'ardınca' maddelerinde de açıkça geçer); üç sözcüklü 'Kadınlar ardından bakar.' cümlesinde başka hiçbir yer/zaman rolü bulunmadığından tek tümleci tamamen düşüren B şemaya uygun değildir.",
+      "kaynak": "https://sozluk.gov.tr/gts?ara=art , https://sozluk.gov.tr/gts?ara=ard%C4%B1ndan%20gitmek ve şema: yer (nerede, nereye, nereden); ölçüt 3"
+    },
+    {
+      "id": "K27",
+      "karar": "ikisi de",
+      "dogrusu": null,
+      "gerekce": "ikna oldum: 'Köpeğin ardından' öbeği hem zamansal sıra ('köpekten hemen sonra', TDK 'ardınca': hemen ardından → A'daki zaman rolü) hem de mekânsal izleme ('köpeğin arkasından/peşinden', TDK 'ardından gitmek' → yer rolü) olarak okunabilir; mekânsal okumada cümlede zaten 'yer: aşağıdaki mavi kapıdan' bulunduğu ve şema iki ayrı yer bilgisinde tekini de kabul ettiğinden A da B de şemaya uygundur.",
+      "kaynak": "https://sozluk.gov.tr/gts?ara=ard%C4%B1nca , https://sozluk.gov.tr/gts?ara=ard%C4%B1ndan%20gitmek ve şema: zaman (ne zaman); iki ayrı yer bilgisi varsa ikisi de kabul edilebilir"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "K18",
+  "tip": "karar",
+  "no": 58,
+  "cumle": "Genç valizi alıp asansöre yürür. Kadınlar ardından bakar.",
+  "A": "yüklem: bakmak · özne: Kadınlar · yer: ardından",
+  "B": "yüklem: bakmak · özne: Kadınlar",
+  "fark": "yer",
+  "onceki": {
+   "claude": {
+    "id": "K18",
+    "karar": "ikisi de",
+    "dogrusu": null,
+    "gerekce": "Direniyorum: 'ardından' TDK'da ayrı bulunamadı (Sonuç bulunamadı), karşı tarafın kaynağı bunu desteklemiyor; şemada yer (nereden) roldür, eklemek de eklememek de kabul edilebilir.",
+    "kaynak": "https://sozluk.gov.tr/gts?ara=ard%C4%B1ndan (sonuç yok); şema: yer, rol metni kısa/kabul edilebilir"
+   },
+   "antigravity": {
+    "id": "K18",
+    "karar": "A",
+    "dogrusu": null,
+    "gerekce": "TDK'da 'art' isim olarak 'arka, geri' anlamındadır ve çıkma hâlli 'ardından' ('[onun] arkasından') bakma eyleminin yönünü/yerini bildirir; şemanın 3. ölçütü 'ikisi de' kararını yalnız rol metni uzunluğu farkıyla sınırladığından yer rolünü tamamen atlayan B kabul edilemez.",
+    "kaynak": "https://sozluk.gov.tr/gts?ara=art ve şema: yer (nerede, nereye, nereden); ölçüt 3 ('ikisi de' yalnız rol metni uzunluğu farkında geçerlidir)"
+   }
+  }
+ },
+ {
+  "id": "K27",
+  "tip": "karar",
+  "no": 77,
+  "cumle": "Köpeğin ardından, çocuklar aşağıdaki mavi kapıdan çıkar.",
+  "A": "yüklem: çıkmak · özne: çocuklar · yer: aşağıdaki mavi kapıdan · zaman: Köpeğin ardından",
+  "B": "yüklem: çıkmak · özne: çocuklar · yer: aşağıdaki mavi kapıdan",
+  "fark": "zaman",
+  "onceki": {
+   "claude": {
+    "id": "K27",
+    "karar": "ikisi de",
+    "dogrusu": null,
+    "gerekce": "Direniyorum: 'Köpeğin ardından' hem sıra (zaman) hem arka (yer) okunabilir; TDK'da kayıt bulunamadı, A'nın zaman okuması kabul edilebilir ama B'nin atlaması da hata değil.",
+    "kaynak": "https://sozluk.gov.tr/gts?ara=ard%C4%B1ndan (sonuç yok); şema: zaman/yer"
+   },
+   "antigravity": {
+    "id": "K27",
+    "karar": "A",
+    "dogrusu": null,
+    "gerekce": "'Köpeğin ardından' ifadesi çıkma eyleminin zamanını ('köpekten sonra', ne zaman?) açıkça belirtir; şemanın 3. ölçütüne göre 'ikisi de' yalnız iki etiket de şemaya uygunken rol metni uzunluğu farkında verilebildiğinden zaman rolünü tamamen atlayan B eksiktir.",
+    "kaynak": "https://sozluk.gov.tr/gts?ara=art ('ardından': peşinden, sonra) ve şema: zaman (ne zaman); ölçüt 3"
+   }
+  }
+ }
+]

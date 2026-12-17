@@ -1,0 +1,273 @@
+[
+ {
+  "id": "K02",
+  "tip": "karar",
+  "no": 3,
+  "cumle": "Adam beklerken, sokakta bir çocuk el sallayarak koşuyor.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: el sallamak · özne: bir çocuk · nesne: el",
+  "fark": "yüklem eksik",
+  "onceki": {
+   "claude": {
+    "id": "K02",
+    "karar": "B",
+    "dogrusu": null,
+    "gerekce": "TDK'da 'el sallamak' maddesi yok; serbest birleşimdir, 'el' yalın tümleç olarak nesnedir (şema). 'el sallayarak' ayrı zarf-fiil çerçevesi, B çıkarmış, A atlamış.",
+    "kaynak": "https://sozluk.gov.tr/gts?ara=el%20sallamak (sonuç bulunamadı); şema: zarf-fiiller ayrı çerçeve, nesne yalın hâl"
+   },
+   "antigravity": {
+    "id": "K02",
+    "karar": "hiçbiri",
+    "dogrusu": "yüklem: sallamak · özne: bir çocuk · nesne: el",
+    "gerekce": "'El sallayarak' zarf-fiili ayrı çerçeve olmalıdır; ancak TDK'da 'el sallamak' deyim/birleşik fiil maddesi bulunmadığından yüklem 'sallamak', yalın tümleç 'el' ise nesnedir.",
+    "kaynak": "https://sozluk.gov.tr/ ve şema: zarf-fiiller (-arak) ayrı çerçevedir; nesne yalın ya da -ı/-i hâlindeki tümleçtir."
+   }
+  }
+ },
+ {
+  "id": "K06",
+  "tip": "karar",
+  "no": 24,
+  "cumle": "Çocuk göz kırpar.",
+  "A": "yüklem: göz kırpmak · özne: Çocuk · nesne: göz",
+  "B": "yüklem: kırpmak · özne: Çocuk · nesne: göz",
+  "fark": "yüklem",
+  "onceki": {
+   "claude": {
+    "id": "K06",
+    "karar": "A",
+    "dogrusu": null,
+    "gerekce": "TDK'da 'göz kırpmak' maddesi var (göz kapağını kapayıp açmak); bütün yazılır, B'nin 'kırpmak'ı eksik.",
+    "kaynak": "https://sozluk.gov.tr/gts?ara=g%C3%B6z%20k%C4%B1rpmak"
+   },
+   "antigravity": {
+    "id": "K06",
+    "karar": "hiçbiri",
+    "dogrusu": "yüklem: göz kırpmak · özne: Çocuk",
+    "gerekce": "'Göz kırpmak' TDK'da kayıtlı bir deyim olduğundan bütün olarak yüklem yazılır ve deyimin içindeki 'göz' unsuru ayrıca nesne olarak ayrılmaz.",
+    "kaynak": "şema: deyimler bütün olarak yazılır ('göz kırpmak') ve https://sozluk.gov.tr/"
+   }
+  }
+ },
+ {
+  "id": "K08",
+  "tip": "karar",
+  "no": 29,
+  "cumle": "Çocuk bakarken babası balkondadır.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: balkonda olmak · özne: babası · yer: balkonda",
+  "fark": "yüklem eksik",
+  "onceki": {
+   "claude": {
+    "id": "K08",
+    "karar": "hiçbiri",
+    "dogrusu": "yüklem: olmak · özne: babası · yer: balkonda",
+    "gerekce": "Ek-fiilli 'balkondadır' ayrı çerçevedir ama yüklem mastar 'olmak' olmalı, 'balkonda olmak' değil.",
+    "kaynak": "şema: yüklem mastar biçimi; yer ayrı rol"
+   },
+   "antigravity": {
+    "id": "K08",
+    "karar": "A",
+    "dogrusu": null,
+    "gerekce": "'Balkonda olmak' TDK'da birleşik fiil veya deyim değildir; ek-fiilli 'balkondadır' yüklemi zaten 'olmak' çerçevesiyle (K09) temsil edilir.",
+    "kaynak": "şema: yuklem mastar biçimi; yardımcı fiilli birleşik fiiller ve deyimler bütün yazılır ve https://sozluk.gov.tr/"
+   }
+  }
+ },
+ {
+  "id": "K10",
+  "tip": "karar",
+  "no": 35,
+  "cumle": "Adam telefona cevap vermiyor.",
+  "A": "yüklem: cevap vermek · özne: Adam · nesne: cevap · alıcı: telefona · OLUMSUZ",
+  "B": "yüklem: cevap vermek · özne: Adam · nesne: cevap · yer: telefona · OLUMSUZ",
+  "fark": "alıcı, yer",
+  "onceki": {
+   "claude": {
+    "id": "K10",
+    "karar": "B",
+    "dogrusu": null,
+    "gerekce": "'telefona' cansız -e tümleci, yer olur.",
+    "kaynak": "şema: -e hâli cansızsa yer"
+   },
+   "antigravity": {
+    "id": "K10",
+    "karar": "hiçbiri",
+    "dogrusu": "yüklem: cevap vermek · özne: Adam · yer: telefona · OLUMSUZ",
+    "gerekce": "'Cevap vermek' birleşik fiil olduğu için içindeki 'cevap' ayrıca nesne olamaz; cansız '-e/-a' tümleci 'telefona' ise şema gereği 'yer' rolündedir.",
+    "kaynak": "şema: birleşik fiiller bütün yazılır ('cevap vermek'); cansız -e/-a hâlindeki tümleç 'yer'dir ve https://sozluk.gov.tr/"
+   }
+  }
+ },
+ {
+  "id": "K11",
+  "tip": "karar",
+  "no": 36,
+  "cumle": "Odada kimse yok.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: yok · özne: kimse · yer: Odada · OLUMSUZ",
+  "fark": "yüklem eksik",
+  "onceki": {
+   "claude": {
+    "id": "K11",
+    "karar": "hiçbiri",
+    "dogrusu": "yüklem: olmak · özne: kimse · yer: Odada · OLUMSUZ",
+    "gerekce": "Yüklem 'yok' değil mastar 'olmak' + olumsuz olmalı; yüklem çerçevesi gerçekten var.",
+    "kaynak": "şema: var/yok örneği, olumsuz: yok"
+   },
+   "antigravity": {
+    "id": "K11",
+    "karar": "A",
+    "dogrusu": null,
+    "gerekce": "Yüklem alanı mastar biçiminde olmalıdır; 'yok' mastar olmadığı ve çerçevesi 'olmak · OLUMSUZ' olarak (K12) kurulduğu için 'yok' yüklemini çıkarmayan A doğrudur.",
+    "kaynak": "şema: yuklem mastar biçimi; olumsuz: yüklem olumsuzsa (-me, yok, değil)."
+   }
+  }
+ },
+ {
+  "id": "K13",
+  "tip": "karar",
+  "no": 48,
+  "cumle": "Telefon ekranında: Birgül: Okul işini ne yaptın? Kayıtlar yarın sona eriyo.",
+  "A": "yüklem: yapmak · özne: Birgül · nesne: Okul işini · yer: Telefon ekranında",
+  "B": "yüklem: yapmak · özne: Birgül · nesne: Okul işini",
+  "fark": "yer",
+  "onceki": {
+   "claude": {
+    "id": "K13",
+    "karar": "ikisi de",
+    "dogrusu": null,
+    "gerekce": "'Telefon ekranında' bulunma yeri bildirir (yer tamlayıcısı, bulunma hâli -de); eklemek de eklememek de kabul edilebilir. Kaynak bulunamadı.",
+    "kaynak": "şema: yer rolü (nerede); kaynak bulunamadı"
+   },
+   "antigravity": {
+    "id": "K13",
+    "karar": "hiçbiri",
+    "dogrusu": "yüklem: yapmak · nesne: Okul işini",
+    "gerekce": "'Yaptın' yüklemi 2. tekil kişi ('sen') çekimlidir; 'Birgül' eylemi yapan özne değil mesajı gönderen kişidir ve 'Telefon ekranında' mesajın göründüğü ortamdır.",
+    "kaynak": "şema: ozne eylemi yapandır; rol metni cümledeki ifadedir."
+   }
+  }
+ },
+ {
+  "id": "K16",
+  "tip": "karar",
+  "no": 53,
+  "cumle": "Yazı: Allaha emanet olun.",
+  "A": "yüklem: emanet olmak · özne: Kadın · alıcı: Allaha",
+  "B": "yüklem: emanet olmak · özne: Kadın",
+  "fark": "alıcı",
+  "onceki": {
+   "claude": {
+    "id": "K16",
+    "karar": "A",
+    "dogrusu": null,
+    "gerekce": "'Allaha' canlı -e tümleci, alıcıdır. Kaynak bulunamadı. (Not: iki etikette de özne 'Kadın' sorunlu, emir kipi yazı.)",
+    "kaynak": "şema: -e hâli canlıysa alıcı; kaynak bulunamadı"
+   },
+   "antigravity": {
+    "id": "K16",
+    "karar": "hiçbiri",
+    "dogrusu": "yüklem: emanet olmak · alıcı: Allaha",
+    "gerekce": "'Olun' 2. çoğul kişi emir çekimlidir ve cümlede 'Kadın' ifadesi hiç geçmediğinden özne olarak yazılamaz; '-a' hâlindeki 'Allaha' ise alıcıdır.",
+    "kaynak": "şema: rol metni cümledeki ifadedir; -e/-a hâlindeki tümleç canlıysa alıcıdır."
+   }
+  }
+ },
+ {
+  "id": "K18",
+  "tip": "karar",
+  "no": 58,
+  "cumle": "Genç valizi alıp asansöre yürür. Kadınlar ardından bakar.",
+  "A": "yüklem: bakmak · özne: Kadınlar · yer: ardından",
+  "B": "yüklem: bakmak · özne: Kadınlar",
+  "fark": "yer",
+  "onceki": {
+   "claude": {
+    "id": "K18",
+    "karar": "ikisi de",
+    "dogrusu": null,
+    "gerekce": "'ardından' ayrılma hâlli ilgeç öbeği, yer/yön bilgisi sayılabilir; eklemek de eklememek de kabul edilebilir. Kaynak bulunamadı.",
+    "kaynak": "şema: yer (nereden); kaynak bulunamadı"
+   },
+   "antigravity": {
+    "id": "K18",
+    "karar": "A",
+    "dogrusu": null,
+    "gerekce": "'Ardından' ('arkasından') ifadesi bakma eyleminin yönünü/yerini bildiren çıkma hâlli tümleç olduğundan 'yer' rolüyle gösterilmelidir.",
+    "kaynak": "şema: yer (nerede, nereye, nereden) ve https://sozluk.gov.tr/"
+   }
+  }
+ },
+ {
+  "id": "K27",
+  "tip": "karar",
+  "no": 77,
+  "cumle": "Köpeğin ardından, çocuklar aşağıdaki mavi kapıdan çıkar.",
+  "A": "yüklem: çıkmak · özne: çocuklar · yer: aşağıdaki mavi kapıdan · zaman: Köpeğin ardından",
+  "B": "yüklem: çıkmak · özne: çocuklar · yer: aşağıdaki mavi kapıdan",
+  "fark": "zaman",
+  "onceki": {
+   "claude": {
+    "id": "K27",
+    "karar": "ikisi de",
+    "dogrusu": null,
+    "gerekce": "'Köpeğin ardından' zaman (sonrasında) ya da yer okunabilir; eklemek kabul edilebilir. Kaynak bulunamadı.",
+    "kaynak": "şema: zaman/yer rolleri; kaynak bulunamadı"
+   },
+   "antigravity": {
+    "id": "K27",
+    "karar": "A",
+    "dogrusu": null,
+    "gerekce": "'Köpeğin ardından' ifadesi çıkış eyleminin ne zaman gerçekleştiğini ('köpekten sonra') bildirdiği için 'zaman' rolüyle etiketlenmelidir.",
+    "kaynak": "şema: zaman (ne zaman) ve https://sozluk.gov.tr/"
+   }
+  }
+ },
+ {
+  "id": "D03",
+  "tip": "kontrol",
+  "no": 25,
+  "cumle": "Duvardan bakıyor.",
+  "etiket": "yüklem: bakmak · özne: Çocuk · yer: duvardan",
+  "onceki": {
+   "claude": {
+    "id": "D03",
+    "karar": "evet",
+    "dogrusu": null,
+    "gerekce": "Düşen özne bağlamdan 'Çocuk' (no 24-25 sahnesi); ayrılma hâli yer.",
+    "kaynak": "şema: yer (nereden)"
+   },
+   "antigravity": {
+    "id": "D03",
+    "karar": "hayır",
+    "dogrusu": "yüklem: bakmak · yer: Duvardan",
+    "gerekce": "'Duvardan bakıyor.' cümlesi gizli öznelidir; cümlede geçmeyen 'Çocuk' sözcüğü rol metni cümledeki ifade olması gerektiğinden özne yazılamaz.",
+    "kaynak": "şema: rol metni cümledeki ifadedir."
+   }
+  }
+ },
+ {
+  "id": "D14",
+  "tip": "kontrol",
+  "no": 78,
+  "cumle": "Tepedeki beton yapıda bekleyen çocuklara koşarlar.",
+  "etiket": "yüklem: koşmak · özne: Çocuk · alıcı: Tepedeki beton yapıda bekleyen çocuklara",
+  "onceki": {
+   "claude": {
+    "id": "D14",
+    "karar": "evet",
+    "dogrusu": null,
+    "gerekce": "Canlı -e tümleci alıcı; 'koşarlar' çoğul, özne 'Çocuk' bağlamdan türetilmiş (düşen özne), kabul edilebilir. Kaynak bulunamadı.",
+    "kaynak": "şema: -e hâli canlıysa alıcı; kaynak bulunamadı"
+   },
+   "antigravity": {
+    "id": "D14",
+    "karar": "hayır",
+    "dogrusu": "yüklem: koşmak · alıcı: Tepedeki beton yapıda bekleyen çocuklara",
+    "gerekce": "'Koşarlar' yüklemi 3. çoğul kişi gizli öznelidir; cümlede özne olarak geçmeyen tekil 'Çocuk' hem cümle dışı hem sayı uyumsuzdur.",
+    "kaynak": "şema: rol metni cümledeki ifadedir; -e/-a hâlindeki canlı tümleç alıcıdır."
+   }
+  }
+ }
+]

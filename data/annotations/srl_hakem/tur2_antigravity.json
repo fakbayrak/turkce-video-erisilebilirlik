@@ -1,0 +1,83 @@
+{
+  "tur": 2,
+  "hakem": "antigravity",
+  "kararlar": [
+    {
+      "id": "K02",
+      "karar": "hiçbiri",
+      "dogrusu": "yüklem: sallamak · özne: bir çocuk · nesne: el",
+      "gerekce": "Diğer hakemin de doğruladığı üzere TDK'da 'el sallamak' maddesi yoktur ve ifade serbest birleşimdir; serbest birleşimde 'el' nesne olduğundan yüklem 'el sallamak' değil yalnız 'sallamak' olmalıdır (B 'el'i hem yüklemde hem nesnede mükerrer yazmıştır).",
+      "kaynak": "https://sozluk.gov.tr/gts?ara=el%20sallamak (madde yok, serbest birleşim); şema: yuklem mastar biçimi, nesne yalın hâl"
+    },
+    {
+      "id": "K06",
+      "karar": "hiçbiri",
+      "dogrusu": "yüklem: göz kırpmak · özne: Çocuk",
+      "gerekce": "'Göz kırpmak' TDK'da deyim maddesi olduğu ve cümlenin ögeleri kuralınca deyimler bölünemediği için (K15 'diz çökmek' kararında uzlaşıldığı gibi) A'nın deyim içindeki 'göz' sözcüğünü ayrıca 'nesne: göz' olarak yazması yanlıştır.",
+      "kaynak": "https://sozluk.gov.tr/gts?ara=g%C3%B6z%20k%C4%B1rpmak ve şema: deyimler bütün olarak yazılır ('göz kırpmak'; deyim içi isim ayrıca nesne olmaz)"
+    },
+    {
+      "id": "K08",
+      "karar": "A",
+      "dogrusu": null,
+      "gerekce": "Aynı cümleye (no 29) ait eşleşen K09 maddesinde A zaten 'yüklem: olmak · özne: babası · yer: balkonda' çerçevesini çıkarmış ve iki hakem de onaylamıştır; 'balkonda olmak' ayrı bir geçerli çerçeve olmadığından şema kuralı gereği bu hatalı yüklemi atlayan A doğrudur.",
+      "kaynak": "şema: '(bu yüklemi hiç çıkarmamış)' kuralı (yüklem gerçekten ayrı bir çerçeve değilse atlayan taraf doğrudur; doğru çerçeve K09'dadır)"
+    },
+    {
+      "id": "K10",
+      "karar": "hiçbiri",
+      "dogrusu": "yüklem: cevap vermek · özne: Adam · yer: telefona · OLUMSUZ",
+      "gerekce": "'Telefona' cansız olduğu için 'yer'dir; ancak 'cevap vermek' TDK'da kayıtlı birleşik fiil olup şemada bütün yazılacağı açıkça belirtildiğinden (K15 'diz çökmek'te olduğu gibi) birleşik fiilin içindeki 'cevap' sözcüğünün B'de ayrıca 'nesne: cevap' yapılması dilbilgisine aykırıdır.",
+      "kaynak": "https://sozluk.gov.tr/gts?ara=cevap%20vermek ve şema: yardımcı fiilli birleşik fiiller ve deyimler bütün olarak yazılır ('cevap vermek'); cansız -e/-a tümleci 'yer'dir"
+    },
+    {
+      "id": "K11",
+      "karar": "A",
+      "dogrusu": null,
+      "gerekce": "Aynı cümleye (no 36) ait K12 maddesinde 'yüklem: olmak · özne: kimse · yer: Odada · OLUMSUZ' çerçevesi zaten çıkarılmış ve onaylanmıştır; mastar olmayan 'yok' ayrı bir çerçeve olmadığından şema kuralı gereği 'yok' yüklemini atlayan A doğrudur.",
+      "kaynak": "şema: '(bu yüklemi hiç çıkarmamış)' kuralı ve yuklem mastar biçimi (doğru 'olmak · OLUMSUZ' çerçevesi K12'dedir)"
+    },
+    {
+      "id": "K13",
+      "karar": "hiçbiri",
+      "dogrusu": "yüklem: yapmak · nesne: Okul işini",
+      "gerekce": "'Ne yaptın?' yüklemi 2. tekil kişi (-n: gizli özne 'sen') çekimlidir; mesaj başlığındaki 'Birgül:' sözü söyleyen kişidir, 'yapmak' eylemini yapan özne olamaz ve 'Telefon ekranında:' okul işinin yapıldığı yer değil yazının göründüğü ortamdır.",
+      "kaynak": "şema: ozne eylemi yapandır, rol metni cümledeki ifadedir (Türkçe kişi-özne uyumu: 2. tekil '-tın' yükleminin öznesi 3. tekil 'Birgül' olamaz)"
+    },
+    {
+      "id": "K16",
+      "karar": "hiçbiri",
+      "dogrusu": "yüklem: emanet olmak · alıcı: Allaha",
+      "gerekce": "Diğer hakemin de notunda belirttiği üzere 2. çoğul emir kipli ('olun') yazı cümlesinde hiç geçmeyen 'Kadın' sözcüğünün özne yazılması hem şemaya ('rol metni cümledeki ifadedir') hem kişi uyumuna aykırı olduğundan iki etiket de yanlıştır.",
+      "kaynak": "şema: rol metni cümledeki ifadedir; -e/-a hâlindeki tümleç canlıysa alıcıdır ('Allaha')"
+    },
+    {
+      "id": "K18",
+      "karar": "A",
+      "dogrusu": null,
+      "gerekce": "TDK'da 'art' isim olarak 'arka, geri' anlamındadır ve çıkma hâlli 'ardından' ('[onun] arkasından') bakma eyleminin yönünü/yerini bildirir; şemanın 3. ölçütü 'ikisi de' kararını yalnız rol metni uzunluğu farkıyla sınırladığından yer rolünü tamamen atlayan B kabul edilemez.",
+      "kaynak": "https://sozluk.gov.tr/gts?ara=art ve şema: yer (nerede, nereye, nereden); ölçüt 3 ('ikisi de' yalnız rol metni uzunluğu farkında geçerlidir)"
+    },
+    {
+      "id": "K27",
+      "karar": "A",
+      "dogrusu": null,
+      "gerekce": "'Köpeğin ardından' ifadesi çıkma eyleminin zamanını ('köpekten sonra', ne zaman?) açıkça belirtir; şemanın 3. ölçütüne göre 'ikisi de' yalnız iki etiket de şemaya uygunken rol metni uzunluğu farkında verilebildiğinden zaman rolünü tamamen atlayan B eksiktir.",
+      "kaynak": "https://sozluk.gov.tr/gts?ara=art ('ardından': peşinden, sonra) ve şema: zaman (ne zaman); ölçüt 3"
+    },
+    {
+      "id": "D03",
+      "karar": "hayır",
+      "dogrusu": "yüklem: bakmak · yer: Duvardan",
+      "gerekce": "Şema açıkça 'Rol metni cümledeki ifadedir' kuralını koyar ve Türkçe dilbilgisinde gizli özne cümlede sözcük olarak yer almaz; önceki cümlelerden özne taşınacağına dair bir şema kuralı veya kaynak bulunmadığından cümlede geçmeyen 'Çocuk' özne yazılamaz.",
+      "kaynak": "şema: rol metni cümledeki ifadedir (Türkçe cümlenin ögeleri: 'Duvardan bakıyor.' gizli öznelidir)"
+    },
+    {
+      "id": "D14",
+      "karar": "hayır",
+      "dogrusu": "yüklem: koşmak · alıcı: Tepedeki beton yapıda bekleyen çocuklara",
+      "gerekce": "Şema gereği rol metni cümledeki ifade olmalıdır; üstelik önceki bağlamda da (no 77: 'çocuklar... çıkar') koşanlar çoğuldur ve Türkçede özne-yüklem uyumuna göre saygı dışı bağlamda tekil 'Çocuk' öznesi 3. çoğul 'koşarlar' yüklemiyle bağdaşmaz.",
+      "kaynak": "şema: rol metni cümledeki ifadedir ve Türkçe özne-yüklem tekillik-çoğulluk uyumu ('koşarlar' 3. çoğul gizli öznelidir)"
+    }
+  ]
+}

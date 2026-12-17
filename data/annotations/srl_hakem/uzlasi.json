@@ -1,0 +1,866 @@
+{
+ "K01": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K01",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "el sallayarak ayrı çerçevedir (K02); koşmak çerçevesine araç olarak girmez (K23 ile aynı yapı, aynı karar).",
+   "kaynak": "şema: zarf-fiiller ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K01",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'El sallayarak' -arak eki almış bir zarf-fiil olduğu için şema gereği ana yüklemin araç rolü değil, ayrı bir yüklem çerçevesidir.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; zarf-fiiller (-ıp, -arak, -erken, -ınca, -meden) da ayrı çerçevedir."
+  }
+ },
+ "K03": {
+  "karar": "hiçbiri",
+  "tur": 1,
+  "claude": {
+   "id": "K03",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: olmak · özne: çorba · yer: Tepside",
+   "gerekce": "A'da yüklem 'var olmak' hatalı, B'de özne 'Tepside çorba' hatalı.",
+   "kaynak": "şema: var/yok cümlelerinde özne yalnız var olan şey"
+  },
+  "antigravity": {
+   "id": "K03",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: olmak · özne: çorba · yer: Tepside",
+   "gerekce": "'Var' yüklemli bulunma cümlelerinde mastar yüklem 'var olmak' (TDK: yaşamak, sağ olmak) değil 'olmak'tır ve varlık öznesi yalnız var olan şeydir ('çorba').",
+   "kaynak": "şema: 'var/yok' cümlelerinde varlık öznesi yalnız var olan şeydir ('Tepside çorba var' → özne 'çorba', yer 'Tepside') ve https://sozluk.gov.tr/"
+  }
+ },
+ "K04": {
+  "karar": "hiçbiri",
+  "tur": 1,
+  "claude": {
+   "id": "K04",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: olmak · özne: simitler · yer: Tezgâhta",
+   "gerekce": "A'da yüklem 'var olmak' hatalı, B'de özne 'Tezgâhta simitler' hatalı.",
+   "kaynak": "şema: var/yok cümlelerinde özne yalnız var olan şey"
+  },
+  "antigravity": {
+   "id": "K04",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: olmak · özne: simitler · yer: Tezgâhta",
+   "gerekce": "'Var' cümlesinde yüklem mastarı 'olmak', varlık öznesi ise yer tamlayıcısı katılmadan yalnız var olan şey ('simitler') olmalıdır.",
+   "kaynak": "şema: 'var/yok' cümlelerinde varlık öznesi yalnız var olan şeydir ve https://sozluk.gov.tr/"
+  }
+ },
+ "K05": {
+  "karar": "ikisi de",
+  "tur": 1,
+  "claude": {
+   "id": "K05",
+   "karar": "ikisi de",
+   "dogrusu": null,
+   "gerekce": "Cansız -e tümleci 'eve' yerdir; ek yer bilgisi (duvarın arkasından) eklenmesi kabul edilebilir.",
+   "kaynak": "şema: iki ayrı yer bilgisi varsa ikisi de kabul"
+  },
+  "antigravity": {
+   "id": "K05",
+   "karar": "ikisi de",
+   "dogrusu": null,
+   "gerekce": "Cümlede kaynak ('duvarın arkasından') ve yön ('eve') olmak üzere iki ayrı yer bilgisi bulunduğundan şema gereği iki etiket de kabul edilebilir.",
+   "kaynak": "şema: yer (nerede, nereye, nereden); iki ayrı yer bilgisi varsa ikisi de kabul edilebilir."
+  }
+ },
+ "K07": {
+  "karar": "ikisi de",
+  "tur": 1,
+  "claude": {
+   "id": "K07",
+   "karar": "ikisi de",
+   "dogrusu": null,
+   "gerekce": "İki yer bilgisi de geçerli, fark yalnız rol metni.",
+   "kaynak": "şema: iki ayrı yer bilgisi varsa ikisi de kabul"
+  },
+  "antigravity": {
+   "id": "K07",
+   "karar": "ikisi de",
+   "dogrusu": null,
+   "gerekce": "Cümlede 'karşıda' ve 'tel örgünün arkasında' şeklinde iki ayrı yer bilgisi yer aldığından hem birleşik hem çekirdek yer etiketi şemaya uygundur.",
+   "kaynak": "şema: iki ayrı yer bilgisi varsa ikisi de kabul edilebilir; fark yalnız rol metninin uzunluğundaysa ikisi de."
+  }
+ },
+ "K09": {
+  "karar": "A",
+  "tur": 1,
+  "claude": {
+   "id": "K09",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "Yüklem ayrı çerçeve ve A'nın etiketi doğru: olmak, özne babası, yer balkonda.",
+   "kaynak": "şema: her yüklem ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K09",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "Ek-fiil almış isim soylu 'balkondadır' yüklemi ayrı bir çerçevedir ve mastar yüklemi 'olmak', yeri 'balkonda' olarak doğru çıkarılmıştır.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; yuklem mastar biçimi."
+  }
+ },
+ "K12": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K12",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "B doğru: olmak, özne kimse, yer Odada, olumsuz; A yüklemi atlamış.",
+   "kaynak": "şema: var/yok cümleleri, olumsuz"
+  },
+  "antigravity": {
+   "id": "K12",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'Odada kimse yok.' cümlesinin yüklemi mastar biçiminde 'olmak', varlık öznesi 'kimse', yeri 'Odada' ve kutbu 'OLUMSUZ' olarak doğru etiketlenmiştir.",
+   "kaynak": "şema: 'var/yok' cümlelerinde varlık öznesi yalnız var olan şeydir; olumsuz: yüklem olumsuzsa (-me, yok, değil)."
+  }
+ },
+ "K14": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K14",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'telefonu' -ı hâlinde tümleç, nesnedir; A atlamış.",
+   "kaynak": "şema: nesne yalın ya da -ı/-i hâli"
+  },
+  "antigravity": {
+   "id": "K14",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'Telefonu' belirtili nesnesi hem 'alıp' zarf-fiilinin hem de geçişli 'götürüyor' ana yükleminin ortak nesnesidir.",
+   "kaynak": "şema: nesne yalnız yalın ya da -ı/-i hâlindeki tümleçtir ve https://sozluk.gov.tr/"
+  }
+ },
+ "K15": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K15",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "TDK'da 'diz çökmek' maddesi var (dizlerini yere koyarak oturmak); 'diz' deyimin parçasıdır, ayrı nesne değildir.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=diz%20%C3%A7%C3%B6kmek"
+  },
+  "antigravity": {
+   "id": "K15",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'Diz çökmek' TDK'da geçişsiz bir deyim/birleşik fiil maddesi olduğundan bölünemez ve içindeki 'diz' sözcüğü nesne olarak alınamaz.",
+   "kaynak": "https://sozluk.gov.tr/ ve şema: yardımcı fiilli birleşik fiiller ve deyimler bütün olarak yazılır."
+  }
+ },
+ "K17": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K17",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'düğmesine' cansız -e tümleci yer olur; nesne yalnız yalın/-ı hâli.",
+   "kaynak": "şema: -e hâli cansızsa yer"
+  },
+  "antigravity": {
+   "id": "K17",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "Şemaya göre nesne yalnız yalın veya -ı/-i hâlinde olabilir; yönelme (-e) hâlindeki cansız 'asansör düğmesine' tümleci 'yer' rolündedir.",
+   "kaynak": "şema: nesne yalnız yalın ya da -ı/-i hâlindeki tümleç; cansız -e/-a hâlindeki tümleç 'yer'dir."
+  }
+ },
+ "K19": {
+  "karar": "A",
+  "tur": 1,
+  "claude": {
+   "id": "K19",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "Rol metni kısa tutulur; çekirdek 'mavi örtüde', 'yüzüstü' durum zarfı. Kaynak bulunamadı.",
+   "kaynak": "şema: rol metni kısa, çekirdek yeterli; kaynak bulunamadı"
+  },
+  "antigravity": {
+   "id": "K19",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "TDK'ya göre 'yüzüstü' sözcüğü yer değil durum bildiren bir zarf olduğundan 'yer' rolüne yalnız 'mavi örtüde' alınmalıdır.",
+   "kaynak": "https://sozluk.gov.tr/ ve şema: yer (nerede, nereye, nereden), rol metni kısa tutulur."
+  }
+ },
+ "K20": {
+  "karar": "A",
+  "tur": 1,
+  "claude": {
+   "id": "K20",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "'kayıp' zarf-fiil ayrı çerçevedir; düşmek tek başına yazılır.",
+   "kaynak": "şema: zarf-fiiller ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K20",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "TDK'da 'kayıp düşmek' şeklinde bir birleşik fiil/deyim maddesi yoktur; 'kayıp' (-ıp zarf-fiili) ayrı çerçeve olduğundan bu yüklem yalnız 'düşmek'tir.",
+   "kaynak": "şema: zarf-fiiller (-ıp) ayrı çerçevedir ve https://sozluk.gov.tr/"
+  }
+ },
+ "K21": {
+  "karar": "A",
+  "tur": 1,
+  "claude": {
+   "id": "K21",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "'duruyor' ayrı bir yüklemdir; A doğru çıkarmış.",
+   "kaynak": "şema: her yüklem ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K21",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "İlk cümlenin çekimli yüklemi olan 'duruyor' bağımsız bir yüklem çerçevesidir ve atlanmamalıdır.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir."
+  }
+ },
+ "K22": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K22",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'kayıp' (-ıp) zarf-fiili ayrı çerçeve: kaymak.",
+   "kaynak": "şema: zarf-fiiller ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K22",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'Kayıp' sözcüğü 'kaymak' fiilinin -ıp eki almış zarf-fiil biçimi olduğundan şema gereği ayrı bir çerçeve olarak çıkarılmalıdır.",
+   "kaynak": "şema: zarf-fiiller (-ıp, -arak, -erken, -ınca, -meden) da ayrı çerçevedir."
+  }
+ },
+ "K23": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K23",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'koşarak' ayrı çerçevedir (K24); ilerlemek'e araç eklenmez (K01 ile aynı yapı, aynı karar).",
+   "kaynak": "şema: zarf-fiiller ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K23",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'Koşarak' ifadesi -arak eki almış bir zarf-fiil olduğundan şema gereği 'ilerlemek' çerçevesinde araç değil, kendi başına ayrı bir çerçevedir.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; zarf-fiiller (-ıp, -arak, -erken, -ınca, -meden) da ayrı çerçevedir."
+  }
+ },
+ "K24": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K24",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'koşarak' -arak zarf-fiili ayrı çerçevedir.",
+   "kaynak": "şema: zarf-fiiller ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K24",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'Koşarak' -arak zarf-fiili olduğu için şema kuralı uyarınca 'koşmak' yüklemiyle ayrı bir çerçeve oluşturur.",
+   "kaynak": "şema: zarf-fiiller (-ıp, -arak, -erken, -ınca, -meden) da ayrı çerçevedir."
+  }
+ },
+ "K25": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K25",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'kayıp' ayrı çerçeve (K26), yüklem 'gitmek' kalır.",
+   "kaynak": "şema: zarf-fiiller ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K25",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "TDK'da 'kayıp gitmek' deyim/birleşik fiil maddesi bulunmadığından 'kayıp' (-ıp zarf-fiili) ayrı çerçeve, çekimli yüklem ise 'gitmek'tir.",
+   "kaynak": "şema: zarf-fiiller (-ıp) ayrı çerçevedir ve https://sozluk.gov.tr/"
+  }
+ },
+ "K26": {
+  "karar": "B",
+  "tur": 1,
+  "claude": {
+   "id": "K26",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'kayıp' -ıp zarf-fiili ayrı çerçeve: kaymak.",
+   "kaynak": "şema: zarf-fiiller ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K26",
+   "karar": "B",
+   "dogrusu": null,
+   "gerekce": "'Kayıp' sözcüğü 'kaymak' fiilinin -ıp zarf-fiil biçimi olduğundan ayrı bir yüklem çerçevesi olarak çıkarılması doğrudur.",
+   "kaynak": "şema: zarf-fiiller (-ıp, -arak, -erken, -ınca, -meden) da ayrı çerçevedir."
+  }
+ },
+ "K28": {
+  "karar": "A",
+  "tur": 1,
+  "claude": {
+   "id": "K28",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "'yokuş' yalın tümleç, nesnedir (yokuş inmek geçişli).",
+   "kaynak": "şema: nesne yalın ya da -ı/-i hâli"
+  },
+  "antigravity": {
+   "id": "K28",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "'Yokuş' sözcüğü yönelme/bulunma/çıkma eki almamış yalın hâlde bir tümleçtir ('yokuşu iniyor' belirtili karşılığıyla geçişli kullanım) ve şema gereği nesnedir.",
+   "kaynak": "şema: nesne yalnız yalın ya da -ı/-i hâlindeki tümleç ('ekmek', 'kapıyı') ve https://sozluk.gov.tr/"
+  }
+ },
+ "D01": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D01",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Cansız -e tümleci yer.",
+   "kaynak": "şema: -e hâli cansızsa yer"
+  },
+  "antigravity": {
+   "id": "D01",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Yön bildiren cansız '-e/-a' hâlindeki 'etrafa' tümleci şemada açıkça belirtildiği üzere 'bakmak' fiilinde 'yer' rolü alır.",
+   "kaynak": "şema: -e/-a hâlindeki tümleç cansız ya da yönse yer ('etrafa'); bu kural bakmak gibi tüm fiillerde aynıdır."
+  }
+ },
+ "D02": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D02",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Canlı -e tümleci alıcı.",
+   "kaynak": "şema: -e hâli canlıysa alıcı"
+  },
+  "antigravity": {
+   "id": "D02",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Canlı '-e/-a' hâlindeki 'çocuğa' tümleci şema kuralına göre 'bakmak' fiilinde 'alıcı' rolündedir.",
+   "kaynak": "şema: -e/-a hâlindeki tümleç canlıysa alıcı ('çocuğa'); bu kural bakmak, vermek gibi tüm fiillerde aynıdır."
+  }
+ },
+ "D04": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D04",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Cansız -e tümleci yer.",
+   "kaynak": "şema: -e hâli cansızsa yer"
+  },
+  "antigravity": {
+   "id": "D04",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'Tutunmak' yükleminin öznesi 'Çocuk' ve cansız '-a' yönelme hâlli tümleci 'yer: duvara' şemaya tam uygundur.",
+   "kaynak": "şema: cansız -e/-a hâlindeki tümleç tüm fiillerde 'yer'dir."
+  }
+ },
+ "D05": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D05",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'masadan' yer (nereden); 'yemeden' ayrı çerçeve.",
+   "kaynak": "şema: yer; zarf-fiil ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "D05",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'Yemeden' zarf-fiili ayrı çerçeve oluştururken ana yüklem 'kalkmak', özne 'Çocuk' ve yer 'masadan' doğru etiketlenmiştir.",
+   "kaynak": "şema: zarf-fiiller (-meden) ayrı çerçevedir; yer (nereden)."
+  }
+ },
+ "D06": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D06",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "-ı hâli nesne.",
+   "kaynak": "şema: nesne"
+  },
+  "antigravity": {
+   "id": "D06",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "İlk sıralı cümlenin yüklemi 'tutmak', öznesi 'Eller' ve belirtme hâlli nesnesi 'kırmızı telefonu' şemaya uygundur.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; nesne yalın ya da -ı/-i hâlindeki tümleçtir."
+  }
+ },
+ "D07": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D07",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Nesne -ı, cansız -e tümleci yer.",
+   "kaynak": "şema: nesne, yer"
+  },
+  "antigravity": {
+   "id": "D07",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'Koymak' yüklemi için özne 'Kadın', -i hâlli nesne 'giysiyi' ve cansız -a hâlli yer 'bavula' doğru ayrılmıştır.",
+   "kaynak": "şema: nesne -ı/-i hâlindeki tümleç; cansız -e/-a hâlindeki tümleç 'yer'dir."
+  }
+ },
+ "D08": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D08",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'başını' nesne; 'kaldırıp' ayrı çerçeve olarak doğru.",
+   "kaynak": "şema: nesne"
+  },
+  "antigravity": {
+   "id": "D08",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Gerçek anlamıyla kullanılan 'başını kaldırıp' zarf-fiilinde yüklem 'kaldırmak', özne 'köpek' ve nesne 'başını' doğrudur.",
+   "kaynak": "şema: zarf-fiiller (-ıp) ayrı çerçevedir; nesne -ı/-i hâlindeki tümleçtir."
+  }
+ },
+ "D09": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D09",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Geçişsiz kullanım, özne köpek.",
+   "kaynak": "şema: ozne"
+  },
+  "antigravity": {
+   "id": "D09",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Aynı cümle içindeki ortak özne 'köpek' ile çekimli yüklem 'bakmak' çerçevesi doğru kurulmuştur.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; ozne eylemi yapandır."
+  }
+ },
+ "D10": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D10",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Yer bilgileri kabul edilebilir; 'koşarak' ayrı çerçeve.",
+   "kaynak": "şema: iki yer bilgisi kabul"
+  },
+  "antigravity": {
+   "id": "D10",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'-arak' zarf-fiili olan 'koşmak' ayrı çerçeve olarak öznesi ve yer bilgisiyle birlikte şemaya uygun çıkarılmıştır.",
+   "kaynak": "şema: zarf-fiiller (-arak) ayrı çerçevedir; yer (nereden, nereye)."
+  }
+ },
+ "D11": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D11",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'koyunu' nesne.",
+   "kaynak": "şema: nesne"
+  },
+  "antigravity": {
+   "id": "D11",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "İlk cümlecikteki 'tutmak' yükleminin öznesi 'Çocuklar' ve belirtili nesnesi 'koyunu' doğru etiketlenmiştir.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; nesne -ı/-i hâlindeki tümleçtir."
+  }
+ },
+ "D12": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D12",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Geçişsiz yatmak, özne İki çocuk.",
+   "kaynak": "şema: ozne"
+  },
+  "antigravity": {
+   "id": "D12",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "İlk cümlecikteki geçişsiz 'yatmak' yüklemi ve öznesi 'İki çocuk' şemaya uygundur.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; ozne eylemi yapan ya da etkilenendir."
+  }
+ },
+ "D13": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D13",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'sağa' yön, cansız -e tümleci yer.",
+   "kaynak": "şema: yer (nereye)"
+  },
+  "antigravity": {
+   "id": "D13",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Yön bildiren '-a' hâlindeki 'sağa' tümleci şema kuralına uygun biçimde 'yer' olarak etiketlenmiştir.",
+   "kaynak": "şema: -e/-a hâlindeki tümleç cansız ya da yönse 'yer'dir."
+  }
+ },
+ "D15": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D15",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Nesne bisikleti, cansız -e tümleci yer; 'kaldırıp' ayrı çerçeve.",
+   "kaynak": "şema: nesne, yer"
+  },
+  "antigravity": {
+   "id": "D15",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'Kaldırıp' zarf-fiiliyle ortak olan özne 'Siyah ceketli genç' ve nesne 'bisikleti' ile cansız yönelme tümleci 'yer: mavi yük arabasına' doğrudur.",
+   "kaynak": "şema: nesne -ı/-i hâlindeki tümleç; cansız -e/-a hâlindeki tümleç 'yer'dir."
+  }
+ },
+ "D16": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D16",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Nesne kutuyu, özne adam.",
+   "kaynak": "şema: nesne"
+  },
+  "antigravity": {
+   "id": "D16",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'Almak' yüklemi, ortak öznesi 'kazaklı adam' ve belirtili nesnesi 'kutuyu' ile doğru çerçevelenmiştir.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; nesne -ı/-i hâlindeki tümleçtir."
+  }
+ },
+ "D17": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D17",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Nesne el arabasını; 'çekerken' ayrı çerçeve.",
+   "kaynak": "şema: nesne"
+  },
+  "antigravity": {
+   "id": "D17",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'-erken' zarf-fiili olan 'çekerken' ayrı bir çerçeve olarak öznesi 'Adam' ve nesnesi 'el arabasını' ile doğru etiketlenmiştir.",
+   "kaynak": "şema: zarf-fiiller (-erken) ayrı çerçevedir."
+  }
+ },
+ "D18": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D18",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'ters yöne' cansız -e tümleci yer.",
+   "kaynak": "şema: -e hâli cansızsa yer"
+  },
+  "antigravity": {
+   "id": "D18",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "Ana cümle yüklemi 'yürümek', öznesi 'başörtülü kadın' ve yön bildiren '-e' hâlli tümleci 'yer: ters yöne' şemaya uygundur.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir; yön bildiren -e/-a hâlindeki tümleç 'yer'dir."
+  }
+ },
+ "D19": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D19",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "dönmek geçişsiz, özne Çocuk; 'dönüp' ayrı çerçeve.",
+   "kaynak": "şema: zarf-fiil ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "D19",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'Dönüp' (-üp zarf-fiili) ayrı bir yüklem çerçevesidir ve ortak öznesi 'Çocuk' ile doğru çıkarılmıştır.",
+   "kaynak": "şema: zarf-fiiller (-ıp/-üp) ayrı çerçevedir."
+  }
+ },
+ "D20": {
+  "karar": "evet",
+  "tur": 1,
+  "claude": {
+   "id": "D20",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "gitmek geçişsiz, özne Adam.",
+   "kaynak": "şema: ozne"
+  },
+  "antigravity": {
+   "id": "D20",
+   "karar": "evet",
+   "dogrusu": null,
+   "gerekce": "'Koyup' zarf-fiilinden ayrılan çekimli 'gider' yüklemi, ortak öznesi 'Adam' ile geçişsiz çerçeve olarak doğru etiketlenmiştir.",
+   "kaynak": "şema: Her yüklem ayrı çerçevedir."
+  }
+ },
+ "K02": {
+  "karar": "hiçbiri",
+  "tur": 2,
+  "claude": {
+   "id": "K02",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: sallamak · özne: bir çocuk · nesne: el",
+   "gerekce": "ikna oldum: TDK'da 'el sallamak' maddesi yok (Sonuç bulunamadı), yani bütün yüklem değil; B hem 'el sallamak' yazıp hem 'el'i nesne ayırarak kendi içinde tutarsız, A ise çerçeveyi atlamış.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=el%20sallamak (sonuç yok); şema: nesne yalın hâl, zarf-fiil ayrı çerçeve"
+  },
+  "antigravity": {
+   "id": "K02",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: sallamak · özne: bir çocuk · nesne: el",
+   "gerekce": "Diğer hakemin de doğruladığı üzere TDK'da 'el sallamak' maddesi yoktur ve ifade serbest birleşimdir; serbest birleşimde 'el' nesne olduğundan yüklem 'el sallamak' değil yalnız 'sallamak' olmalıdır (B 'el'i hem yüklemde hem nesnede mükerrer yazmıştır).",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=el%20sallamak (madde yok, serbest birleşim); şema: yuklem mastar biçimi, nesne yalın hâl"
+  }
+ },
+ "K06": {
+  "karar": "hiçbiri",
+  "tur": 2,
+  "claude": {
+   "id": "K06",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: göz kırpmak · özne: Çocuk",
+   "gerekce": "ikna oldum: 'göz kırpmak' TDK'da madde (4 anlam) olduğundan bütün yüklemdir; 'göz' ayrıca nesne olamaz, A'daki nesne fazla.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=g%C3%B6z%20k%C4%B1rpmak"
+  },
+  "antigravity": {
+   "id": "K06",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: göz kırpmak · özne: Çocuk",
+   "gerekce": "'Göz kırpmak' TDK'da deyim maddesi olduğu ve cümlenin ögeleri kuralınca deyimler bölünemediği için (K15 'diz çökmek' kararında uzlaşıldığı gibi) A'nın deyim içindeki 'göz' sözcüğünü ayrıca 'nesne: göz' olarak yazması yanlıştır.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=g%C3%B6z%20k%C4%B1rpmak ve şema: deyimler bütün olarak yazılır ('göz kırpmak'; deyim içi isim ayrıca nesne olmaz)"
+  }
+ },
+ "K08": {
+  "karar": "A",
+  "tur": 2,
+  "claude": {
+   "id": "K08",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "ikna oldum: 'olmak' çerçevesi başka maddede (K09) zaten temsil ediliyorsa B'nin 'balkonda olmak' yüklemi yinelenen ve biçimi yanlış bir çerçevedir; atlayan A doğru.",
+   "kaynak": "şema: yüklem mastar biçimi; TDK'da 'balkonda olmak' maddesi yok"
+  },
+  "antigravity": {
+   "id": "K08",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "Aynı cümleye (no 29) ait eşleşen K09 maddesinde A zaten 'yüklem: olmak · özne: babası · yer: balkonda' çerçevesini çıkarmış ve iki hakem de onaylamıştır; 'balkonda olmak' ayrı bir geçerli çerçeve olmadığından şema kuralı gereği bu hatalı yüklemi atlayan A doğrudur.",
+   "kaynak": "şema: '(bu yüklemi hiç çıkarmamış)' kuralı (yüklem gerçekten ayrı bir çerçeve değilse atlayan taraf doğrudur; doğru çerçeve K09'dadır)"
+  }
+ },
+ "K10": {
+  "karar": "hiçbiri",
+  "tur": 2,
+  "claude": {
+   "id": "K10",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: cevap vermek · özne: Adam · yer: telefona · OLUMSUZ",
+   "gerekce": "ikna oldum: 'cevap vermek' bütün yüklem olduğundan 'cevap' ayrıca nesne olamaz; cansız -e tümleci yer.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=cevap%20vermek; şema: -e hâli cansızsa yer, birleşik fiil bütün yazılır"
+  },
+  "antigravity": {
+   "id": "K10",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: cevap vermek · özne: Adam · yer: telefona · OLUMSUZ",
+   "gerekce": "'Telefona' cansız olduğu için 'yer'dir; ancak 'cevap vermek' TDK'da kayıtlı birleşik fiil olup şemada bütün yazılacağı açıkça belirtildiğinden (K15 'diz çökmek'te olduğu gibi) birleşik fiilin içindeki 'cevap' sözcüğünün B'de ayrıca 'nesne: cevap' yapılması dilbilgisine aykırıdır.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=cevap%20vermek ve şema: yardımcı fiilli birleşik fiiller ve deyimler bütün olarak yazılır ('cevap vermek'); cansız -e/-a tümleci 'yer'dir"
+  }
+ },
+ "K11": {
+  "karar": "A",
+  "tur": 2,
+  "claude": {
+   "id": "K11",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "ikna oldum: yüklem mastar olmalı, 'yok' mastar değil; 'olmak · OLUMSUZ' çerçevesi K12'de varsa B'nin 'yok' yüklemi yineleme ve biçim hatasıdır.",
+   "kaynak": "şema: yüklem mastar biçimi; var/yok cümlelerinde olumsuz"
+  },
+  "antigravity": {
+   "id": "K11",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "Aynı cümleye (no 36) ait K12 maddesinde 'yüklem: olmak · özne: kimse · yer: Odada · OLUMSUZ' çerçevesi zaten çıkarılmış ve onaylanmıştır; mastar olmayan 'yok' ayrı bir çerçeve olmadığından şema kuralı gereği 'yok' yüklemini atlayan A doğrudur.",
+   "kaynak": "şema: '(bu yüklemi hiç çıkarmamış)' kuralı ve yuklem mastar biçimi (doğru 'olmak · OLUMSUZ' çerçevesi K12'dedir)"
+  }
+ },
+ "K13": {
+  "karar": "hiçbiri",
+  "tur": 2,
+  "claude": {
+   "id": "K13",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: yapmak · nesne: Okul işini",
+   "gerekce": "ikna oldum: 'yaptın' 2. tekil; Birgül mesajı yazan kişi, eylemi yapan değil (özne yok); 'Telefon ekranında' eylemin yeri değil, ortamdır, yer olmamalı.",
+   "kaynak": "şema: özne eylemi yapandır; yer eylemin gerçekleştiği yer"
+  },
+  "antigravity": {
+   "id": "K13",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: yapmak · nesne: Okul işini",
+   "gerekce": "'Ne yaptın?' yüklemi 2. tekil kişi (-n: gizli özne 'sen') çekimlidir; mesaj başlığındaki 'Birgül:' sözü söyleyen kişidir, 'yapmak' eylemini yapan özne olamaz ve 'Telefon ekranında:' okul işinin yapıldığı yer değil yazının göründüğü ortamdır.",
+   "kaynak": "şema: ozne eylemi yapandır, rol metni cümledeki ifadedir (Türkçe kişi-özne uyumu: 2. tekil '-tın' yükleminin öznesi 3. tekil 'Birgül' olamaz)"
+  }
+ },
+ "K16": {
+  "karar": "hiçbiri",
+  "tur": 2,
+  "claude": {
+   "id": "K16",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: emanet olmak · alıcı: Allaha",
+   "gerekce": "ikna oldum: 'Kadın' cümlede geçmiyor ve emir 'olun' için bu özne dayanaksız; 'Allaha' canlı -e tümleci alıcı. TDK'da 'emanet olmak' birleşik fiil değil, ama 'emanet' ayrı rol de değil, yüklem bütün kalır.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=emanet (emanet olmak maddesi yok); şema: -e hâli canlıysa alıcı, rol metni cümledeki ifade"
+  },
+  "antigravity": {
+   "id": "K16",
+   "karar": "hiçbiri",
+   "dogrusu": "yüklem: emanet olmak · alıcı: Allaha",
+   "gerekce": "Diğer hakemin de notunda belirttiği üzere 2. çoğul emir kipli ('olun') yazı cümlesinde hiç geçmeyen 'Kadın' sözcüğünün özne yazılması hem şemaya ('rol metni cümledeki ifadedir') hem kişi uyumuna aykırı olduğundan iki etiket de yanlıştır.",
+   "kaynak": "şema: rol metni cümledeki ifadedir; -e/-a hâlindeki tümleç canlıysa alıcıdır ('Allaha')"
+  }
+ },
+ "D03": {
+  "karar": "hayır",
+  "tur": 2,
+  "claude": {
+   "id": "D03",
+   "karar": "hayır",
+   "dogrusu": "yüklem: bakmak · yer: Duvardan",
+   "gerekce": "ikna oldum: rol metni cümledeki ifadedir; 'Çocuk' cümlede geçmediği için özne olarak yazılamaz (önceki 'evet' kararımı düzelttim).",
+   "kaynak": "şema: rol metni cümledeki ifadedir"
+  },
+  "antigravity": {
+   "id": "D03",
+   "karar": "hayır",
+   "dogrusu": "yüklem: bakmak · yer: Duvardan",
+   "gerekce": "Şema açıkça 'Rol metni cümledeki ifadedir' kuralını koyar ve Türkçe dilbilgisinde gizli özne cümlede sözcük olarak yer almaz; önceki cümlelerden özne taşınacağına dair bir şema kuralı veya kaynak bulunmadığından cümlede geçmeyen 'Çocuk' özne yazılamaz.",
+   "kaynak": "şema: rol metni cümledeki ifadedir (Türkçe cümlenin ögeleri: 'Duvardan bakıyor.' gizli öznelidir)"
+  }
+ },
+ "D14": {
+  "karar": "hayır",
+  "tur": 2,
+  "claude": {
+   "id": "D14",
+   "karar": "hayır",
+   "dogrusu": "yüklem: koşmak · alıcı: Tepedeki beton yapıda bekleyen çocuklara",
+   "gerekce": "ikna oldum: 'koşarlar' çoğul, cümlede özne ifadesi yok; tekil 'Çocuk' cümle dışı ve sayı uyumsuz; alıcı doğru.",
+   "kaynak": "şema: rol metni cümledeki ifadedir; -e hâli canlıysa alıcı"
+  },
+  "antigravity": {
+   "id": "D14",
+   "karar": "hayır",
+   "dogrusu": "yüklem: koşmak · alıcı: Tepedeki beton yapıda bekleyen çocuklara",
+   "gerekce": "Şema gereği rol metni cümledeki ifade olmalıdır; üstelik önceki bağlamda da (no 77: 'çocuklar... çıkar') koşanlar çoğuldur ve Türkçede özne-yüklem uyumuna göre saygı dışı bağlamda tekil 'Çocuk' öznesi 3. çoğul 'koşarlar' yüklemiyle bağdaşmaz.",
+   "kaynak": "şema: rol metni cümledeki ifadedir ve Türkçe özne-yüklem tekillik-çoğulluk uyumu ('koşarlar' 3. çoğul gizli öznelidir)"
+  }
+ },
+ "K18": {
+  "karar": "A",
+  "tur": 3,
+  "claude": {
+   "id": "K18",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "ikna oldum: TDK'da 'art' = 'arka' (ardından = arkasından), 'ardından bakmak' yön/yer (nereden) bildirir; fark rolün varlığı/yokluğu olduğundan ölçüt 3 'ikisi de'yi kapsamaz, rolü atlayan B eksik.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=art (art: arka; ardından ... deyimleri); şema: yer (nereden), ölçüt 3"
+  },
+  "antigravity": {
+   "id": "K18",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "TDK sözlüğü çekimli biçimleri değil kök maddeleri dizinler: 'ardından', TDK 'art' ('arka, geri') maddesinin ünsüz yumuşamalı iyelik + çıkma hâlli biçimidir (TDK 'ardından gitmek' ve 'ardınca' maddelerinde de açıkça geçer); üç sözcüklü 'Kadınlar ardından bakar.' cümlesinde başka hiçbir yer/zaman rolü bulunmadığından tek tümleci tamamen düşüren B şemaya uygun değildir.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=art , https://sozluk.gov.tr/gts?ara=ard%C4%B1ndan%20gitmek ve şema: yer (nerede, nereye, nereden); ölçüt 3"
+  }
+ },
+ "K27": {
+  "karar": "uzlaşmadı",
+  "tur": 3,
+  "claude": {
+   "id": "K27",
+   "karar": "A",
+   "dogrusu": null,
+   "gerekce": "ikna oldum: 'Köpeğin ardından' art 'arka' sözcüğünden gelen ardından edatlı öbeği olup burada 'köpekten sonra' sıra bildirir (zaman); fark rol uzunluğu değil rolün varlığı olduğundan B eksik (TDK art sayfası 'sonra' anlamını açıkça vermiyor, karar bağlama dayanır).",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=art; şema: zaman (ne zaman), ölçüt 3"
+  },
+  "antigravity": {
+   "id": "K27",
+   "karar": "ikisi de",
+   "dogrusu": null,
+   "gerekce": "ikna oldum: 'Köpeğin ardından' öbeği hem zamansal sıra ('köpekten hemen sonra', TDK 'ardınca': hemen ardından → A'daki zaman rolü) hem de mekânsal izleme ('köpeğin arkasından/peşinden', TDK 'ardından gitmek' → yer rolü) olarak okunabilir; mekânsal okumada cümlede zaten 'yer: aşağıdaki mavi kapıdan' bulunduğu ve şema iki ayrı yer bilgisinde tekini de kabul ettiğinden A da B de şemaya uygundur.",
+   "kaynak": "https://sozluk.gov.tr/gts?ara=ard%C4%B1nca , https://sozluk.gov.tr/gts?ara=ard%C4%B1ndan%20gitmek ve şema: zaman (ne zaman); iki ayrı yer bilgisi varsa ikisi de kabul edilebilir"
+  }
+ }
+}

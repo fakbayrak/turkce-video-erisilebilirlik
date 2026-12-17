@@ -80,8 +80,12 @@ def extract(sentences: list[str], context: list[str] | None = None, provider: st
         prev = ((context or []) + sentences[:s])[-3:]  # shortcut: yalnız son 3 önceki cümle bağlam, uzun gönderim zincirleri kaçabilir
         user = ("BAĞLAM (önceki cümleler, çıkarım yapma):\n" + "\n".join(prev) + "\n\n" if prev else "")
         user += "CÜMLELER:\n" + "\n".join(f"{i}: {t}" for i, t in enumerate(part))
-        text = chat(provider, [{"role": "system", "content": SISTEM}, {"role": "user", "content": user}],
-                    json_mode=True, max_tokens=8000)
+        if provider == "claude":  # Claude Code başsız modu (abonelik); ikinci bağımsız etiketçi
+            from tvacc.evaluate import _claude
+            text = _claude(f"{SISTEM}\n\n{user}")
+        else:
+            text = chat(provider, [{"role": "system", "content": SISTEM}, {"role": "user", "content": user}],
+                        json_mode=True, max_tokens=8000)
         frames += parse_response(text, len(part))
     carry_subjects(frames)
     for t, fs in zip(sentences, frames):  # özne cümlede yazılıysa düşük değildir (shortcut: yüzey eşlemesi, ek almış özne kaçabilir)

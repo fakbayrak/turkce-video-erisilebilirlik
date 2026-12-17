@@ -1,0 +1,394 @@
+[
+ {
+  "id": "K01",
+  "tip": "karar",
+  "no": 3,
+  "cumle": "Adam beklerken, sokakta bir çocuk el sallayarak koşuyor.",
+  "A": "yüklem: koşmak · özne: bir çocuk · araç: el sallayarak · yer: sokakta",
+  "B": "yüklem: koşmak · özne: bir çocuk · yer: sokakta",
+  "fark": "araç"
+ },
+ {
+  "id": "K02",
+  "tip": "karar",
+  "no": 3,
+  "cumle": "Adam beklerken, sokakta bir çocuk el sallayarak koşuyor.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: el sallamak · özne: bir çocuk · nesne: el",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K03",
+  "tip": "karar",
+  "no": 6,
+  "cumle": "Kirli lavaboda el yıkanıyor. Tepside çorba var.",
+  "A": "yüklem: var olmak · özne: çorba · yer: Tepside",
+  "B": "yüklem: olmak · özne: Tepside çorba · yer: Tepside",
+  "fark": "yüklem, özne"
+ },
+ {
+  "id": "K04",
+  "tip": "karar",
+  "no": 11,
+  "cumle": "Tezgâhta simitler var.",
+  "A": "yüklem: var olmak · özne: simitler · yer: Tezgâhta",
+  "B": "yüklem: olmak · özne: Tezgâhta simitler · yer: Tezgâhta",
+  "fark": "yüklem, özne"
+ },
+ {
+  "id": "K05",
+  "tip": "karar",
+  "no": 17,
+  "cumle": "Küçük çocuk duvarın arkasından eve bakıyor.",
+  "A": "yüklem: bakmak · özne: Küçük çocuk · yer: duvarın arkasından eve",
+  "B": "yüklem: bakmak · özne: Küçük çocuk · yer: eve",
+  "fark": "yer"
+ },
+ {
+  "id": "K06",
+  "tip": "karar",
+  "no": 24,
+  "cumle": "Çocuk göz kırpar.",
+  "A": "yüklem: göz kırpmak · özne: Çocuk · nesne: göz",
+  "B": "yüklem: kırpmak · özne: Çocuk · nesne: göz",
+  "fark": "yüklem"
+ },
+ {
+  "id": "K07",
+  "tip": "karar",
+  "no": 28,
+  "cumle": "Çocuk duvara tutunur. Babası karşıda, tel örgünün arkasında durur.",
+  "A": "yüklem: durmak · özne: Babası · yer: karşıda, tel örgünün arkasında",
+  "B": "yüklem: durmak · özne: Babası · yer: tel örgünün arkasında",
+  "fark": "yer"
+ },
+ {
+  "id": "K08",
+  "tip": "karar",
+  "no": 29,
+  "cumle": "Çocuk bakarken babası balkondadır.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: balkonda olmak · özne: babası · yer: balkonda",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K09",
+  "tip": "karar",
+  "no": 29,
+  "cumle": "Çocuk bakarken babası balkondadır.",
+  "A": "yüklem: olmak · özne: babası · yer: balkonda",
+  "B": "(bu yüklemi hiç çıkarmamış)",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K10",
+  "tip": "karar",
+  "no": 35,
+  "cumle": "Adam telefona cevap vermiyor.",
+  "A": "yüklem: cevap vermek · özne: Adam · nesne: cevap · alıcı: telefona · OLUMSUZ",
+  "B": "yüklem: cevap vermek · özne: Adam · nesne: cevap · yer: telefona · OLUMSUZ",
+  "fark": "alıcı, yer"
+ },
+ {
+  "id": "K11",
+  "tip": "karar",
+  "no": 36,
+  "cumle": "Odada kimse yok.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: yok · özne: kimse · yer: Odada · OLUMSUZ",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K12",
+  "tip": "karar",
+  "no": 36,
+  "cumle": "Odada kimse yok.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: olmak · özne: kimse · yer: Odada · OLUMSUZ",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K13",
+  "tip": "karar",
+  "no": 48,
+  "cumle": "Telefon ekranında: Birgül: Okul işini ne yaptın? Kayıtlar yarın sona eriyo.",
+  "A": "yüklem: yapmak · özne: Birgül · nesne: Okul işini · yer: Telefon ekranında",
+  "B": "yüklem: yapmak · özne: Birgül · nesne: Okul işini",
+  "fark": "yer"
+ },
+ {
+  "id": "K14",
+  "tip": "karar",
+  "no": 50,
+  "cumle": "Yaşlı kadın telefonu alıp kulağına götürüyor.",
+  "A": "yüklem: götürmek · özne: Yaşlı kadın · yer: kulağına",
+  "B": "yüklem: götürmek · özne: Yaşlı kadın · nesne: telefonu · yer: kulağına",
+  "fark": "nesne"
+ },
+ {
+  "id": "K15",
+  "tip": "karar",
+  "no": 51,
+  "cumle": "Kadın sepetle gelip diz çöker.",
+  "A": "yüklem: diz çökmek · özne: Kadın · nesne: diz",
+  "B": "yüklem: diz çökmek · özne: Kadın",
+  "fark": "nesne"
+ },
+ {
+  "id": "K16",
+  "tip": "karar",
+  "no": 53,
+  "cumle": "Yazı: Allaha emanet olun.",
+  "A": "yüklem: emanet olmak · özne: Kadın · alıcı: Allaha",
+  "B": "yüklem: emanet olmak · özne: Kadın",
+  "fark": "alıcı"
+ },
+ {
+  "id": "K17",
+  "tip": "karar",
+  "no": 57,
+  "cumle": "Genç ayakkabılarını giyip asansör düğmesine basıyor.",
+  "A": "yüklem: basmak · özne: Genç · nesne: asansör düğmesine",
+  "B": "yüklem: basmak · özne: Genç · yer: asansör düğmesine",
+  "fark": "nesne, yer"
+ },
+ {
+  "id": "K18",
+  "tip": "karar",
+  "no": 58,
+  "cumle": "Genç valizi alıp asansöre yürür. Kadınlar ardından bakar.",
+  "A": "yüklem: bakmak · özne: Kadınlar · yer: ardından",
+  "B": "yüklem: bakmak · özne: Kadınlar",
+  "fark": "yer"
+ },
+ {
+  "id": "K19",
+  "tip": "karar",
+  "no": 60,
+  "cumle": "Küçük çocuk mavi örtüde yüzüstü, kıpırdamadan bakıyor.",
+  "A": "yüklem: bakmak · özne: Küçük çocuk · araç: kıpırdamadan · yer: mavi örtüde",
+  "B": "yüklem: bakmak · özne: Küçük çocuk · araç: kıpırdamadan · yer: mavi örtüde yüzüstü",
+  "fark": "yer"
+ },
+ {
+  "id": "K20",
+  "tip": "karar",
+  "no": 64,
+  "cumle": "Çocuklar beton yapıda duruyor. Bir çocuk kayıp düşer, diğerleri hareketlenir.",
+  "A": "yüklem: düşmek · özne: Bir çocuk",
+  "B": "yüklem: kayıp düşmek · özne: Bir çocuk",
+  "fark": "yüklem"
+ },
+ {
+  "id": "K21",
+  "tip": "karar",
+  "no": 64,
+  "cumle": "Çocuklar beton yapıda duruyor. Bir çocuk kayıp düşer, diğerleri hareketlenir.",
+  "A": "yüklem: durmak · özne: Çocuklar · yer: beton yapıda",
+  "B": "(bu yüklemi hiç çıkarmamış)",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K22",
+  "tip": "karar",
+  "no": 64,
+  "cumle": "Çocuklar beton yapıda duruyor. Bir çocuk kayıp düşer, diğerleri hareketlenir.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: kaymak · özne: Bir çocuk",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K23",
+  "tip": "karar",
+  "no": 66,
+  "cumle": "Beyaz köpek koşarak ilerler, sonra kahverengi köpekle çarpışır ve kavga eder.",
+  "A": "yüklem: ilerlemek · özne: Beyaz köpek · araç: koşarak",
+  "B": "yüklem: ilerlemek · özne: Beyaz köpek",
+  "fark": "araç"
+ },
+ {
+  "id": "K24",
+  "tip": "karar",
+  "no": 66,
+  "cumle": "Beyaz köpek koşarak ilerler, sonra kahverengi köpekle çarpışır ve kavga eder.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: koşmak · özne: Beyaz köpek",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K25",
+  "tip": "karar",
+  "no": 71,
+  "cumle": "Mavi kapüşonlu çocuk doğrulup oturuyor, sonra kayıp gidiyor.",
+  "A": "yüklem: kayıp gitmek · özne: Mavi kapüşonlu çocuk · zaman: sonra",
+  "B": "yüklem: gitmek · özne: Mavi kapüşonlu çocuk · zaman: sonra",
+  "fark": "yüklem"
+ },
+ {
+  "id": "K26",
+  "tip": "karar",
+  "no": 71,
+  "cumle": "Mavi kapüşonlu çocuk doğrulup oturuyor, sonra kayıp gidiyor.",
+  "A": "(bu yüklemi hiç çıkarmamış)",
+  "B": "yüklem: kaymak · özne: Mavi kapüşonlu çocuk · zaman: sonra",
+  "fark": "yüklem eksik"
+ },
+ {
+  "id": "K27",
+  "tip": "karar",
+  "no": 77,
+  "cumle": "Köpeğin ardından, çocuklar aşağıdaki mavi kapıdan çıkar.",
+  "A": "yüklem: çıkmak · özne: çocuklar · yer: aşağıdaki mavi kapıdan · zaman: Köpeğin ardından",
+  "B": "yüklem: çıkmak · özne: çocuklar · yer: aşağıdaki mavi kapıdan",
+  "fark": "zaman"
+ },
+ {
+  "id": "K28",
+  "tip": "karar",
+  "no": 99,
+  "cumle": "Adam kutuyu koyup gider, çocuk yokuş iniyor.",
+  "A": "yüklem: inmek · özne: çocuk · nesne: yokuş",
+  "B": "yüklem: inmek · özne: çocuk · yer: yokuş",
+  "fark": "nesne, yer"
+ },
+ {
+  "id": "D01",
+  "tip": "kontrol",
+  "no": 14,
+  "cumle": "Adam etrafa bakıyor.",
+  "etiket": "yüklem: bakmak · özne: Adam · yer: etrafa"
+ },
+ {
+  "id": "D02",
+  "tip": "kontrol",
+  "no": 18,
+  "cumle": "Adam çocuğa bakıyor.",
+  "etiket": "yüklem: bakmak · özne: Adam · alıcı: çocuğa"
+ },
+ {
+  "id": "D03",
+  "tip": "kontrol",
+  "no": 25,
+  "cumle": "Duvardan bakıyor.",
+  "etiket": "yüklem: bakmak · özne: Çocuk · yer: duvardan"
+ },
+ {
+  "id": "D04",
+  "tip": "kontrol",
+  "no": 28,
+  "cumle": "Çocuk duvara tutunur. Babası karşıda, tel örgünün arkasında durur.",
+  "etiket": "yüklem: tutunmak · özne: Çocuk · yer: duvara"
+ },
+ {
+  "id": "D05",
+  "tip": "kontrol",
+  "no": 34,
+  "cumle": "Çocuk yemeği yemeden masadan kalkıyor.",
+  "etiket": "yüklem: kalkmak · özne: Çocuk · yer: masadan"
+ },
+ {
+  "id": "D06",
+  "tip": "kontrol",
+  "no": 37,
+  "cumle": "Eller kırmızı telefonu tutuyor; ekranda kayıtlar yarın bitiyor.",
+  "etiket": "yüklem: tutmak · özne: Eller · nesne: kırmızı telefonu"
+ },
+ {
+  "id": "D07",
+  "tip": "kontrol",
+  "no": 44,
+  "cumle": "Kadın giysiyi bavula koyar.",
+  "etiket": "yüklem: koymak · özne: Kadın · nesne: giysiyi · yer: bavula"
+ },
+ {
+  "id": "D08",
+  "tip": "kontrol",
+  "no": 65,
+  "cumle": "Çocuk köpeğin ipini tutuyor, köpek başını kaldırıp bakıyor.",
+  "etiket": "yüklem: kaldırmak · özne: köpek · nesne: başını"
+ },
+ {
+  "id": "D09",
+  "tip": "kontrol",
+  "no": 65,
+  "cumle": "Çocuk köpeğin ipini tutuyor, köpek başını kaldırıp bakıyor.",
+  "etiket": "yüklem: bakmak · özne: köpek"
+ },
+ {
+  "id": "D10",
+  "tip": "kontrol",
+  "no": 68,
+  "cumle": "Kız ve bir erkek çocuk, tepenin üstünden yamaçtan aşağı koşarak uzaklaşıyor.",
+  "etiket": "yüklem: koşmak · özne: Kız ve bir erkek çocuk · yer: tepenin üstünden yamaçtan aşağı"
+ },
+ {
+  "id": "D11",
+  "tip": "kontrol",
+  "no": 69,
+  "cumle": "Çocuklar koyunu tutuyor, biri başına dokunuyor.",
+  "etiket": "yüklem: tutmak · özne: Çocuklar · nesne: koyunu"
+ },
+ {
+  "id": "D12",
+  "tip": "kontrol",
+  "no": 70,
+  "cumle": "İki çocuk yatıyor; biri diğerinin elini tutuyor.",
+  "etiket": "yüklem: yatmak · özne: İki çocuk"
+ },
+ {
+  "id": "D13",
+  "tip": "kontrol",
+  "no": 72,
+  "cumle": "Çocuk sağa koşuyor.",
+  "etiket": "yüklem: koşmak · özne: Çocuk · yer: sağa"
+ },
+ {
+  "id": "D14",
+  "tip": "kontrol",
+  "no": 78,
+  "cumle": "Tepedeki beton yapıda bekleyen çocuklara koşarlar.",
+  "etiket": "yüklem: koşmak · özne: Çocuk · alıcı: Tepedeki beton yapıda bekleyen çocuklara"
+ },
+ {
+  "id": "D15",
+  "tip": "kontrol",
+  "no": 87,
+  "cumle": "Siyah ceketli genç bisikleti kaldırıp mavi yük arabasına koyuyor.",
+  "etiket": "yüklem: koymak · özne: Siyah ceketli genç · nesne: bisikleti · yer: mavi yük arabasına"
+ },
+ {
+  "id": "D16",
+  "tip": "kontrol",
+  "no": 92,
+  "cumle": "Kedi kaçar; kazaklı adam ardından bakıp kutuyu alır.",
+  "etiket": "yüklem: almak · özne: kazaklı adam · nesne: kutuyu"
+ },
+ {
+  "id": "D17",
+  "tip": "kontrol",
+  "no": 93,
+  "cumle": "Adam el arabasını çekerken başörtülü kadın ters yöne yürüyor.",
+  "etiket": "yüklem: çekmek · özne: Adam · nesne: el arabasını"
+ },
+ {
+  "id": "D18",
+  "tip": "kontrol",
+  "no": 93,
+  "cumle": "Adam el arabasını çekerken başörtülü kadın ters yöne yürüyor.",
+  "etiket": "yüklem: yürümek · özne: başörtülü kadın · yer: ters yöne"
+ },
+ {
+  "id": "D19",
+  "tip": "kontrol",
+  "no": 95,
+  "cumle": "Çocuk dönüp gidiyor.",
+  "etiket": "yüklem: dönmek · özne: Çocuk"
+ },
+ {
+  "id": "D20",
+  "tip": "kontrol",
+  "no": 99,
+  "cumle": "Adam kutuyu koyup gider, çocuk yokuş iniyor.",
+  "etiket": "yüklem: gitmek · özne: Adam"
+ }
+]

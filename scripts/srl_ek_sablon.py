@@ -19,11 +19,8 @@ OUT = Path("data/annotations/srl_etiket_ek.json")
 ILK_NO = 37  # srl_etiket_sablonu.json 1-36
 
 
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--n", type=int, default=64)
-    ap.add_argument("--seed", type=int, default=27)
-    a = ap.parse_args()
+def build_pool(provider: str = "deepseek") -> list[dict]:
+    """S3 betimlemeleri (boş hariç), (klip, sistem) dizisi zaman sırasıyla bütün olarak çıkarılır."""
     key = json.loads(KEY.read_text(encoding="utf-8"))
     seqs: dict = {}  # (klip, sistem) -> [(boşluk, metin)]
     for r in read_xlsx(XLSX):
@@ -33,8 +30,17 @@ def main() -> None:
     pool = []
     for (clip, sys_), items in sorted(seqs.items()):
         items.sort()
-        for (gap, _), res in zip(items, extract([t for _, t in items])):
+        for (gap, _), res in zip(items, extract([t for _, t in items], provider=provider)):
             pool.append({"klip": clip, "sistem": sys_, "bosluk": gap, **res})
+    return pool
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--n", type=int, default=64)
+    ap.add_argument("--seed", type=int, default=27)
+    a = ap.parse_args()
+    pool = build_pool()
     # sistem başına eşit pay (sistem kimliği şablonda gösterilmez, yalnız json'da kayıtlı)
     rnd = random.Random(a.seed)
     by = {s: [p for p in pool if p["sistem"] == s] for s in sorted({p["sistem"] for p in pool})}

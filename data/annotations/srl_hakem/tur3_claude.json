@@ -1,0 +1,4 @@
+{"tur": 3, "hakem": "claude", "kararlar": [
+ {"id": "K18", "karar": "A", "dogrusu": null, "gerekce": "ikna oldum: TDK'da 'art' = 'arka' (ardından = arkasından), 'ardından bakmak' yön/yer (nereden) bildirir; fark rolün varlığı/yokluğu olduğundan ölçüt 3 'ikisi de'yi kapsamaz, rolü atlayan B eksik.", "kaynak": "https://sozluk.gov.tr/gts?ara=art (art: arka; ardından ... deyimleri); şema: yer (nereden), ölçüt 3"},
+ {"id": "K27", "karar": "A", "dogrusu": null, "gerekce": "ikna oldum: 'Köpeğin ardından' art 'arka' sözcüğünden gelen ardından edatlı öbeği olup burada 'köpekten sonra' sıra bildirir (zaman); fark rol uzunluğu değil rolün varlığı olduğundan B eksik (TDK art sayfası 'sonra' anlamını açıkça vermiyor, karar bağlama dayanır).", "kaynak": "https://sozluk.gov.tr/gts?ara=art; şema: zaman (ne zaman), ölçüt 3"}
+]}
