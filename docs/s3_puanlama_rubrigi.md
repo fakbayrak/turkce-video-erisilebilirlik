@@ -51,21 +51,25 @@ Boşluk başına bir kez, o boşluğun **ilk satırına** A/B/C yazın. Eşitlik
 
 ## 6. Sık karşılaşılan durumlar
 
-- **Kısmen doğru cümle:** Doğruluk'u düşürün (genelde 2–3); Önem ve Anlaşılırlık'ı doğru kısma göre ayrıca değerlendirin.
+- **Kısmen doğru cümle:** Doğruluk'u düşürün (genelde 2–3); Önem'i yalnız doğru aktarılan kısma göre verin.
+- **Tamamen yanlış cümle (Doğruluk 1):** Önem 1. Dinleyiciye doğru bilgi ulaşmıyor, hedeflenen olay önemli olsa bile (2026-12-17).
+- **Anlaşılırlık yalnız dil ve açıklıktır:** doğruluk ve önemden bağımsız. Örn. ekranda köpek varken *"Çocuklar koyunu tutuyor."* → Doğruluk 1, Önem 1, Anlaşılırlık 5 (2026-12-17).
 - **Doğru ama önemsiz:** Doğruluk 5 olabilir; Önem düşük (1–2) verilir.
 - **Kişi adı yerine "adam", "kadın" demek hata değildir:** Karakter adlandırma henüz sistemde yok. Dinleyici için kimin kim olduğu belirsiz kalıyorsa bunu yalnız Anlaşılırlık'ta değerlendirin.
 - **Okunma süresine sığmıyor gibi görünse de** metni değerlendirin; sığma/süre ve zamanlama bu puanlamanın konusu değil (otomatik ölçülür).
 - Kararsızsanız Not sütununa kısa bir gerekçe yazın.
 
-- **Boşluğa betimleme gerekmiyorsa** (anlatılacak önemli görsel bir şey yok) ama sistem bir şey yazmışsa: **Önem en fazla 2**. Doğruluk ve Anlaşılırlık yine ayrıca puanlanır.
+- **Boşluğa betimleme gerekmiyorsa** (anlatılacak önemli görsel bir şey yok) ama sistem bir şey yazmışsa: **Önem en fazla 2** (cümle doğru ve açık olsa bile). Doğruluk ve Anlaşılırlık yine ayrıca puanlanır.
 - **"En iyi" hücresine yalnız A/B/C yazın**; gerekçe ya da yorum Not sütununa. Hepsi kötüyse en az kötüsünü seçin.
 
 ## 7. Ön deneme
 
 İki puanlayıcı önce aynı 20 satırı birbirinden bağımsız puanlar. Uyuşma her boyut için Krippendorff alfa (sıralı) ile ölçülür; alfa 0,67'nin altında kalan boyutların çapaları tartışılıp düzeltilir, sonra asıl puanlamaya geçilir. Uyuşmayı ölçenler insan puanlayıcılardır; LLM hakemi ayrı bir ölçüttür ve bu uyuşmaya dahil değildir.
 
+**Sonuç (2026-12-17, 21 satır):** Doğruluk α=0,67, En iyi α=0,76 (6/7 aynı) geçti; Önem α=0,31, Anlaşılırlık α=−0,01 geçmedi. Neden: yanlış cümlede Önem/Anlaşılırlık yorumu (Puanlayıcı 2 yanlış cümleye her boyutta 1 verdi) ve Önem–Anlaşılırlık ayrılmadı. 6. bölümdeki iki kural eklendi. İkinci ön deneme yapılmadı (Faruk kararı); raporda sınırlılık olarak yazılır. Asıl puanlamadaki ortak 75 satırdan α yeniden hesaplanır.
+
 ## 8. Puanlayıcılar ve iş bölümü
 
-- **Puanlayıcı 1 (Faruk):** 228 satırın tamamı (76 boşluk). Tahmini süre ~3 saat, 2 oturum.
-- **Puanlayıcı 2 (ikinci insan):** 20 satırlık ön deneme + rastgele seçilmiş 25 boşluk (75 satır). Tahmini süre ~1–1,5 saat. İnsanlar arası alfa bu ortak satırlardan hesaplanır.
-- **LLM paneli (3–4 model):** 228 satırın tamamı, aynı rubrikle. Video gören model (Gemini, Vertex) ile kare gören modeller (Qwen-VL, GLM-4.6V) ve Claude. Panel insan puanlayıcı sayılmaz: panelin insanlarla uyuşması raporda ayrı bir bulgudur ve #29'daki LLM-hakem metriğine girer. Not: Gemini S2'nin yazar modelidir; panel sonuçları Gemini'li ve Gemini'siz ayrıca raporlanır.
+- **Puanlayıcı 1 (Faruk):** ön deneme (7 boşluk, 21 satır) + Puanlayıcı 2 ile aynı 25 boşluk (75 satır, `data/annotations/s3_puanlama_faruk.xlsx`). Toplam 96 satır (2026-12-17 kararı; önceki plan 228 satırdı).
+- **Puanlayıcı 2 (ikinci insan):** aynı ön deneme + aynı 25 boşluk (75 satır). İnsanlar arası alfa bu ortak satırlardan hesaplanır. **Çelişkide Puanlayıcı 1 önceliklidir:** sonuç tablolarındaki insan puanı Faruk'un puanıdır; Puanlayıcı 2 yalnız uyuşma (alfa) için kullanılır.
+- **LLM paneli (3–4 model):** 228 satırın tamamı, aynı rubrikle; insan puanı olmayan 44 boşlukta yalnız LLM puanı vardır (yardımcı sonuç). Video gören model (Gemini, Vertex) ile kare gören modeller (Qwen-VL, GLM-4.6V) ve Claude. Panel insan puanlayıcı sayılmaz: panelin insanlarla uyuşması raporda ayrı bir bulgudur ve #29'daki LLM-hakem metriğine girer. Not: Gemini S2'nin yazar modelidir; panel sonuçları Gemini'li ve Gemini'siz ayrıca raporlanır.

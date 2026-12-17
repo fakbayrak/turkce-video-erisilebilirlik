@@ -22,7 +22,9 @@ RUBRIC = """Sen Türkçe sesli betimleme (görme engelliler için görüntü anl
   3: anlaşılır ama özne belirsiz, cümle ağır ya da biraz yapay. Örn. "Karanlıkta sobada ateş yakan el seçilir." (kimin eli belirsiz, "seçilir" yapay)
   1: kimin ne yaptığı anlaşılmıyor; bozuk ya da çevrilmiş gibi Türkçe.
 Kurallar:
-- Kısmen doğru cümlede Doğruluk 2-3; Önem ve Anlaşılırlık doğru kısma göre ayrıca.
+- Kısmen doğru cümlede Doğruluk 2-3; Önem yalnız doğru aktarılan kısma göre.
+- Tamamen yanlış cümlede (Doğruluk 1) Önem 1.
+- Anlaşılırlık yalnız dil ve açıklıktır, doğruluk ve önemden bağımsız: ekranda köpek varken "Çocuklar koyunu tutuyor." -> Doğruluk 1, Önem 1, Anlaşılırlık 5.
 - Doğru ama önemsiz cümlede Doğruluk 5 olabilir, Önem 1-2.
 - Boşlukta anlatılacak önemli görsel bir şey yoksa ama betimleme yazılmışsa Önem en fazla 2.
 - "kadın/adam" demek hata değil; kimin kim olduğu belirsizse yalnız Anlaşılırlık'ta değerlendir.

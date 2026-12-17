@@ -1,4 +1,5 @@
 """İki+ puanlayıcı uyuşması. Sistem Python'u: python scripts/s3_uyusma.py a.xlsx b.xlsx [...]
+Bir puanlayıcının birden çok dosyası "+" ile birleştirilir: s3_ondeneme.xlsx+s3_puanlama_faruk.xlsx
 Satır eşleme: (Klip, Boşluk, Kod); tüm sayfalar birleştirilir. Boş puan = eksik. Çıktı: data/processed/s3_uyusma.json"""
 import json
 import sys
@@ -13,9 +14,9 @@ DIMS = {"Doğruluk": 6, "Önem": 7, "Anlaşılırlık": 8}  # sütun indeksi (0-
 THRESH = 0.67
 
 
-def load(path):
+def load(paths):
     out = {}
-    for ws in load_workbook(path, read_only=True).worksheets:
+    for ws in (ws for path in paths.split("+") for ws in load_workbook(path, read_only=True).worksheets):
         for r in list(ws.iter_rows(values_only=True))[1:]:
             if r[0] is None:
                 continue
@@ -25,7 +26,7 @@ def load(path):
             if best in ("A", "B", "C"):  # En iyi: boşluk düzeyinde, hangi satırda olursa
                 out.setdefault((r[0], r[1]), {})["En iyi"] = best
             elif best:
-                print(f"UYARI: {path} {r[0]} #{r[1]}: 'En iyi' A/B/C değil, atlandı: {r[9]!r}")
+                print(f"UYARI: {ws.title} {r[0]} #{r[1]}: 'En iyi' A/B/C değil, atlandı: {r[9]!r}")
     return out
 
 
