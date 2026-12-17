@@ -47,17 +47,17 @@ def main():
                 g = data[s][i]
                 code = next(k for k, v in key[c].items() if v == s)
                 times[f"{c}|{i}|{code}"] = [g["start"], g["end"]]
-                rows.append([c, i, ts(gp[i]["start"]), ts(gp[i]["end"]), g.get("text") or "(boş)", code] + [None] * 6)
+                rows.append([c, i, ts(gp[i]["start"]), ts(gp[i]["end"]), g.get("text") or "(boş)", code] + [None] * 5)
 
     wb = Workbook()
     ws = wb.active
-    # rubrik: docs/s3_puanlama_rubrigi.md (2026-12-10 kararı); "En iyi" boşluk başına bir kez, ilk satıra
+    # rubrik: docs/s3_puanlama_rubrigi.md (2026-12-10 kararı; Zamanlama 2026-12-17 çıkarıldı); "En iyi" boşluk başına bir kez, ilk satıra
     ws.append(["Klip", "Boşluk", "Başlangıç", "Bitiş", "Betimleme", "Kod", "Doğruluk (1-5)", "Önem (1-5)",
-               "Anlaşılırlık (1-5)", "Zamanlama (1-5)", "En iyi (A/B/C, boşluğun ilk satırı)", "Not"])
+               "Anlaşılırlık (1-5)", "En iyi (A/B/C, boşluğun ilk satırı)", "Not"])
     for r in rows:
         ws.append(r)
     n = len(rows) + 1
-    for formula, rng_ in (("1,2,3,4,5", f"G2:J{n}"), ("A,B,C", f"K2:K{n}")):
+    for formula, rng_ in (("1,2,3,4,5", f"G2:I{n}"), ("A,B,C", f"J2:J{n}")):
         dv = DataValidation(type="list", formula1=f'"{formula}"', allow_blank=True)
         ws.add_data_validation(dv)
         dv.add(rng_)

@@ -21,7 +21,7 @@ def write(path, sheets, header):
         for r in rows:
             ws.append(r)
         n = len(rows) + 1
-        for f, rg in (("1,2,3,4,5", f"G2:J{n}"), ("A,B,C", f"K2:K{n}")):
+        for f, rg in (("1,2,3,4,5", f"G2:I{n}"), ("A,B,C", f"J2:J{n}")):
             dv = DataValidation(type="list", formula1=f'"{f}"', allow_blank=True)
             ws.add_data_validation(dv)
             dv.add(rg)

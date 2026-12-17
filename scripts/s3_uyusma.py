@@ -9,7 +9,7 @@ from openpyxl import load_workbook
 sys.path.insert(0, "src")
 from tvacc.agreement import alpha  # noqa: E402
 
-DIMS = {"Doğruluk": 6, "Önem": 7, "Anlaşılırlık": 8, "Zamanlama": 9}  # sütun indeksi (0-tabanlı)
+DIMS = {"Doğruluk": 6, "Önem": 7, "Anlaşılırlık": 8}  # sütun indeksi (0-tabanlı)
 THRESH = 0.67
 
 
@@ -21,8 +21,11 @@ def load(path):
                 continue
             for k, v in list(zip(DIMS, (r[i] for i in DIMS.values()))):
                 out.setdefault((r[0], r[1], r[5]), {})[k] = int(v) if v not in (None, "") else None
-            if r[10]:  # En iyi: boşluk düzeyinde
-                out.setdefault((r[0], r[1]), {})["En iyi"] = str(r[10]).strip().upper()
+            best = str(r[9] or "").strip().upper()
+            if best in ("A", "B", "C"):  # En iyi: boşluk düzeyinde, hangi satırda olursa
+                out.setdefault((r[0], r[1]), {})["En iyi"] = best
+            elif best:
+                print(f"UYARI: {path} {r[0]} #{r[1]}: 'En iyi' A/B/C değil, atlandı: {r[9]!r}")
     return out
 
 
