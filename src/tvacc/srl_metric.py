@@ -10,10 +10,12 @@ Aday ve referans ikisi de boşsa skor None (sayılmaz); biri boşsa P=R=F1=0.
 from __future__ import annotations
 
 from collections import Counter
+from collections.abc import Callable
 
 ROLLER = ("ozne", "nesne", "alici", "arac", "yer", "zaman")
 YUKLEM_ESIK = 0.5
 N = 3
+SimFn = Callable[[str | None, str | None], float]
 
 
 def lower_tr(s: str) -> str:
@@ -35,33 +37,60 @@ def ngram_f(a: str | None, b: str | None, n: int = N) -> float:
     return 2 * p * r / (p + r)
 
 
-def predicate_sim(a: dict, b: dict) -> float:
-    if lower_tr(a.get("yuklem") or "") == lower_tr(b.get("yuklem") or "") and a.get("yuklem"):
+def predicate_sim(
+    a: dict,
+    b: dict,
+    sim_fn: SimFn | None = None,
+    threshold: float = YUKLEM_ESIK,
+) -> float:
+    ay, by = a.get("yuklem"), b.get("yuklem")
+    an, bn = lower_tr(ay or "").strip(), lower_tr(by or "").strip()
+    if an and an == bn:
         return 1.0
-    s = ngram_f(a.get("yuklem"), b.get("yuklem"))
-    return s if s >= YUKLEM_ESIK else 0.0
+    fn = sim_fn or ngram_f
+    s = fn(ay, by)
+    return s if s > 0 and s >= threshold else 0.0
 
 
-def role_sims(a: dict, b: dict) -> dict[str, float]:
+def role_sims(a: dict, b: dict, sim_fn: SimFn | None = None) -> dict[str, float]:
     """Yalnız en az bir tarafta dolu roller."""
-    return {r: ngram_f(a.get(r), b.get(r)) for r in ROLLER if a.get(r) or b.get(r)}
+    fn = sim_fn or ngram_f
+    return {r: fn(a.get(r), b.get(r)) for r in ROLLER if a.get(r) or b.get(r)}
 
 
-def frame_score(a: dict, b: dict) -> tuple[float, dict[str, float]]:
+def frame_score(
+    a: dict,
+    b: dict,
+    pred_sim_fn: SimFn | None = None,
+    role_sim_fn: SimFn | None = None,
+    pred_threshold: float = YUKLEM_ESIK,
+) -> tuple[float, dict[str, float]]:
     if bool(a.get("olumsuz")) != bool(b.get("olumsuz")):
         return 0.0, {}
-    ps = predicate_sim(a, b)
-    if ps == 0:
+    ps = predicate_sim(a, b, sim_fn=pred_sim_fn, threshold=pred_threshold)
+    if ps <= 0:
         return 0.0, {}
-    rs = role_sims(a, b)
+    rs = role_sims(a, b, sim_fn=role_sim_fn)
     ort = sum(rs.values()) / len(rs) if rs else 1.0
     return ps * (0.5 + 0.5 * ort), rs
 
 
-def match_gap(cand: list[dict], ref: list[dict]) -> tuple[float, list[dict[str, float]]]:
+def match_gap(
+    cand: list[dict],
+    ref: list[dict],
+    pred_sim_fn: SimFn | None = None,
+    role_sim_fn: SimFn | None = None,
+    pred_threshold: float = YUKLEM_ESIK,
+) -> tuple[float, list[dict[str, float]]]:
     """Açgözlü eşleme; (eşleşen puan toplamı, eşleşen çiftlerin rol benzerlikleri)."""
-    pairs = sorted(((frame_score(c, r), i, j) for i, c in enumerate(cand) for j, r in enumerate(ref)),
-                   key=lambda x: -x[0][0])
+    pairs = sorted(
+        (
+            (frame_score(c, r, pred_sim_fn=pred_sim_fn, role_sim_fn=role_sim_fn, pred_threshold=pred_threshold), i, j)
+            for i, c in enumerate(cand)
+            for j, r in enumerate(ref)
+        ),
+        key=lambda x: -x[0][0],
+    )
     uc, ur, total, roles = set(), set(), 0.0, []
     for (sc, rs), i, j in pairs:
         if sc <= 0 or i in uc or j in ur:
@@ -72,7 +101,12 @@ def match_gap(cand: list[dict], ref: list[dict]) -> tuple[float, list[dict[str, 
     return total, roles
 
 
-def score(gaps: list[tuple[list[dict], list[dict]]]) -> dict | None:
+def score(
+    gaps: list[tuple[list[dict], list[dict]]],
+    pred_sim_fn: SimFn | None = None,
+    role_sim_fn: SimFn | None = None,
+    pred_threshold: float = YUKLEM_ESIK,
+) -> dict | None:
     """gaps: [(aday_çerçeveleri, referans_çerçeveleri)] boşluk başına. Hepsi boşsa None."""
     nc = sum(len(c) for c, _ in gaps)
     nr = sum(len(r) for _, r in gaps)
@@ -80,7 +114,13 @@ def score(gaps: list[tuple[list[dict], list[dict]]]) -> dict | None:
         return None
     tot, rolls = 0.0, []
     for c, r in gaps:
-        t, rs = match_gap(c, r)
+        t, rs = match_gap(
+            c,
+            r,
+            pred_sim_fn=pred_sim_fn,
+            role_sim_fn=role_sim_fn,
+            pred_threshold=pred_threshold,
+        )
         tot += t
         rolls += rs
     p, rec = tot / nc if nc else 0.0, tot / nr if nr else 0.0

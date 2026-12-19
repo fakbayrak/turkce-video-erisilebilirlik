@@ -4,7 +4,7 @@ Bu belge `data/annotations/s3_puanlama.xlsx` sayfasını puanlarken yanınızda 
 
 ## 1. Ne puanlıyorsunuz?
 
-Her satır, bir diyalog boşluğu için bir sistemin yazdığı betimlemedir. Aynı boşluğun üç sistemi (gizli kod A/B/C) ardışık satırlardadır. Hangi kodun hangi sistem olduğu size gösterilmez. Başlangıç/Bitiş sütunları yalnız videoda yer bulmak içindir. Sütunlar: Klip, Boşluk, Başlangıç, Bitiş, Betimleme, Kod, Doğruluk, Önem, Anlaşılırlık, En iyi, Not.
+Her satır, bir diyalog boşluğu için bir sistemin yazdığı betimlemedir. Aynı boşluğun üç sistemi (gizli kod A/B/C) ardışık satırlardadır. Hangi kodun hangi sistem olduğu size gösterilmez. Başlangıç/Bitiş sütunları yalnız videoda yer bulmak içindir (`s3_puanlama.xlsx`'te klip içi saat; `s3_puanlama_faruk.xlsx` ve puanlayıcı 2 dosyalarında filmdeki saat = YouTube zaman çubuğu, 2026-12-17). Sütunlar: Klip, Boşluk, Başlangıç, Bitiş, Betimleme, Kod, Doğruluk, Önem, Anlaşılırlık, En iyi, Not.
 
 ## 2. Uygulama adımları
 

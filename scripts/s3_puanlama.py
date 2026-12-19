@@ -19,7 +19,8 @@ def find(c, s):
 
 
 def ts(t):
-    return f"{int(t // 60):02d}:{t % 60:04.1f}"
+    m, s = divmod(round(t, 1), 60)  # önce yuvarla: 59.96 -> "01:00.0", "00:60.0" değil
+    return f"{int(m):02d}:{s:04.1f}"
 
 
 def main():
