@@ -1,0 +1,57 @@
+{
+  "yapim": "bavul",
+  "baslik": "Bavul",
+  "yil": 2022,
+  "youtube_id": "hYKtmYgIqZo",
+  "klipler": {
+    "dev": [],
+    "test": [
+      "bavul_hYKtmYgIqZo_30"
+    ]
+  },
+  "karakterler": [
+    {
+      "ad": "Fatma",
+      "oyuncu": "Fatma Nur Vural",
+      "hitaplar": [
+        "Fatma"
+      ],
+      "gorunum": "Üniversiteyi kazanan genç kadın (başrol).",
+      "fotolar": [],
+      "foto_yok": true,
+      "kaynak": [
+        "https://www.youtube.com/watch?v=hYKtmYgIqZo"
+      ]
+    },
+    {
+      "ad": "Anne",
+      "oyuncu": null,
+      "hitaplar": [
+        "anne"
+      ],
+      "gorunum": "Fatma'nın annesi (oyuncu adı birincil kaynakta doğrulanmadı; Normal Sözlük'te kadroda Zebire Akbaba geçiyor).",
+      "fotolar": [],
+      "foto_yok": true,
+      "kaynak": [
+        "transkript:bavul_hYKtmYgIqZo_30"
+      ]
+    },
+    {
+      "ad": "Baba",
+      "oyuncu": null,
+      "hitaplar": [
+        "baba",
+        "babam"
+      ],
+      "gorunum": "Fatma'nın babası (oyuncu adı birincil kaynakta doğrulanmadı; Normal Sözlük'te kadroda Bünyamin Polat geçiyor).",
+      "fotolar": [],
+      "foto_yok": true,
+      "kaynak": [
+        "transkript:bavul_hYKtmYgIqZo_30"
+      ]
+    }
+  ],
+  "kaynaklar": [
+    "https://www.youtube.com/watch?v=hYKtmYgIqZo"
+  ]
+}

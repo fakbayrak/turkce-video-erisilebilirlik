@@ -1,0 +1,43 @@
+{
+  "yapim": "yerdekiler",
+  "baslik": "Yerdekiler",
+  "yil": 2016,
+  "youtube_id": "huqBz7K8REQ",
+  "klipler": {
+    "dev": [
+      "yerdekiler_huqBz7K8REQ_180"
+    ],
+    "test": []
+  },
+  "karakterler": [
+    {
+      "ad": "Baba",
+      "oyuncu": null,
+      "hitaplar": [
+        "baba"
+      ],
+      "gorunum": "İşitme ve konuşma engelli genç/orta yaşlı temizlik işçisi baba.",
+      "fotolar": [],
+      "foto_yok": true,
+      "kaynak": [
+        "transkript:yerdekiler_huqBz7K8REQ_180"
+      ]
+    },
+    {
+      "ad": "Oğlu",
+      "oyuncu": null,
+      "hitaplar": [
+        "oğlum"
+      ],
+      "gorunum": "Babasının tek varlığı olan küçük erkek çocuk.",
+      "fotolar": [],
+      "foto_yok": true,
+      "kaynak": [
+        "transkript:yerdekiler_huqBz7K8REQ_180"
+      ]
+    }
+  ],
+  "kaynaklar": [
+    "https://www.youtube.com/watch?v=huqBz7K8REQ"
+  ]
+}

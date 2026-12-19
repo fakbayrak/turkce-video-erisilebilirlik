@@ -12,6 +12,11 @@ __pycache__/
 data/raw/
 data/interim/
 data/processed/
+data/cast/**/*.jpg
+data/cast/**/*.jpeg
+data/cast/**/*.png
+data/cast/kontrol.html
+data/cast/face_check_report.json
 *.mp4
 *.mkv
 *.webm
