@@ -49,6 +49,18 @@ Her çağrıda tek boşluk verilir: kişiler, yakın diyalog, bu boşluğa kadar
 - Doğal Türkçe, şimdiki zaman; konuşmayı alıntılama; film terimi (kamera, kadraj, çekim) kullanma.
 Yanıtı yalnız JSON ver: {"metin": "...", "t": betimlemede ilk anlattığın olayın köşeli parantezdeki zamanı, "oku": [1]}"""
 
+# Diyalog bağlamı: yok | yakin (varsayılan, eski davranış) | genis. Değerler (geri, ileri) sn.
+# genis: yazar boşluktan 60 sn önce/20 sn sonrasını görür; hitap, ilişki ve adlar çoğunlukla sahnenin başında kurulur,
+# 20 sn geriye bakış bunu kaçırır. Olay günlüğü penceresine 40 sn önce/20 sn sonra eklenir (pencere zaten 20 sn).
+CONTEXTS = {"yok": None, "yakin": {"write": (20.0, 10.0), "log": (0.0, 0.0)},
+            "genis": {"write": (60.0, 20.0), "log": (40.0, 20.0)}}
+
+NAMED_RULE = ("Adı bilinen kişiyi (diyalogda SPEAKER yerine yazılan ad ya da kutu etiketi) ADIYLA an; adı bilinmeyen kişiyi "
+              "görünüşü/ilişkisiyle an. Ad uydurma, yalnız verilen adları kullan.")
+MARK_EVENT_RULE = ("\n- Karede renkli kutu ve adla işaretlenmiş kişiler var: bunlara K1 yerine kutudaki adı kimlik olarak ver "
+                   "(\"kisiler\" sözlüğünde anahtar ad olsun, tanım görünüşü anlatsın, \"kisiler\" listesinde ad kullan). "
+                   "Kutusuz kişilere K1, K2... ver; adlı kutuyu başkasına yapıştırma.")
+
 CARRY_MAX = 10.0  # diyalog sırasında olan olay en çok bu kadar sn sonra anlatılabilir; daha geçi yanlış sahnenin üstüne düşer
 TARGET = 0.7  # hece hedefi = kapasitenin bu oranı; boşluğu doldurmak amaç değil
 MIN_TARGET = 8  # kısa boşlukta hedef bundan aşağı inmez ("Adam kapıyı açıyor" ~7 hece)
@@ -86,6 +98,71 @@ def _tr_lower(s: str) -> str:
 
 def _tr_cap(s: str) -> str:
     return {"i": "İ", "ı": "I"}.get(s[:1], s[:1].upper()) + s[1:]
+
+
+# --- Kimlik kodu (K1, K2...) sızıntısı: yazar kuralı çiğneyince TTS "K1" okur; kod tarafında son kontrol ---
+# "OK2", "K-pop" eşleşmez; ek apostrofla gelir ("K1'in", "K2'ye").
+KCODE = re.compile(r"(?<![\w-])K(\d+)(?:['’]([^\W\d_]+))?(?!\w)")
+_BACK, _ROUND = set("aıou"), set("oöuü")
+
+
+def find_codes(text: str) -> list[str]:
+    return sorted({f"K{m.group(1)}" for m in KCODE.finditer(text)}, key=lambda c: int(c[1:]))
+
+
+def harmonize(word: str, suffix: str) -> str:
+    """Eki sözcüğe Türkçe ünlü uyumuna göre uydur (2'li: a/e, 4'lü: ı/i/u/ü); gerekirse kaynaştırma ve k->ğ yumuşaması.
+    shortcut: yalnız hâl ekleri için; sert ünsüz benzeşmesi (-da/-ta, -dı/-tı) ve tek heceli k yumuşaması yok, ek listesi genişlerse iyileştirilmeli."""
+    if len(suffix) > 1 and suffix[0] in "yn" and suffix[1] in "aeıiuü":  # girdideki kaynaştırma harfi yeniden hesaplanır
+        suffix = suffix[1:]
+    vowels = [c for c in word if c in "aıoueiöü"]
+    last = vowels[-1] if vowels else "e"
+    out, vowel_end = "", word[-1:] in "aıoueiöü"
+    for i, ch in enumerate(suffix):
+        if i == 0 and vowel_end and ch == "l":  # -la/-le: kişi+yle
+            out += "y"
+        if ch in "aeıiuü":
+            back, rnd = last in _BACK, last in _ROUND
+            if ch in "ae":
+                ch = "a" if back else "e"
+            else:
+                ch = {(1, 1): "u", (1, 0): "ı", (0, 1): "ü", (0, 0): "i"}[(back, rnd)]
+            last = ch
+            if i == 0 and vowel_end:  # kaynaştırma: kadı+nın, çocuğu+yu
+                out += "n" if suffix[:1] in "ıiuü" and suffix[1:2] == "n" else "y"
+        out += ch
+    if suffix[:1] in "aeıiuü" and word.endswith("k") and len(vowels) > 1:
+        word = word[:-1] + "ğ"
+    return word + out
+
+
+def short_person(defn: str) -> str:
+    """Kişi tanımının kısa biçimi: ilk virgüllü bölüm, en çok son 3 sözcük ("orta yaşlı kadın, pembe bluz" -> "orta yaşlı kadın").
+    Giysi ayrıntısı uzun cümleyi hece sınırına sokar; ilk bölüm genelde yaş+cinsiyet ya da görünüşün özüdür."""
+    return " ".join(defn.split(",")[0].split()[-3:])
+
+
+def code_names(people: dict[str, str]) -> dict[str, str]:
+    """Adlı mod: kodun tanımında geçen bilinen ad (kişiler anahtarlarından, K olmayanlar) varsa kod o ada eşlenir."""
+    names = [k for k in people if not re.fullmatch(r"K\d+", k)]
+    return {k: n for k, v in people.items() if re.fullmatch(r"K\d+", k)
+            for n in names if re.search(rf"(?<!\w){re.escape(n)}(?!\w)", v)}
+
+
+def replace_codes(text: str, people: dict[str, str]) -> str:
+    """Kalan kodları kişi tanımıyla (adlıysa adla) değiştirir; tanımı olmayan kod için "bir kişi"."""
+    names = code_names(people)
+
+    def sub(m: re.Match) -> str:
+        code, suf = f"K{m.group(1)}", m.group(2)
+        if code in names:
+            word = names[code]
+            return word + ("'" + harmonize(word, suf)[len(word):] if suf else "")
+        word = short_person(people.get(code, "")) or "bir kişi"
+        if text[:m.start()].rstrip().endswith((".", "!", "?")) or m.start() == 0:
+            word = _tr_cap(word)
+        return harmonize(word, suf) if suf else word
+    return KCODE.sub(sub, text)
 
 
 def with_text(desc: str, picked: list[dict], max_syl: int, seen: set) -> str:
@@ -142,6 +219,11 @@ def _frames(video: str | Path, t0: float, t1: float, out_dir: Path) -> list[tupl
     return res
 
 
+def name_segments(segments: list[dict], names: dict[str, str]) -> list[dict]:
+    """Diyalog satırlarında SPEAKER_xx yerine ad (bilinmeyen SPEAKER_xx kalır). Girdiyi değiştirmez."""
+    return [{**s, "speaker": names.get(s.get("speaker"), s.get("speaker", "?"))} for s in segments]
+
+
 def _dialogue(segments: list[dict], t0: float, t1: float) -> str:
     lines = [f'[{s["start"]:.1f}-{s["end"]:.1f}] {s.get("speaker", "?")}: {s["text"].strip()}'
              for s in segments if s["end"] > t0 and s["start"] < t1]
@@ -149,21 +231,37 @@ def _dialogue(segments: list[dict], t0: float, t1: float) -> str:
 
 
 def event_log(video: str | Path, segments: list[dict], frame_dir: Path, provider: str = "qwen",
-              model: str | None = None) -> dict:
-    """Aşama 1. Pencereler arası kişi kimlikleri, önceki pencerenin kişi listesi verilerek korunur."""
+              model: str | None = None, context: str = "yakin", dets: list[dict] | None = None) -> dict:
+    """Aşama 1. Pencereler arası kişi kimlikleri, önceki pencerenin kişi listesi verilerek korunur.
+    context: diyalog bağlamı (CONTEXTS). dets (faces.json 'detections') verilirse kareler kutu+adla işaretlenir."""
     dur = video_duration(video)
+    back, ahead = CONTEXTS[context]["log"] if CONTEXTS[context] else (0.0, 0.0)
+    system = EVENTS_PROMPT + (MARK_EVENT_RULE if dets else "")
+    if dets:
+        import cv2
+        scale = FRAME_WIDTH / cv2.VideoCapture(str(video)).get(cv2.CAP_PROP_FRAME_WIDTH)
     people: dict[str, str] = {}
     events: list[dict] = []
     t0 = 0.0
     while t0 < dur:
         t1 = min(dur, t0 + WINDOW)
+        dlg = f"Bu aralıktaki diyalog:{NL}{_dialogue(segments, t0 - back, t1 + ahead)}{NL}" if CONTEXTS[context] else ""
         content = [{"type": "text", "text":
                     f"Aralık: {t0:.0f}-{t1:.0f} sn.\nŞimdiye kadar görülen kişiler: "
                     f"{json.dumps(people, ensure_ascii=False) if people else 'yok'} (aynı kişiyse aynı kimliği kullan)\n"
-                    f"Bu aralıktaki diyalog:\n{_dialogue(segments, t0, t1)}\nKareler:"}]
-        for t, p in _frames(video, t0, t1, frame_dir):
+                    f"{dlg}Kareler:"}]
+        frames = _frames(video, t0, t1, frame_dir)
+        if dets:
+            from tvacc.describe import mark_frames
+            marked, legend = mark_frames([(f"{t:.1f}", p) for t, p in frames], [t for t, _ in frames], dets, scale,
+                                         frame_dir.parent / (frame_dir.name + "_marked"))
+            frames = [(t, p) for (t, _), (_, p) in zip(frames, marked)]
+            if legend:
+                content[0]["text"] = content[0]["text"].removesuffix("Kareler:") + (
+                    "Karede kutuyla işaretli kişiler: " + ", ".join(f"{n} ({c})" for n, c in legend) + ".\nKareler:")
+        for t, p in frames:
             content += [{"type": "text", "text": f"t={t:.1f}"}, _image_part(p)]
-        msgs = [{"role": "system", "content": EVENTS_PROMPT}, {"role": "user", "content": content}]
+        msgs = [{"role": "system", "content": system}, {"role": "user", "content": content}]
         # Düşünen modellerde düşünme token'ları da sınıra sayılır; düşük sınır JSON'u yarıda keser
         parsed = None
         for _ in range(2):
@@ -239,18 +337,21 @@ def earliness_summary(descs: list[dict]) -> str:
 
 
 def write_descriptions(log: dict, segments: list[dict], gaps: list[dict], provider: str = "deepseek",
-                       model: str | None = None, engine: str = "eleven", fit_provider: str | None = None, use_cache: bool = True) -> list[dict]:
+                       model: str | None = None, engine: str = "eleven", fit_provider: str | None = None, use_cache: bool = True,
+                       context: str = "yakin", named: bool = False) -> list[dict]:
     """Aşama 2: boşluk başına zaman pencereli olaylar (kod) -> boşluk başına 1-2 cümlelik özet (LLM, boşluk başına
     bir çağrı; önceki betimlemeler bağlam olarak verilir). Başlangıç ana olaya göre seçilir (plan_start); bütçe
-    dar kalırsa olaylar sonraki boşluğa devredilir."""
+    dar kalırsa olaylar sonraki boşluğa devredilir. context: CONTEXTS anahtarı; named: kişi adları biliniyor (istem gevşer)."""
     events = log["olaylar"]
+    win = CONTEXTS[context]["write"] if CONTEXTS[context] else None
+    system = WRITE_PROMPT.replace("Karakter adı yazma.", NAMED_RULE) if named else WRITE_PROMPT
     plan = gap_events(events, gaps)
     people = NL.join(f"{k}: {v}" for k, v in log["kisiler"].items())
     out, seen, said, deferred = [], set(), [], []
     for gi, (g, pick) in enumerate(zip(gaps, plan)):
         pick = sorted(set(pick) | set(deferred), key=lambda i: events[i]["t"])
         deferred = []
-        desc, parsed, ytxt, s0, key_t = "", {}, [], g["start"], None
+        desc, parsed, ytxt, s0, key_t, kfix = "", {}, [], g["start"], None, ""
         max_syl = capacity(g["duration"], engine)
         if pick:
             key = key_event(events, pick)
@@ -265,24 +366,38 @@ def write_descriptions(log: dict, segments: list[dict], gaps: list[dict], provid
         if pick_text and max_syl >= MIN_SYL:
             ytxt = [i for i in pick if events[i].get("tur") in ("yazi", "altyazi") and events[i].get("yazi")]
             lines = NL.join(f'  - [{events[i]["t"]:.1f}] {_line(events[i], ytxt.index(i) + 1 if i in ytxt else 0)}' for i in pick_text)
-            hint = address_hints(segments, g["start"] - 20, g["end"] + 10)
+            hint = address_hints(segments, g["start"] - win[0], g["end"] + win[1]) if win else ""
             hist = NL.join(said[-6:]) or "(yok)"
-            near = _dialogue(segments, g["start"] - 20, g["end"] + 10)
+            near = _dialogue(segments, g["start"] - win[0], g["end"] + win[1]) if win else "(verilmedi)"
             lim = gap_limit(max_syl, [events[i] for i in pick_text])
             user = (f"Kişiler:{NL}{people}{NL}{NL}Yakın diyalog:{NL}{near}{NL}{NL}İpucu:{NL}{hint or '(yok)'}{NL}{NL}Şimdiye kadar okunan betimlemeler:{NL}{hist}"
                     f"{NL}{NL}Boşluk ({g['start']:.1f}-{g['end']:.1f} sn); betimleme [{key_t:.1f}] olayıyla başlasın ve bu an okunacak, "
                     f"hedef en çok {lim} hece. Olaylar:{NL}{lines}")
-            raw = chat(provider, [{"role": "system", "content": WRITE_PROMPT}, {"role": "user", "content": user}],
+            raw = chat(provider, [{"role": "system", "content": system}, {"role": "user", "content": user}],
                        model=model, json_mode=True, max_tokens=16384, use_cache=use_cache)  # düşünen modellerde düşünme de sınıra sayılır
             parsed = parse_json(raw)
             if parsed is None:
                 print(f"UYARI: {provider} yazarının yanıtı #{g['id']} için okunamadı; boşluk boş kalacak")
             parsed = parsed or {}
             desc = str(parsed.get("metin") or "").strip()
+            codes = find_codes(desc)
+            if codes:  # kural çiğnendi: yazara bir kez yeniden yazdır
+                kfix = "yeniden"
+                again = parse_json(chat(provider, [{"role": "system", "content": system},
+                                                   {"role": "user", "content": user + f"{NL}{NL}Önceki yanıtında kimlik kodu vardı: {', '.join(codes)}; "
+                                                    "bunları kişi tanımıyla değiştir."}],
+                                        model=model, json_mode=True, max_tokens=16384, use_cache=use_cache))
+                if again and str(again.get("metin") or "").strip():
+                    parsed, desc = again, str(again["metin"]).strip()
         # LLM heceyi sayamıyor: hedefi aşanı geri bildirimli kısaltıcıdan geçir (gereksiz ayrıntıyı kod keser)
         limit = gap_limit(max_syl, [events[i] for i in pick_text])
         if count_syllables(desc) > limit:
             desc = fit(desc, limit, fit_provider or provider, None if fit_provider else model)["text"] or desc
+        if find_codes(desc):  # yeniden yazımdan sonra da kod kaldıysa deterministik yedek; uzarsa yeniden sığdır
+            kfix = "yedek"
+            desc = replace_codes(desc, log["kisiler"])
+            if count_syllables(desc) > limit:
+                desc = fit(desc, limit, fit_provider or provider, None if fit_provider else model)["text"] or desc
         # yalnız yazarın "oku" dediği yazılar okunur
         oku = {int(x) for x in re.findall(r"\d+", str(parsed.get("oku")))}
         keep = [events[i] for i in pick if i not in ytxt or ytxt.index(i) + 1 in oku]
@@ -292,7 +407,7 @@ def write_descriptions(log: dict, segments: list[dict], gaps: list[dict], provid
         syl = count_syllables(desc)
         t0 = final_start(g, s0, syl, engine) if pick else g["start"]
         max_syl = capacity(g["end"] - t0 + 0.01, engine)  # +0.01: kayan nokta int() kesmesi syl-1 vermesin
-        out.append({"betimleme": desc, "onemli_an": desc, "cumleler": [desc] if desc else [],
+        out.append({"kod_duzeltme": kfix, "betimleme": desc, "onemli_an": desc, "cumleler": [desc] if desc else [],
                     "olay_zamanlari": [events[i]["t"] for i in pick],
                     "erkenlik": round(key_t - t0, 2) if desc and key_t is not None else None,
                     "devredilen": len(deferred),
