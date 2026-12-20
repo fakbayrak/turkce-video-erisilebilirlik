@@ -121,6 +121,34 @@ Bu deneyden iki net karar çıkmıştır:
 1. **V2 reddedilir, V0 (karakter 3-gram) korunur:** Boşluk düzeyinde kümelemeli %95 bootstrap güven aralıkları ($B=10\,000$), V2'nin V0'a üstünlük sağlamadığını göstermiştir — ana kümede $\Delta\rho_{\text{Önem}} = -0,145$ (`[-0,483, +0,178]`), ön denemede $\Delta\rho_{\text{Önem}} = +0,004$ (`[-0,181, +0,148]`). Çok dilli paraphrase modeli bağlamdan koparılmış tekil Türkçe mastar fiillerde sahte yüksek benzerlikler üretmektedir (ör. `yatmak`–`kaymak` kozinüs $0,915 >$ `yatmak`–`uzanmak` $0,893$).
 2. **SRL V0 yüzeysel metriklerin ötesinde anlamlı bilgi taşımaktadır:** Bağımsız 21 satırda V0, hem Önem ($\rho = +0,71$) hem Doğruluk+Önem ($\rho = +0,80$) boyutlarında chrF3 ($+0,62 / +0,54$), BERTScore ($+0,21 / +0,37$) ve BLEU-4'ü ($-0,08 / +0,01$) açık farkla geçmiş ve `chrF3` sabit tutulduğunda istatistiksel olarak anlamlı kısmi korelasyon vermiştir ($+0,50$, $p=0,025$ / $+0,71$, $p<0,001$). 57 satırlık birleşik keşifsel analizde de `chrF3` kontrol edildiğinde BERTScore F1 sıfır ek bilgi taşırken ($+0,07$, $p=0,60$), V0 SRL anlamlı ek sinyal üretmeye devam etmektedir ($+0,38$, $p=0,004$). Bununla birlikte iki küme arasındaki yüksek varyans (ana kümede $+0,33$, ön denemede $+0,71$) ve küçük örneklem nedeniyle SRL F1 tek başına değil, görsel kesinlik (halüsinasyon) ve chrF3/BERTScore ile birlikte tamamlayıcı bir yapısal kapsam metriği olarak kullanılmalıdır.
 
+### İkinci insan referansı, insan–insan tavanı (#21) ve çoklu-referans değerlendirmesi
+
+Aynı 19 boşluk için ikinci puanlayıcıdan bağımsız referans sesli betimlemeler toplandı (`data/annotations/s3_referans_puanlayici2.xlsx`; `teamul #15` için 2. puanlayıcı da bağımsız olarak *"1 snlik sahne betimliycek bişi bulamadım"* notunu düşmüş ve bu satır `(boş)` kabul edilmiştir).
+
+**İnsan–insan tavanı (Faruk ↔ P2):**
+
+| Dilim | Boşluk | SRL V0 F1 | BLEU-4 (derlem ort.) | chrF3 (iki yön ort.) | BERTScore F1 |
+|---|---:|---:|---:|---:|---:|
+| Ana küme | 12 | **0,353** | 0,056 | 0,404 | 0,675 |
+| Ön deneme (tümü / `#15` hariç) | 7 / 6 | **0,580** / 0,603 | 0,132 / 0,145 | 0,471 / 0,549 | 0,670 / 0,782 |
+| Birleşik (tümü / `#15` hariç) | 19 / 18 | **0,437** / 0,443 | 0,080 / 0,083 | 0,428 / 0,452 | 0,673 / 0,711 |
+
+İki insan arasındaki SRL F1 tavanı `0,35–0,60` (genel `0,44`), BLEU-4 tavanı ise yalnızca `0,08`'dir. Bu tavan, tek doğru yanıt bulunmayan Türkçe sesli betimlemede Güncel sistemin aldığı `0,17–0,35` (çoklu-referansta `0,19–0,37`) SRL F1 puanlarının düşük değil, **insan tavanının yaklaşık %50–65'i** bandında olduğunu göstermektedir.
+
+**Bağımsız referans (`tek_p2`) ve çoklu-referans (`coklu_max`) Spearman korelasyonları (uzman puanlarıyla):**
+
+| Dilim / Referans modu | SRL V0 F1 (Önem / D+Ö) | chrF3 (Önem / D+Ö) | BERTScore F1 (Önem / D+Ö) | BLEU-4 (Önem / D+Ö) | SRL V0 kısmi $\rho$ (`chrF3` sabit, Önem / D+Ö) |
+|---|---|---|---|---|---|
+| **Ana ($n=36$)** — `tek_faruk` | +0,33 / +0,31 | +0,54 / +0,41 | +0,37 / +0,26 | +0,23 / +0,12 | +0,18 ($p=0,29$) / +0,20 ($p=0,25$) |
+| **Ana ($n=36$)** — `tek_p2` (bağımsız) | **+0,50** / **+0,44** | +0,41 / +0,32 | +0,37 / +0,30 | +0,24 / +0,22 | **+0,34** ($p=0,04$) / +0,33 ($p=0,06$) |
+| **Ana ($n=36$)** — `coklu_max` | **+0,42** / **+0,39** | +0,41 / +0,29 | +0,34 / +0,27 | +0,09 / +0,06 | +0,25 ($p=0,14$) / +0,29 ($p=0,10$) |
+| **Ön deneme ($n=21$)** — `tek_p2` | +0,38 / +0,53 | +0,46 / +0,56 | +0,30 / +0,54 | +0,31 / +0,37 | +0,17 ($p=0,46$) / +0,33 ($p=0,16$) |
+| **Ön deneme ($n=21$)** — `coklu_max` | **+0,55** / **+0,74** | +0,44 / +0,49 | +0,05 / +0,31 | −0,05 / −0,06 | +0,42 ($p=0,06$) / **+0,66** ($p<0,01$) |
+| **Birleşik ($n=57$)** — `tek_p2` | **+0,46** / **+0,44** | +0,45 / +0,39 | +0,37 / +0,39 | +0,28 / +0,25 | +0,25 ($p=0,07$) / **+0,27** ($p=0,04$) |
+| **Birleşik ($n=57$)** — `coklu_max` | **+0,49** / **+0,49** | +0,44 / +0,33 | +0,25 / +0,28 | +0,07 / +0,03 | **+0,31** ($p=0,02$) / **+0,40** ($p<0,01$) |
+
+Bu karşılaştırma kritik bir yöntem sorusunu yanıtlamaktadır: **öz-referans yanlılığı**. Puanları veren uzmandan tamamen farklı bir kişinin yazdığı referansa (`tek_p2`) geçildiğinde yüzeysel **chrF3** her dilimde düşerken (birleşik Önem $+0,56 \to +0,45$, D+Ö $+0,42 \to +0,39$), **SRL V0 F1** ana kümede sıçramış ($+0,33 \to +0,50$) ve hem bağımsız `tek_p2` hem de `coklu_max` altında tüm karşılaştırma metriklerini (`chrF3`, `BERTScore`, `BLEU-4`) geride bırakmıştır. Buna karşılık `coklu_max − tek_faruk` farkı boşluk kümelemeli %95 bootstrap güven aralıklarında sıfırı kesmektedir (ana Önem $\Delta\rho = +0,088$ `[0,000, +0,256]`, birleşik D+Ö $\Delta\rho = -0,018$ `[-0,163, +0,104]`). Tüm dilim ve modlarda `chrF3` sabit tutulduğunda **BLEU-4 ve BERTScore F1 anlamsız** kalırken, **SRL V0 F1** birleşik dilimde hem `tek_faruk` (`+0,38`, $p=0,004$), hem `tek_p2` (`+0,27`, $p=0,042$), hem `coklu_max` (`+0,40`, $p=0,003$) altında anlamlı ek yapısal sinyal üretmektedir.
+
 ## Sınırlılıklar
 
 - Uzman puanı ve insan referansları ana kümede 12 boşluğa (36 satır), bağımsız ön denemede 7 boşluğa (21 satır, eski rubrik) dayanır; satırlar boşluk içinde kümelendiğinden korelasyon $p$-değerleri (bootstrap dışındakiler) yönlendiricidir.
