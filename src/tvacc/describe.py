@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from PIL import Image, ImageDraw, ImageFont
+
 from tvacc.gaps import count_syllables
 from tvacc.llm import chat, parse_json
 from tvacc.media import extract_frame
@@ -52,6 +54,59 @@ def sample_frames(video: str | Path, gap: dict, out_dir: str | Path, n_before: i
             for label, t in frame_times(gap, n_before, n_gap)]
 
 
+FACE_WINDOW = 0.5  # kareye ±bu kadar sn yakın yüz tespitleri kullanılır
+MARK_COLORS = [("kırmızı", (230, 30, 30)), ("mavi", (30, 90, 230)), ("yeşil", (20, 160, 60)),
+               ("turuncu", (255, 140, 0)), ("mor", (150, 50, 200)), ("camgöbeği", (0, 170, 190))]
+MARK_RULE = ("\n- Karede renkli kutuyla işaretli kişilerin adı verilecek; bu kişileri betimlemede KENDİ ADIYLA an "
+             "(bu kural 'Karakter adı kullanma' kuralının yerine geçer). Kutusuz kişileri görünüşle tanımla; ad uydurma.")
+_FONT = "C:/Windows/Fonts/arial.ttf"  # shortcut: Windows yolu sabit, başka platformda font yolu parametreleştirilmeli
+
+
+def faces_near(dets: list[dict], t: float, window: float = FACE_WINDOW) -> list[dict]:
+    """t'ye ±window içindeki adlı yüzler; aynı ad için en yakın zamanlı olan. 'Belirsiz' ve kümesizler atılır
+    (adsız kutu modeli yanlış adlandırmaya iter; kutusuz kişi görünüşle anılır)."""
+    best: dict[str, dict] = {}
+    for d in dets:
+        if d.get("cluster", -1) < 0 or d["name"] == "Belirsiz" or abs(d["t"] - t) > window:
+            continue
+        if d["name"] not in best or abs(d["t"] - t) < abs(best[d["name"]]["t"] - t):
+            best[d["name"]] = d
+    return sorted(best.values(), key=lambda d: d["bbox"][0])  # soldan sağa
+
+
+def mark_frame(src: Path, dst: Path, faces: list[dict], scale: float, order: list[str] | None = None) -> list[tuple[str, str]]:
+    """Kutu + ad etiketini çizer (bbox özgün çözünürlükte; scale = kare genişliği / video genişliği).
+    order: ad -> renk sırası (kareler arası aynı ad aynı renk). [(ad, renk adı)] döndürür."""
+    img = Image.open(src).convert("RGB")
+    draw, font, legend = ImageDraw.Draw(img), ImageFont.truetype(_FONT, 18), []
+    order = order or [f["name"] for f in faces]
+    for f in faces:
+        cname, rgb = MARK_COLORS[order.index(f["name"]) % len(MARK_COLORS)]
+        x0, y0, x1, y1 = (v * scale for v in f["bbox"])
+        draw.rectangle([x0, y0, x1, y1], outline=rgb, width=3)
+        tw = draw.textlength(f["name"], font=font)
+        ty = max(0, y0 - 24)
+        draw.rectangle([x0, ty, x0 + tw + 8, ty + 24], fill=rgb)
+        draw.text((x0 + 4, ty + 2), f["name"], fill="white", font=font)
+        legend.append((f["name"], cname))
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    img.save(dst, quality=92)
+    return legend
+
+
+def mark_frames(frames: list[tuple[str, Path]], times: list[float], dets: list[dict], scale: float,
+                out_dir: Path) -> tuple[list[tuple[str, Path]], list[tuple[str, str]]]:
+    """Kareleri işaretler; (işaretli kareler, ad-renk açıklaması [tekrarsız]) döndürür."""
+    out, legend = [], {}
+    near = [faces_near(dets, t) for t in times]
+    order = sorted({f["name"] for fs in near for f in fs})
+    for (lbl, p), fs in zip(frames, near):
+        leg = mark_frame(p, out_dir / p.name, fs, scale, order)
+        legend.update(leg)
+        out.append((lbl, out_dir / p.name))
+    return out, list(legend.items())
+
+
 def _user_prompt(gap: dict, frames: list[tuple[str, Path]], max_syl: int, context: bool) -> str:
     n_before = sum(lbl == "önce" for lbl, _ in frames)
     if n_before:
@@ -72,12 +127,14 @@ def _user_prompt(gap: dict, frames: list[tuple[str, Path]], max_syl: int, contex
 
 
 def describe_gap(frames: list[tuple[str, Path]], gap: dict, provider: str, model: str | None = None,
-                 context: bool = True, max_syl: int | None = None) -> dict:
+                 context: bool = True, max_syl: int | None = None, legend: list[tuple[str, str]] | None = None) -> dict:
+    """legend (ad, renk) verilirse kareler işaretlidir: istem adları kullanmayı ister. None = eski davranış."""
     max_syl = max_syl or gap["capacity_syl_fast"]
-    messages = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": _user_prompt(gap, frames, max_syl, context)},
-    ]
+    system, user = SYSTEM_PROMPT, _user_prompt(gap, frames, max_syl, context)
+    if legend:
+        system += MARK_RULE
+        user += "\nKarede kutuyla işaretli kişiler: " + ", ".join(f"{n} ({c})" for n, c in legend) + ". Betimlemede bu adları kullan."
+    messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     raw = chat(provider, messages, model=model, images=[p for _, p in frames], max_tokens=2048)
     parsed = parse_json(raw) or {}
     desc = (parsed.get("betimleme") or "").strip()

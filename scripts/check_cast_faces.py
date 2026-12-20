@@ -15,6 +15,11 @@ from pathlib import Path
 import sys
 from typing import Any
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from tvacc.faces import l2_normalize as _l2_normalize  # noqa: E402
+from tvacc.faces import load_face_analysis as _load_face_analysis  # noqa: E402
+from tvacc.faces import read_image_unicode as _read_image_unicode  # noqa: E402
+
 ALLOWED_EXTS = {".jpg", ".jpeg", ".png"}
 REQUIRED_TOP_KEYS = (
     "yapim",
@@ -182,55 +187,6 @@ def validate_cast_dir(cast_root: Path) -> list[str]:
                         errors.append(f"{cprefix}: dosya bulunamadı ({folder}/{fname})")
 
     return errors
-
-
-def _load_face_analysis(det_size: tuple[int, int]) -> tuple[Any, str]:
-    import onnxruntime as ort
-    from insightface.app import FaceAnalysis
-
-    available = ort.get_available_providers()
-    if "CUDAExecutionProvider" in available:
-        try:
-            providers = ["CUDAExecutionProvider", "CPUExecutionProvider"]
-            app = FaceAnalysis(name="buffalo_l", providers=providers)
-            app.prepare(ctx_id=0, det_size=det_size)
-            return app, "CUDAExecutionProvider"
-        except Exception as exc:
-            print(
-                f"CUDAExecutionProvider başlatılamadı ({exc}); CPUExecutionProvider'a düşülüyor.",
-                file=sys.stderr,
-            )
-
-    app = FaceAnalysis(name="buffalo_l", providers=["CPUExecutionProvider"])
-    app.prepare(ctx_id=-1, det_size=det_size)
-    return app, "CPUExecutionProvider"
-
-
-def _l2_normalize(vec: Any) -> Any | None:
-    import numpy as np
-
-    if vec is None:
-        return None
-    arr = np.asarray(vec, dtype=np.float32).reshape(-1)
-    if arr.size == 0 or not np.all(np.isfinite(arr)):
-        return None
-    norm = float(np.linalg.norm(arr))
-    if norm <= 0.0:
-        return None
-    return arr / norm
-
-
-def _read_image_unicode(img_path: Path) -> Any | None:
-    import cv2
-    import numpy as np
-
-    try:
-        buf = np.fromfile(str(img_path), dtype=np.uint8)
-        if buf.size == 0:
-            return None
-        return cv2.imdecode(buf, cv2.IMREAD_COLOR)
-    except (OSError, ValueError, cv2.error):
-        return None
 
 
 def _analyze_photo(app: Any, img_path: Path, fname: str) -> tuple[dict[str, Any], Any | None]:

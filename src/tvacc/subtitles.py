@@ -212,10 +212,25 @@ def _add_sounds(cues: list[Cue], events: list[dict]) -> list[Cue]:
     return out
 
 
-def build_cues(segments: list[dict], sound_events: list[dict] | None = None) -> list[Cue]:
+def _name_prefix(lines: list[str], name: str) -> list[str]:
+    """Konusmaci degisiminde ilk satira 'AD: ' koyar (SDH aliskanligi: buyuk harfli ad + iki nokta).
+    shortcut: tire'li iki konusmacili kartlara ad eklenmez; 42 karaktere sigmazsa ad atlanir."""
+    if lines[0].startswith("- "):
+        return lines
+    return split_lines(f"{name.upper()}: " + " ".join(lines)) or lines
+
+
+def build_cues(segments: list[dict], sound_events: list[dict] | None = None,
+               speaker_names: dict[str, str] | None = None) -> list[Cue]:
     cues: list[Cue] = []
+    prev: str | None = None
     for g in _group(_tokens(segments)):
         lines = _layout(g) or [" ".join(t.text for t in g)]
+        if speaker_names:
+            spks = [t.spk for t in g if t.spk]
+            if spks and len(set(spks)) == 1 and spks[0] != prev and speaker_names.get(spks[0]):
+                lines = _name_prefix(lines, speaker_names[spks[0]])
+            prev = spks[-1] if spks else prev
         cues.append(Cue(g[0].start, g[-1].end, lines))
     _finalize_times(cues)
     if sound_events:
