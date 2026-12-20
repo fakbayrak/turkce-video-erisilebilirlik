@@ -1,0 +1,618 @@
+{
+  "seed": 42,
+  "source_results": "data/processed/as3_test_results.json",
+  "clip_quotas": {
+    "sivas_bzOjtoGhtqM_3000": 8,
+    "bavul_hYKtmYgIqZo_30": 6,
+    "teamul_3HFwnZfNlSs_300": 6
+  },
+  "n_gaps": 20,
+  "n_rows": 60,
+  "methods": [
+    "llm_fit",
+    "llm_best_of_n",
+    "turna_m3"
+  ],
+  "items": [
+    {
+      "ornek_id": "AS3-01",
+      "clip": "sivas_bzOjtoGhtqM_3000",
+      "id": 0,
+      "duration": 5.913,
+      "max_syl": 30,
+      "original": "İki çocuk mavi bir örtüde yatıyor. Sağdaki çocuk yavaşça yanına doğru çeviriyor başını.",
+      "mapping": {
+        "A": "llm_best_of_n",
+        "B": "llm_fit",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_best_of_n",
+          "text": "İki çocuk mavi örtüde yatıyor; sağdaki başını yavaşça çeviriyor.",
+          "syl": 25
+        },
+        "B": {
+          "method": "llm_fit",
+          "text": "İki çocuk mavi örtüde yatıyor. Sağdaki başını yavaşça yana çeviriyor.",
+          "syl": 27
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Çocuk örtüde yatıyor. Sağdaki çocuk başını çeviriyor.",
+          "syl": 20
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-02",
+      "clip": "sivas_bzOjtoGhtqM_3000",
+      "id": 2,
+      "duration": 4.047,
+      "max_syl": 27,
+      "original": "Küçük çocuk mavi bir örtünün üzerinde yüzüstü uzanmış, hiç kıpırdatmaksızın bakıyor.",
+      "mapping": {
+        "A": "llm_best_of_n",
+        "B": "llm_fit",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_best_of_n",
+          "text": "Küçük çocuk mavi örtüde yüzüstü uzanıp kıpırdamadan bakıyor.",
+          "syl": 23
+        },
+        "B": {
+          "method": "llm_fit",
+          "text": "Küçük çocuk mavi örtüde yüzüstü uzanıp kıpırdamadan bakıyor.",
+          "syl": 23
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Çocuk örtünün üzerinde uzanmış, hiç kıpırdamaksızın bakıyor.",
+          "syl": 22
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-03",
+      "clip": "sivas_bzOjtoGhtqM_3000",
+      "id": 3,
+      "duration": 4.047,
+      "max_syl": 27,
+      "original": "Kısa saçlı çocuk mavi bir örtünün üzerinde yüzüstü uzanmış, hareketsiz yatar.",
+      "mapping": {
+        "A": "llm_fit",
+        "B": "llm_best_of_n",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_fit",
+          "text": "Kısa saçlı çocuk mavi örtüde yüzüstü hareketsiz yatıyor.",
+          "syl": 21
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Kısa saçlı çocuk mavi örtüde yüzüstü hareketsiz yatıyor.",
+          "syl": 21
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Çocuk örtünün üzerinde uzanmış, hareketsiz yatar.",
+          "syl": 18
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-04",
+      "clip": "sivas_bzOjtoGhtqM_3000",
+      "id": 7,
+      "duration": 4.109,
+      "max_syl": 27,
+      "original": "İki kişi çamurlu yolda ilerler. Birisi durur, geri döner; diğeri kırmızı etekli olarak yürüyüşe devam eder.",
+      "mapping": {
+        "A": "turna_m3",
+        "B": "llm_best_of_n",
+        "C": "llm_fit"
+      },
+      "candidates": {
+        "A": {
+          "method": "turna_m3",
+          "text": "İki kişi çamurlu yolda ilerler. Birisi durur, geri döner.",
+          "syl": 21
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Çamurlu yolda biri döner, kırmızı etekli diğeri yürümeye devam eder.",
+          "syl": 26
+        },
+        "C": {
+          "method": "llm_fit",
+          "text": "İki kişi çamurlu yolda yürür. Biri döner, kırmızı etekli diğeri ilerler.",
+          "syl": 27
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-05",
+      "clip": "sivas_bzOjtoGhtqM_3000",
+      "id": 8,
+      "duration": 2.397,
+      "max_syl": 15,
+      "original": "Kırmızı şallı çocuk koşarak mavi kapıya gider. Diğer çocuklar da kapıya doğru ilerler. Ön planda beyaz kürk, izleyip durur.",
+      "mapping": {
+        "A": "llm_fit",
+        "B": "llm_best_of_n",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_fit",
+          "text": "Kırmızı şallı çocuk mavi kapıya koşar.",
+          "syl": 14
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Kırmızı şallı çocuk mavi kapıya koşar.",
+          "syl": 14
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Çocuk mavi kapıya gider.",
+          "syl": 9
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-06",
+      "clip": "sivas_bzOjtoGhtqM_3000",
+      "id": 13,
+      "duration": 5.162,
+      "max_syl": 30,
+      "original": "Çocuklar tepedeki beton yapıda ve etrafında duruyor. Bir çocuk kayarak yere devrilir.",
+      "mapping": {
+        "A": "llm_best_of_n",
+        "B": "turna_m3",
+        "C": "llm_fit"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_best_of_n",
+          "text": "Çocuklar beton yapıda duruyor; biri kayıp yere devrilir.",
+          "syl": 20
+        },
+        "B": {
+          "method": "turna_m3",
+          "text": "Çocuklar tepedeki beton yapıda ve etrafında duruyor.",
+          "syl": 20
+        },
+        "C": {
+          "method": "llm_fit",
+          "text": "Çocuklar tepedeki beton yapıda duruyor. Bir çocuk kayıp yere devrilir.",
+          "syl": 25
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-07",
+      "clip": "sivas_bzOjtoGhtqM_3000",
+      "id": 20,
+      "duration": 6.464,
+      "max_syl": 30,
+      "original": "Beyaz at yere devrilir, sonra kalkmaya çalışır. Üç kişi koşarak gelir; yeşil ceketli biri atın başına sarılır.",
+      "mapping": {
+        "A": "llm_fit",
+        "B": "llm_best_of_n",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_fit",
+          "text": "Beyaz at yere devrilir, kalkmaya çalışır. Üç kişi koşar; biri atın başına sarılır.",
+          "syl": 29
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Beyaz at yere devrilir, kalkmaya çalışır. Üç kişi koşup gelir; biri atın başına sarılır.",
+          "syl": 31
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Beyaz at yere devrilir, kalkmaya çalışır. Üç kişi gelir; biri atın başına sarılır.",
+          "syl": 29
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-08",
+      "clip": "sivas_bzOjtoGhtqM_3000",
+      "id": 25,
+      "duration": 6.443,
+      "max_syl": 30,
+      "original": "Çocuklar köpeğin başını yavaşça okşar. Köpek doğrulup çimenlikten yürüyerek uzaklaşır.",
+      "mapping": {
+        "A": "llm_fit",
+        "B": "turna_m3",
+        "C": "llm_best_of_n"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_fit",
+          "text": "Çocuklar köpeği okşar, köpek doğrulup uzaklaşır.",
+          "syl": 17
+        },
+        "B": {
+          "method": "turna_m3",
+          "text": "Çocuklar köpeğin başını okşar. Köpek uzaklaşır.",
+          "syl": 17
+        },
+        "C": {
+          "method": "llm_best_of_n",
+          "text": "Çocuklar köpeği okşar, köpek doğrulup uzaklaşır.",
+          "syl": 17
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-09",
+      "clip": "bavul_hYKtmYgIqZo_30",
+      "id": 1,
+      "duration": 6.333,
+      "max_syl": 30,
+      "original": "Koyu ceketli kişi, balkonda yerdeki yeşil sulama borusunu kaldırıp kırmızı çamaşıra doğru eğiliyor.",
+      "mapping": {
+        "A": "llm_best_of_n",
+        "B": "turna_m3",
+        "C": "llm_fit"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_best_of_n",
+          "text": "Koyu ceketli kişi balkonda yeşil boruyu kaldırıp kırmızı çamaşıra eğiliyor.",
+          "syl": 29
+        },
+        "B": {
+          "method": "turna_m3",
+          "text": "Koyu ceketli kişi, balkonda yerdeki boruyu kaldırıp çamaşıra eğiliyor.",
+          "syl": 27
+        },
+        "C": {
+          "method": "llm_fit",
+          "text": "Koyu ceketli kişi balkonda yeşil boruyu kaldırıp kırmızı çamaşıra eğiliyor.",
+          "syl": 29
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-10",
+      "clip": "bavul_hYKtmYgIqZo_30",
+      "id": 7,
+      "duration": 5.947,
+      "max_syl": 30,
+      "original": "Başörtülü kadın, balkon camından içeri bakarken kırmızı kıyafeti indirip yerine siyah birini asmaya başlar.",
+      "mapping": {
+        "A": "turna_m3",
+        "B": "llm_fit",
+        "C": "llm_best_of_n"
+      },
+      "candidates": {
+        "A": {
+          "method": "turna_m3",
+          "text": "Başörtülü kadın camdan içeri bakarken siyah kıyafeti indirip yerine siyah asmaya başlar.",
+          "syl": 33
+        },
+        "B": {
+          "method": "llm_fit",
+          "text": "Başörtülü kadın camdan bakıp kırmızı kıyafeti indirir, siyah birini asar.",
+          "syl": 27
+        },
+        "C": {
+          "method": "llm_best_of_n",
+          "text": "Başörtülü kadın balkonda kırmızı kıyafeti indirip siyah birini asar.",
+          "syl": 26
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-11",
+      "clip": "bavul_hYKtmYgIqZo_30",
+      "id": 12,
+      "duration": 2.598,
+      "max_syl": 17,
+      "original": "Koyu giyimli kişi çantayı kapatmak için elini uzatır.",
+      "mapping": {
+        "A": "turna_m3",
+        "B": "llm_best_of_n",
+        "C": "llm_fit"
+      },
+      "candidates": {
+        "A": {
+          "method": "turna_m3",
+          "text": "Kişi çantayı kapatmak için elini uzatır.",
+          "syl": 16
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Koyu giyimli kişi çantayı kapatmaya uzanır.",
+          "syl": 17
+        },
+        "C": {
+          "method": "llm_fit",
+          "text": "Koyu giyimli kişi çantayı kapatmaya uzanır.",
+          "syl": 17
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-12",
+      "clip": "bavul_hYKtmYgIqZo_30",
+      "id": 17,
+      "duration": 7.525,
+      "max_syl": 30,
+      "original": "Kadın aynada başörtüsünü düzeltir, sonra siyah ceketini çıkarıp çıkar çıkmaz odadan çıkar.",
+      "mapping": {
+        "A": "turna_m3",
+        "B": "llm_best_of_n",
+        "C": "llm_fit"
+      },
+      "candidates": {
+        "A": {
+          "method": "turna_m3",
+          "text": "Kadın aynada başörtüsünü düzeltir, ceketini çıkarıp çıkar.",
+          "syl": 22
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Kadın aynada başörtüsünü düzeltir, ceketini çıkarıp odadan çıkar.",
+          "syl": 25
+        },
+        "C": {
+          "method": "llm_fit",
+          "text": "Kadın aynada başörtüsünü düzeltir, siyah ceketini çıkarıp odadan çıkar.",
+          "syl": 27
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-13",
+      "clip": "bavul_hYKtmYgIqZo_30",
+      "id": 20,
+      "duration": 1.873,
+      "max_syl": 11,
+      "original": "Kapıda iki kişi birbirine sarılırken, üçüncüsü yanında durur. Sarılma sona erer; biri geri adım atar.",
+      "mapping": {
+        "A": "llm_fit",
+        "B": "turna_m3",
+        "C": "llm_best_of_n"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_fit",
+          "text": "İki kişi sarılır, biri çekilir.",
+          "syl": 12
+        },
+        "B": {
+          "method": "turna_m3",
+          "text": "Kapıda sarılırken, üçüncüsü yanında durur.",
+          "syl": 16
+        },
+        "C": {
+          "method": "llm_best_of_n",
+          "text": "Sarılma biter, biri geri adım atar.",
+          "syl": 13
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-14",
+      "clip": "bavul_hYKtmYgIqZo_30",
+      "id": 22,
+      "duration": 7.981,
+      "max_syl": 30,
+      "original": "Kahverengi ceketli erkek çantayı kaldırıp dışarı çıkar. İki kadın kapıda kalır, biri başörtülü, diğeri siyah giyinmiştir. Başörtülü kadın yüzünü elleriyle örtüp iç geçirir.",
+      "mapping": {
+        "A": "turna_m3",
+        "B": "llm_best_of_n",
+        "C": "llm_fit"
+      },
+      "candidates": {
+        "A": {
+          "method": "turna_m3",
+          "text": "Kahverengi ceketli erkek çantayı kaldırır. İki kadın kapıda kalır.",
+          "syl": 24
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Erkek çantayı kaldırıp çıkar; başörtülü kadın yüzünü örtüp iç geçirir.",
+          "syl": 25
+        },
+        "C": {
+          "method": "llm_fit",
+          "text": "Ceketli erkek çantayı alıp çıkar. Başörtülü kadın yüzünü örtüp iç geçirir.",
+          "syl": 27
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-15",
+      "clip": "teamul_3HFwnZfNlSs_300",
+      "id": 3,
+      "duration": 4.04,
+      "max_syl": 27,
+      "original": "Gün batımında silüetlenmiş kişi, iki tekerlekli bir arabayı sokakta itiyor.",
+      "mapping": {
+        "A": "llm_best_of_n",
+        "B": "llm_fit",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_best_of_n",
+          "text": "Gün batımında silüetlenen kişi iki tekerlekli arabayı itiyor.",
+          "syl": 25
+        },
+        "B": {
+          "method": "llm_fit",
+          "text": "Gün batımında silüetlenen kişi, iki tekerlekli arabayı itiyor.",
+          "syl": 25
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Gün batımında silüetlenmiş kişi arabayı itiyor.",
+          "syl": 19
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-16",
+      "clip": "teamul_3HFwnZfNlSs_300",
+      "id": 4,
+      "duration": 7.48,
+      "max_syl": 30,
+      "original": "Dağ silüetleri arasından gün batımı renklerinde gökyüzü belirir. Bir kişi tekerlekli arabanın başına eğilip bir şey yerleştirir.",
+      "mapping": {
+        "A": "turna_m3",
+        "B": "llm_fit",
+        "C": "llm_best_of_n"
+      },
+      "candidates": {
+        "A": {
+          "method": "turna_m3",
+          "text": "Dağ silüetleri arasından gün batımı renklerinde gökyüzü belirir.",
+          "syl": 24
+        },
+        "B": {
+          "method": "llm_fit",
+          "text": "Dağlar arasında gün batımı gökyüzü belirir. Kişi arabanın başına eğilip bir şey koyar.",
+          "syl": 32
+        },
+        "C": {
+          "method": "llm_best_of_n",
+          "text": "Dağlar arasında gün batımı gökyüzü belirir; biri arabaya eğilip bir şey koyar.",
+          "syl": 29
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-17",
+      "clip": "teamul_3HFwnZfNlSs_300",
+      "id": 7,
+      "duration": 2.177,
+      "max_syl": 14,
+      "original": "Bisikletli kişi, yeşil arabayı iterek yavaşça yolun ortasına giriyor.",
+      "mapping": {
+        "A": "llm_fit",
+        "B": "llm_best_of_n",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_fit",
+          "text": "Bisikletli yeşil arabayı itip yola giriyor.",
+          "syl": 17
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Bisikletli arabayı iterek yola giriyor.",
+          "syl": 16
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Bisikletli kişi arabaya giriyor.",
+          "syl": 13
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-18",
+      "clip": "teamul_3HFwnZfNlSs_300",
+      "id": 15,
+      "duration": 1.603,
+      "max_syl": 10,
+      "original": "Erkek, çocuğa dönüp gülümserken, arka planda bina görünür.",
+      "mapping": {
+        "A": "llm_fit",
+        "B": "llm_best_of_n",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_fit",
+          "text": "Erkek çocuğa gülümser.",
+          "syl": 8
+        },
+        "B": {
+          "method": "llm_best_of_n",
+          "text": "Erkek gülümser, bina görünür.",
+          "syl": 10
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Erkek çocuğa dönüp gülümserken bina görünür.",
+          "syl": 16
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-19",
+      "clip": "teamul_3HFwnZfNlSs_300",
+      "id": 18,
+      "duration": 3.72,
+      "max_syl": 24,
+      "original": "Şapkalı adam çömelmişken doğrulur, önündeki kova başında durur, uzakta bir yere bakar.",
+      "mapping": {
+        "A": "llm_best_of_n",
+        "B": "llm_fit",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_best_of_n",
+          "text": "Şapkalı adam doğrulur, kova başında durup uzağa bakar.",
+          "syl": 20
+        },
+        "B": {
+          "method": "llm_fit",
+          "text": "Şapkalı adam doğrulup kovanın başında durur, uzaklara bakar.",
+          "syl": 22
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Adam çömelmişken doğrulur, kova başında durur.",
+          "syl": 16
+        }
+      }
+    },
+    {
+      "ornek_id": "AS3-20",
+      "clip": "teamul_3HFwnZfNlSs_300",
+      "id": 26,
+      "duration": 2.683,
+      "max_syl": 17,
+      "original": "Adam megafonla bağırırken, genç koşarak uzaklaşır, sonra durup geri döner.",
+      "mapping": {
+        "A": "llm_best_of_n",
+        "B": "llm_fit",
+        "C": "turna_m3"
+      },
+      "candidates": {
+        "A": {
+          "method": "llm_best_of_n",
+          "text": "Genç koşarak uzaklaşır, sonra durup geri döner.",
+          "syl": 16
+        },
+        "B": {
+          "method": "llm_fit",
+          "text": "Adam megafonla bağırır, genç koşup kaçar, döner.",
+          "syl": 16
+        },
+        "C": {
+          "method": "turna_m3",
+          "text": "Adam megafonla bağırırken genç uzaklaşır.",
+          "syl": 15
+        }
+      }
+    }
+  ]
+}
