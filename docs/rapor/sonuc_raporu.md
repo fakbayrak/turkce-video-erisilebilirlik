@@ -333,7 +333,7 @@ Ayrıntı: `docs/rapor/as3_m3_deney.md`. **Düzen.** Üç test klibi, 76 dolu bo
 | GPT-2 NLL | 4,98 | 5,63 | 5,82 | **5,56** |
 | API çağrısı | 0 | 81 | 49 | **0** |
 
-`turna_m3`, `tts_only` tabanını tüm sığma ölçütlerinde anlamlı biçimde geçer (1,0×: p=1,9×10⁻⁹; 1,2×: p=9,5×10⁻⁷; McNemar). LLM tabanlarıyla sığma oranları istatistiksel olarak denktir (McNemar p≥0,727); fark, BERTScore P'de (turna lehine +0,030/+0,036, p=0,0004) ve GPT-2 NLL'de (llm_best_of_n'ye göre −0,268, p=0,032) vardır. Bu, **sıfır API çağrısıyla LLM tabanlarına denk sığma** anlamına gelir; "daha iyi" anlamına gelmez, çünkü anlam korunumu (BERTScore R) llm_fit'in gerisindedir (−0,025, p=0,031) ve kısa boşluklarda (<3 sn, n=13) 1,2× sığma %84,6 ile llm_fit'in %100'ünün altındadır. Kör insan akıcılık puanlaması için 60 satırlık çalışma kitabı hazırlandı ama doldurulmadı (bölüm 4.3).
+`turna_m3`, `tts_only` tabanını tüm sığma ölçütlerinde anlamlı biçimde geçer (1,0×: p=1,9×10⁻⁹; 1,2×: p=9,5×10⁻⁷; McNemar). LLM tabanlarıyla sığma oranları arasında bu örneklemde anlamlı fark saptanmadı (McNemar p≥0,727; bu bir denklik testi değildir); fark, BERTScore P'de (turna lehine +0,030/+0,036, p=0,0004) ve GPT-2 NLL'de (llm_best_of_n'ye göre −0,268, p=0,032) vardır. Bu, **sıfır API çağrısıyla LLM tabanlarına denk sığma** anlamına gelir; "daha iyi" anlamına gelmez, çünkü anlam korunumu (BERTScore R) llm_fit'in gerisindedir (−0,025, p=0,031) ve kısa boşluklarda (<3 sn, n=13) 1,2× sığma %84,6 ile llm_fit'in %100'ünün altındadır. Kör insan akıcılık puanlaması için 60 satırlık çalışma kitabı hazırlandı ama doldurulmadı (bölüm 4.3).
 
 ![Şekil 6: Taşan 49 boşlukta dört yöntemin TTS sığma oranı, anlam korunumu ve dilbilimsel strateji kullanım oranları (tts_only, llm_fit, best-of-N, TURNA).](sekiller/m3_sikistirma.png)
 
@@ -424,7 +424,7 @@ Yorum: Hipotezler desteklenmedi. İnsan alt kümesinde M1 ve M2'yi kaldırmak re
 | Gümüş | 90 | 368 | 0,185 | 0,076 |
 | Tümü | 156 | 560 | 0,170 | 0,076 |
 
-WhisperX segment düzeyinde, altın segment kimliğiyle eşlenerek ölçüldü (halüsinasyon segmentleri hariç). Klip bazında WER 0,11–0,32 aralığındadır (`sivas_900` insan 0,137, `bavul` insan 0,177, `teamul` gümüş 0,323). Whisper halüsinasyonu yalnız `yerdekiler`'de görüldü (4/6 segment); diğer beş klipte yoktur. Konuşmacı ayrımı (süre ağırlıklı Macar eşlemesiyle segment doğruluğu; tam DER değildir): `sivas_900` 0,906, `bavul` 0,900, `cd` 0,791, `teamul` 0,483, `sivas_3000` 0,304; `sivas_3000`'de altın 7 konuşmacıya karşın sistem tek konuşmacı buldu (kümeleme çökmesi). Bu, AS1'deki bulguyla (darboğaz ASR/diarizasyon) tutarlıdır. Ses olayı (AST; IoU ≥ 0,3 veya merkez içeride; AST beyaz listesi dışı 5 olay hariç): geliştirme kliplerinde (12 olay) eşik taraması ayırt edici değildir (F1 0,095 → 0,100, fark bir olay); mevcut eşikler korundu. Test klipleri (11 puanlanan olay): kesinlik 0,176, duyarlılık 0,273, F1 0,214 (yalnız insan etiketli 3 olayda F1 0,200). Kapı F1 0,67, köpek havlaması 1,0; müzik 12 yanlış pozitif üretti, konuşma içi bağırma 4 kez kaçırıldı. Hata örnekleri: `teamul` seg. 2 altın "Eskiler alıyorum, hurdalar alıyorum!" / sistem "Emin oluyor, eski alıyor, onur alıyor!" (sokak satıcısı bağırması ve gürültü); `sivas_900` seg. 52 altın "Hindistan cevizleri nerede kardeş?" / sistem "İnsan gözlerini arttır." Sınırlılık: ses kümesi çok küçüktür, AST skorları kaydedilmediğinden eşik yalnız yükseltme yönünde tarandı.
+WhisperX segment düzeyinde, altın segment kimliğiyle eşlenerek ölçüldü. 164 segmentten 4 Whisper halüsinasyonu ve altın metni yalnız `[Kürtçe]` etiketinden oluşan 4 `bavul` segmenti (Türkçe kelime içermez) çıkarıldı; 156 segment kaldı. Ses olaylarında 35 altın olayın 12'si (dev 7, test 5) AST etiket kümesinde karşılığı olmayan `diger:*` sınıfındadır ve puanlanmadı; 23 olay puanlandı (dev 12, test 11). Klip bazında WER 0,11–0,32 aralığındadır (`sivas_900` insan 0,137, `bavul` insan 0,177, `teamul` gümüş 0,323). Whisper halüsinasyonu yalnız `yerdekiler`'de görüldü (4/6 segment); diğer beş klipte yoktur. Konuşmacı ayrımı (süre ağırlıklı Macar eşlemesiyle segment doğruluğu; tam DER değildir): `sivas_900` 0,906, `bavul` 0,900, `cd` 0,791, `teamul` 0,483, `sivas_3000` 0,304; `sivas_3000`'de altın 7 konuşmacıya karşın sistem tek konuşmacı buldu (kümeleme çökmesi). Bu, AS1'deki bulguyla (darboğaz ASR/diarizasyon) tutarlıdır. Ses olayı (AST; IoU ≥ 0,3 veya merkez içeride; AST beyaz listesi dışı 5 olay hariç): geliştirme kliplerinde (12 olay) eşik taraması ayırt edici değildir (F1 0,095 → 0,100, fark bir olay); mevcut eşikler korundu. Test klipleri (11 puanlanan olay): kesinlik 0,176, duyarlılık 0,273, F1 0,214 (yalnız insan etiketli 3 olayda F1 0,200). Kapı F1 0,67, köpek havlaması 1,0; müzik 12 yanlış pozitif üretti, konuşma içi bağırma 4 kez kaçırıldı. Hata örnekleri: `teamul` seg. 2 altın "Eskiler alıyorum, hurdalar alıyorum!" / sistem "Emin oluyor, eski alıyor, onur alıyor!" (sokak satıcısı bağırması ve gürültü); `sivas_900` seg. 52 altın "Hindistan cevizleri nerede kardeş?" / sistem "İnsan gözlerini arttır." Sınırlılık: ses kümesi çok küçüktür, AST skorları kaydedilmediğinden eşik yalnız yükseltme yönünde tarandı.
 
 ### 3.12. Uçtan uca çok kipli LLM karşılaştırması (#46)
 
@@ -561,7 +561,7 @@ Bu modeller ücretli API veya yerel ağırlıklardır; sürümler `configs/model
 ### 4.1. Ana bulgular
 
 1. **Sistem çalışır.** Altı klibin tamamında transkript, boşluk, betimleme, sığdırma, seslendirme ve altyazı üretilir; KAPI 1 klibinde tek komutla 32/32 betimleme konuşmayla çakışmadan yerleşti (3 dk video için yaklaşık 10 dk işlem).
-2. **M3: sıfır API ile denk sığma.** Damıtılmış TURNA, `tts_only` tabanına karşı büyük ve anlamlı üstünlük sağlar (taşan boşluklarda 1,2× sığma %95,9 vs %53,1) ve büyük LLM tabanlarına istatistiksel olarak denktir. Bedeli, ekle yoğunlaştırma ve zarf-fiil kullanamayıp kesmeye yönelmesi ve LLM tabanlarına göre daha çok ağır anlam hatası (%14,3 vs %6,1/%0,0) olmasıdır.
+2. **M3: sıfır API ile LLM'lere yakın sığma.** Damıtılmış TURNA, `tts_only` tabanına karşı büyük ve anlamlı üstünlük sağlar (taşan boşluklarda 1,2× sığma %95,9 vs %53,1) ve büyük LLM tabanlarından anlamlı biçimde farklı değildir (denklik testi yapılmadı). Bedeli, ekle yoğunlaştırma ve zarf-fiil kullanamayıp kesmeye yönelmesi ve LLM tabanlarına göre daha çok ağır anlam hatası (%14,3 vs %6,1/%0,0) olmasıdır.
 3. **Metrik bulgusu.** Referans tabanlı metrikler Önem'le ilişkilidir ama Doğruluk'la değil; SRL V0, keşifsel birleşik kümede (57 satır; ana kümede değil) chrF3 sabit tutulduğunda ek bilgi taşıyan tek metrik olarak görünmüştür; ancak küçük örneklemde küme varyansı yüksektir. Otomatik metrikler (BERTScore, GPT-2 NLL) ağır olgusal hataları yakalamaz.
 4. **LLM hakem yetersiz.** Üç hakem de 0,67 eşiğine ulaşmadı; LLM puanları insan puanının yerine kullanılmadı.
 5. **İnsan–insan uyuşması da düşüktür.** Doğruluk α=0,53, Önem 0,52; tek doğru betimleme yoktur. SRL F1'de insan–insan tavanı 0,44 olduğundan sistem tavanın %50–65'indedir.
@@ -577,14 +577,14 @@ Bu modeller ücretli API veya yerel ağırlıklardır; sürümler `configs/model
 | Beklenti | Durum |
 |---|---|
 | İki aşamalı hat tek aşamalıdan iyidir | İnsan puanı ve olay yakalamada kanıtlanamadı (S0 olay yakalama 0,64; S2 0,60; fark gürültü) |
-| Daha gelişmiş sistem insan puanında üstündür | Reddedildi (örneklem küçük) |
+| Daha gelişmiş sistem insan puanında üstündür | Desteklenmedi (örneklem küçük) |
 | SRL metriği yüzeysel metriklerden fazlasını yakalar | Kısmen doğrulandı (bağımsız 21 satırda ve birleşikte kısmi korelasyonla; ana kümede anlamlı değil) |
 | BERTurk SRL gerekir | Gerekmedi |
-| Birleşim (diyalog + fotoğraf) karakter adlandırmada tek başına kaynaklardan iyidir (AS1) | Kapsamda doğrulandı, kesinlikte reddedildi (insan alt kümesi) |
+| Birleşim (diyalog + fotoğraf) karakter adlandırmada tek başına kaynaklardan iyidir (AS1) | Kapsamda desteklendi, kesinlikte desteklenmedi (insan alt kümesi) |
 | Uçtan uca çok kipli model modüler hattın yerini alır | Desteklenmedi: insan alt kümesinde modüler hat metrik ve hece sığmada önde, ancak doğru susmada Gemini 3.1 Pro önde; tek koşu |
 | Diyalog bağlamı ve M1/M3 betimlemeyi iyileştirir (AS2, ablasyon) | Desteklenmedi: insan alt kümesinde M1/M2 çıkarılınca chrF ve SRL F1 düşmedi, arttı; tüm boşluklarda fark yok; tek koşu |
 | Gömme tabanlı yüklem eşlemesi V0'dan iyidir | Reddedildi |
-| LLM hakem insan puanının yerine geçer | Reddedildi |
+| LLM hakem insan puanının yerine geçer | Desteklenmedi (α eşiğin altında) |
 | Küçük TURNA, API'siz LLM tabanıyla yarışır | Sığmada doğrulandı, anlam korunumunda kısmen |
 
 ### 4.3. Sınırlılıklar
@@ -608,11 +608,10 @@ Bu modeller ücretli API veya yerel ağırlıklardır; sürümler `configs/model
 - **Uçtan uca koşul farkı:** Qwen modellerine video 10 MB base64 sınırı nedeniyle 360p/10 fps verildi, Gemini orijinali aldı; `qwen3-omni-flash` 2×90 sn parçalandı. Qwen sonuçları bu nedenle model kalitesinden çok girdi kalitesini de yansıtabilir.
 - **Uçtan uca karşılaştırma** aynı model sürümü ve tek koşuya dayanır; maliyetler token oranı varsayımlarıyla ön hesaplanmış, gerçekleşen değerler `usage` alanından alınmıştır.
 - **Ablasyonun `tam` koşulu AS1'deki adlandırma hatasını içerir** (ör. `sivas_900`'de öğretmenin "Aslan" diye adlandırılması); yeniden koşu yapılmadı. Ablasyon tek koşu, insan alt kümesi n=43'tür ve çoklu karşılaştırma düzeltmesi yoktur.
-- **Ön baskı kaynakları** (MTG-AD, Shot-by-Shot) hakemli değildir.
 
 ### 4.4. Gelecek çalışma
 
-Önem kapısı ile gereksiz betimlemenin atılması; TURNA damıtma verisinin ekle yoğunlaştırma ve `-arak/-ken → -ıp` örnekleriyle zenginleştirilmesi ve karşıt örneklerle (özne-yüklem kaynaşması, renk değişimi) güçlendirilmesi; SRL'de bağlamlı yüklem eşlemesi; daha çok insan etiketli klip ve puanlayıcı (gümüş etiketlerin insanca doğrulanması); küçük bir kullanıcı değerlendirmesi (etik kurul onayı ve katılımcı gerektirir); ASR/diarizasyon iyileştirmesi (AS1 darboğazı); doğru susma için önem kapısı; ElevenLabs sesiyle sığma ölçümü.
+Önem kapısı ile gereksiz betimlemenin atılması; TURNA damıtma verisinin ekle yoğunlaştırma ve `-arak/-ken → -ıp` örnekleriyle zenginleştirilmesi ve karşıt örneklerle (özne-yüklem kaynaşması, renk değişimi) güçlendirilmesi; SRL'de bağlamlı yüklem eşlemesi; daha çok insan etiketli klip ve puanlayıcı (gümüş etiketlerin insanca doğrulanması); hedef kullanıcılarla (görme ve işitme engelli izleyiciler) küçük bir değerlendirme; ASR/diarizasyon iyileştirmesi (AS1 darboğazı); ElevenLabs sesiyle sığma ölçümü.
 
 ---
 
@@ -669,7 +668,7 @@ Yazar–yıl biçimi; üç ve daha fazla yazarda "vd." Künyeler web kaynakları
 - Han, T. vd. (2024). AutoAD III: The prequel – Back to the pixels. *CVPR 2024.* https://arxiv.org/abs/2404.14412
 - Lo, C. ve Wu, D. (2011). MEANT: An inexpensive, high-accuracy, semi-automatic metric for evaluating translation utility based on semantic roles. *ACL-HLT 2011*, 220–229. https://aclanthology.org/P11-1023/
 - Soldan, M. vd. (2022). MAD: A scalable dataset for language grounding in videos from movie audio descriptions. *CVPR 2022.* https://arxiv.org/abs/2112.00431
-- Venugopalan, S. vd. (2026). Mind the gap (MTG-AD): Dataset and fine-grained evaluation for end-to-end inline audio descriptions. arXiv:2610.39955 (NeurIPS 2026 Evaluations & Datasets Track'e gönderilmiş; ön baskı). https://arxiv.org/abs/2610.39955
+- Venugopalan, S. vd. (2026). Mind the gap (MTG-AD): Dataset and fine-grained evaluation for end-to-end inline audio descriptions. *NeurIPS 2026* (Evaluations & Datasets Track). arXiv:2610.39955. https://arxiv.org/abs/2610.39955
 - Xie, J. vd. (2024). AutoAD-Zero: A training-free framework for zero-shot audio description. *ACCV 2024*, 2265–2281. https://openaccess.thecvf.com/content/ACCV2024/html/Xie_AutoAD-Zero_A_Training-Free_Framework_for_Zero-Shot_Audio_Description_ACCV_2024_paper.html
 - Xie, J. vd. (2025). Shot-by-Shot: Film-grammar-aware training-free audio description generation. *ICCV 2025.* arXiv:2504.01020. https://arxiv.org/abs/2504.01020
 
