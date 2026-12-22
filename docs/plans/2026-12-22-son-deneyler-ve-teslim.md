@@ -9,4 +9,4 @@ Altın veri hibrit: ref_ad 56 insan + 81 gümüş (Gemini 3.1 Pro). `source` ala
 - [x] #52 veri paketi (`gelistirici`): video yok, şema + README, insan/gümüş işaretli.
 - [x] #51 demo (tam sistem çıktısıyla yenilendi)
 - [x] Rapor doldurma, .docx/PDF, e-posta taslağı (`belge`); #48 "yapılmadı" olarak.
-- [ ] Commit/push (gold araçları + altın JSON dahil).
+- [x] Commit/push (gold araçları + altın JSON dahil).

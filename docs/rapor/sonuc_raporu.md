@@ -519,7 +519,7 @@ Bu bölümdeki örnekler kaynak dosyalardaki çıktılardan olduğu gibi alınm�
 | Kör insan akıcılık puanlaması (AS3) | Şablon hazır, puanlanmadı | Zaman |
 | Küçük kullanıcı değerlendirmesi (#48) | Yapılmadı | Dışarıdan katılımcı gerektiriyordu; süre yetmedi |
 | Yayın/sunum | Yok | Ders projesi |
-| Demo videosu (#51) | `demo/` altında üretiliyor; telif nedeniyle depoda yoktur; iki ekran görüntüsü Şekil 11–12'dedir [[BEKLİYOR: demo video bağlantısı]] | |
+| Demo videosu (#51) | Tamamlandı: `sivas_900`, tam sistem çıktısı (16 betimleme, adlı altyazı); telif nedeniyle depoda yoktur, Google Drive'da paylaşıldı (https://drive.google.com/file/d/1yk7wVtYD6MdO10Zv_TBmFeOOVZ-hzJLs/view); iki ekran görüntüsü Şekil 11–12'dedir | |
 | Veri paketi (#52) | Tamamlandı: `dataset/tvacc-tr-ad-v1` (GitHub, CC BY-NC 4.0) | Videosuz, YouTube kimliği + başlangıç saniyesiyle |
 | KAPI 2 deneyleri (AS1, AS2) | AS1, AS2 ve ablasyon tamamlandı; AS2/ablasyonda M1/M2 çıkarmak referans örtüşmesini düşürmedi (bölüm 3.11) | AS1'de birleşim insan alt kümesinde kesinliği düşürdü, eşik ayarı kazanç getirmedi |
 
@@ -620,7 +620,7 @@ Bu modeller ücretli API veya yerel ağırlıklardır; sürümler `configs/model
 - **Yayın / sunum:** Yok. Dersin kuralları gereği sunum yapılmayacaktır.
 - **Kod deposu:** https://github.com/fakbayrak/turkce-video-erisilebilirlik (kök `README.md`: kurulum, çalıştırma adımları, bağımlılıklar, veri erişim yolu). Videolar ve kadro fotoğrafları depoda yoktur.
 - **Veri paketi `tvacc-tr-ad-v1` (videosuz, zaman damgalı etiketler):** GitHub deposunda `dataset/` altında; 6 klip, 990 sn, 164 transkript segmenti, 137 betimleme boşluğu, 35 ses olayı, 19 boşlukta ikinci insan referansı; her kayıtta `source` (`human` / `silver_vlm`); lisans CC BY-NC 4.0; atıf: Akbayrak, F. (2026). Videolar ve kadro fotoğrafları pakette yoktur, indirme komutları README'dedir.
-- **Demo videosu (sesli betimleme + ayrıntılı altyazı):** `demo/` altında üretilmektedir; telif nedeniyle depoda yer almaz. [[BEKLİYOR: demo video bağlantısı]]
+- **Demo videosu (sesli betimleme + ayrıntılı altyazı):** `sivas_900` klibi, 183 sn, tam sistem çıktısı; telif nedeniyle depoda yer almaz. Bağlantı: https://drive.google.com/file/d/1yk7wVtYD6MdO10Zv_TBmFeOOVZ-hzJLs/view
 
 ![Şekil 11: Demo videosundan bir kare: sesli betimleme anı.](sekiller/demo_kare_1.png)
 
@@ -699,13 +699,3 @@ Yazar–yıl biçimi; üç ve daha fazla yazarda "vd." Künyeler web kaynakları
 - Zhang, T. vd. (2020). BERTScore: Evaluating text generation with BERT. *ICLR 2020.* https://arxiv.org/abs/1904.09675
 
 **Araçlar ve veri** (sürüm ve bağlantılar `requirements.lock.txt` ve `configs/models.toml` içindedir): PySceneDetect, InsightFace (`buffalo_l`), `ytu-ce-cosmos/turkish-gpt2` (Hugging Face), edge-tts, ElevenLabs API, Google Vertex AI, Alibaba Model Studio (DashScope), DeepSeek API, ffmpeg. Klip kaynakları: ilgili yapımların resmî YouTube kayıtları (video kimlikleri `data/annotations/splits.json` ve `data/cast/*/cast.json` içindedir). Sivas (2014): Kaan Müjdeci resmî kanalı.
-
----
-
-## Tarih ve İmza
-
-**Tarih:** 22 Aralık 2026
-
-| PROJE YÜRÜTÜCÜSÜNÜN ADI – SOYADI – İMZA | DANIŞMANIN ADI – SOYADI – İMZA |
-|---|---|
-| Faruk Akbayrak<br><br><br>İmza: | Özkan Aslan<br><br><br>İmza: |
