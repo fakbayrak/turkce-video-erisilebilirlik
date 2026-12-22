@@ -1,4 +1,4 @@
-"""Şekil 1: S3 insan puanları (uzman, 36 satır) ve puanlayıcılar arası Krippendorff alfa (uzman-P2, Bavul)."""
+"""Şekil 3: S3 insan puanları (yürütücü, 36 satır) ve puanlayıcılar arası Krippendorff alfa (yürütücü-P2, Bavul)."""
 import json
 import sys
 from collections import defaultdict
@@ -38,7 +38,7 @@ for i, s in enumerate(["S0", "S1", "S2"]):
     for r, v in zip(b, m):
         a1.text(r.get_x() + w / 2, v + 0.05, tr(v), ha="center", fontsize=7)
 a1.set_xticks(range(3), list(DIMS)); a1.set_ylim(1, 5.6); a1.set_ylabel("Ortalama puan (1–5)")
-eksen_virgul(a1); a1.legend(fontsize=7, loc="upper center", ncol=3); a1.set_title("Uzman puanlayıcı, sistem ortalamaları")
+eksen_virgul(a1); a1.legend(fontsize=7, loc="upper center", ncol=3); a1.set_title("Yürütücünün puanları, sistem ortalamaları")
 a = [al[d][0] for d in DIMS]
 bb = a2.bar(range(3), a, color="#777777", edgecolor="black", linewidth=0.5)
 for r, v in zip(bb, a):

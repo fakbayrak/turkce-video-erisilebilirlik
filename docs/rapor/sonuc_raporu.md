@@ -22,6 +22,8 @@
 
 ## 1. Giriş
 
+**Özet.** Bu proje, Türkçe film ve dizi kliplerinden konuşma boşluklarına sığan sesli betimleme ve konuşmacı adlı ayrıntılı altyazı üreten bir hat kurar; çıktıları insan puanı ve otomatik metriklerle değerlendirir. Veri kümesi beş yapımdan altı klip (16,5 dakika) ve 137 boşluktur; betimleme referanslarının 56'sı insan, 81'i Gemini 3.1 Pro etiketlidir. Hat altı klibin tamamında çalışır. Başlıca sonuçlar şunlardır: (1) İki aşamalı betimleme, iki puanlayıcının ortak puanladığı 15 boşlukta Doğruluk'ta tek aşamalı tabanın üzerindedir; bu keşifsel bir işarettir, kanıt değildir. (2) Damıtılmış TURNA ayrı bir deneyde taşan 49 boşluğun %95,9'unu API çağrısı olmadan sığdırmış, ama anlamı yalnız %28,6'sında tam korumuştur. (3) Karakter adlandırma zayıftır (insan alt kümesinde F1 0,15–0,20); karakter bağlamanın ve diyalog bağlamının betimlemeye katkısı gösterilememiştir. (4) Modüler hat ile uçtan uca çok kipli modeller tek koşuda ayırt edilememiştir. (5) LLM hakemler insan puanının yerini tutmamıştır. Örneklem küçüktür ve hedef kullanıcılarla değerlendirme yapılmamıştır.
+
 ### 1.1. Amaç ve kapsam
 
 Görme engelli izleyici, filmde konuşma olmayan anlarda ekranda olup biteni öğrenemez; işiten ama görmeyen kişi için bu boşluğu dolduran anlatıma sesli betimleme denir. İşitme engelli izleyici ise yalnızca konuşmanın değil, ses olaylarının (müzik, kapı sesi, gülme) ve kimin konuştuğunun da bilgisine ihtiyaç duyar. Türkçede her iki erişilebilirlik çıktısı da büyük ölçüde elle ve yüksek maliyetle üretilmektedir.
@@ -32,7 +34,7 @@ Bu projenin amacı, Türkçe bir video klibinden aşağıdaki çıktıları otom
 2. **Ayrıntılı altyazı:** Birebir diyalog metni, konuşmacı adı ve ses olayı etiketleri içeren SRT dosyası.
 3. **Değerlendirme:** Anlamsal rol tabanlı (SRL) bir betimleme metriği, insan puanlaması, puanlayıcılar arası uyuşma ve LLM hakem karşılaştırması.
 
-Çalışmanın üç ana katkısı şunlardır: (i) **M1 karakter bağlama**: yüz kümeleme, kadro fotoğrafı ve diyalogdaki hitap/unvan ipuçlarıyla karakter adlarının betimlemeye taşınması; (ii) **M3 hece tabanlı sıkıştırma**: betimlemenin konuşma boşluğuna hece bütçesiyle sığdırılması ve bunun için TURNA tabanlı küçük bir modelin damıtılması; (iii) **SRL tabanlı değerlendirme** ile küçük bir veri kümesi. M2 (diyalog bağlamının betimleme isteminde kullanılması) ve uçtan uca çok kipli LLM karşılaştırması tamamlayıcı bileşenlerdir.
+Çalışmanın üç ana katkısı şunlardır: (i) **M1 karakter bağlama**: yüz kümeleme, kadro fotoğrafı ve diyalogdaki hitap/unvan ipuçlarıyla karakter adlarının betimlemeye taşınması; (ii) **M3 hece tabanlı sıkıştırma**: betimlemenin konuşma boşluğuna hece bütçesiyle sığdırılması ve bunun için TURNA tabanlı küçük bir modelin damıtılması (TURNA ayrı bir deneyde sınanmıştır; çalışan hat sığdırmayı DeepSeek ile yapar, bkz. 3.3.7); (iii) **SRL tabanlı değerlendirme** ile küçük bir veri kümesi. M2 (diyalog bağlamının betimleme isteminde kullanılması) ve uçtan uca çok kipli LLM karşılaştırması tamamlayıcı bileşenlerdir.
 
 Kapsam sınırı: Sistem bir arayüz sunmaz; komut satırından klip bazında çalışır. Veri kümesi altı klipten oluşur (üç geliştirme, üç test). Sonuçlar bu altı klip için geçerlidir; genelleme iddiası yoktur.
 
@@ -67,18 +69,22 @@ Film sesli betimlemesinin otomatik üretimi için MAD veri kümesi (Soldan vd., 
 
 ### 3.1. Amaç ve araştırma soruları
 
+*Tablo 1: Araştırma soruları ve durumları.*
+
 | Kod | Soru | Durum |
 |---|---|---|
 | AS1 | Karakter adı kaynağı: yalnız diyalog, yalnız kadro fotoğrafı ya da birleşim; altın girdilerle de | Tamamlandı (bölüm 3.11) |
 | AS2 | Diyalog bağlamının betimlemeye etkisi (süre ve kapsam) | Tamamlandı (bölüm 3.11); hipotez desteklenmedi |
 | AS3 | Boşluğa sığdırmada büyük LLM ile damıtılmış TURNA | Tamamlandı (bölüm 3.9) |
 | AS4 | Otomatik metriklerin insan puanıyla ilişkisi | Tamamlandı (bölüm 3.8) |
-| — | Modül çıkarma ablasyonu | Tamamlandı (bölüm 3.11); modül çıkarmak referans örtüşmesini düşürmedi |
+| — | Modül çıkarma ablasyonu | Tamamlandı (bölüm 3.11); M1 veya M2'yi çıkarmak referans örtüşmesini düşürmedi |
 | — | Uçtan uca çok kipli LLM ile modüler hat | Tamamlandı; insan alt kümesinde kıyas yapıldı (bölüm 3.12) |
 
 ### 3.2. Veri
 
-**Klipler.** Beş yapımdan altı klip kullanıldı. Yapımlar ve kliplerin resmî YouTube kanallarından alınması ve veri kullanım koşulları bölüm 3.2.3'te ele alınır.
+**Klipler.** Beş yapımdan altı klip kullanıldı. Yapımlar ve kliplerin resmî YouTube kanallarından alınması ve veri kullanım koşulları bölüm 3.2.1'de ele alınır.
+
+*Tablo 2: Klipler, kümeleri ve boşluk sayıları.*
 
 | Klip | Yapım | Küme | Boşluk sayısı† |
 |---|---|---|---|
@@ -97,6 +103,8 @@ Film sesli betimlemesinin otomatik üretimi için MAD veri kümesi (Soldan vd., 
 
 **Altın (referans) veri: hibrit insan + gümüş.** Kılavuz (`docs/etiketleme_kilavuzu.md`, v1.0) üç etiket türü tanımlar: referans betimleme (boşluk başına, hece bütçeli), karakter/konuşmacı etiketi (Katman A: konuşma segmenti; Katman B: boşluk), ses olayı etiketi (16 Türkçe etiketlik kapalı küme). Altı klip için 164 konuşma segmenti (4'ü Whisper halüsinasyonu), 137 betimleme boşluğu (25'i betimlenecek bir şey olmayan `(boş)` boşluk) ve 35 ses olayı etiketlendi. **Etiketlemenin tamamı insan tarafından yapılamadı:** `sivas_900` ve `bavul` klipleri tamamen insan (yürütücü) etiketidir; `sivas_3000`'in ilk 7 segmenti ile 6 S3 referans boşluğu ve `teamul`'un 3 S3 referans boşluğu da insan etiketidir. Geri kalan hücreler zaman yetmediği için Gemini 3.1 Pro (Vertex) ile "gümüş" etiket olarak dolduruldu (`docs/plans/2026-12-22-silver-vlm-etiketleme.md`); insan hücrelerine dokunulmadı, her kayıtta `source` alanı (`human` / `silver_vlm`) vardır, gümüş etiketler kılavuz kurallarına göre doğrulandı (hece aşımı, kanonik ad) ancak insan denetiminden geçmedi.
 
+*Tablo 3: Altın verideki insan ve gümüş etiket sayıları.*
+
 | Etiket türü | İnsan | Gümüş (Gemini 3.1 Pro) |
 |---|---:|---:|
 | Transkript metni ve konuşmacı | 70 | 94 |
@@ -112,7 +120,7 @@ Film sesli betimlemesinin otomatik üretimi için MAD veri kümesi (Soldan vd., 
 
 - Klipler, yapımların resmî olarak yayımlanan YouTube kayıtlarından akademik, ticari olmayan bir değerlendirme için alınmıştır (Sivas için sahibi Kaan Müjdeci'nin resmî kanalı). Videolar GitHub deposuna **yüklenmemiştir**; etiketler videosuz, yalnızca YouTube kimliği ve başlangıç saniyesiyle birlikte `tvacc-tr-ad-v1` veri paketi olarak GitHub deposundaki `dataset/` klasöründe paylaşılır (6 klip, 990 sn, 164 segment, 137 boşluk, 35 ses olayı; CC BY-NC 4.0; atıf: Akbayrak, 2026). Videoların indirme komutları pakette verilmiştir; kadro fotoğrafları pakette yoktur.
 - Kadro fotoğrafları basın ve dış kaynaklardan toplanmış olup depoya girmez (`.gitignore`); yalnızca `cast.json` (ad, oyuncu, hitaplar, görünüm notu) depoda yer alır. Fotoğraflar yalnızca yüz kümelerini adlandırmak için yerelde kullanıldı.
-- Kişisel veri: Çalışma oyuncuların ve yapım ekibinin herkese açık görüntülerini işler; yüz vektörleri yerelde hesaplanır ve depoya konmaz. Üçüncü kişilerden toplanan tek veri insan puanlamasıdır (bir ikinci puanlayıcı); puanlayıcı kimliği raporda adla anılmaz, yalnızca "P2" denir. Uzman ve ikinci puanlayıcı ile yürütülen puanlama için etik kurul gerekmediği ders sorumlusundan teyit edilmiştir (görev #5).
+- Kişisel veri: Çalışma oyuncuların ve yapım ekibinin herkese açık görüntülerini işler; yüz vektörleri yerelde hesaplanır ve depoya konmaz. Üçüncü kişilerden toplanan tek veri insan puanlamasıdır (bir ikinci puanlayıcı); puanlayıcı kimliği raporda adla anılmaz, yalnızca "P2" denir. Yürütücü ve ikinci puanlayıcı ile yapılan puanlama için etik kurul gerekmediği ders sorumlusundan teyit edilmiştir (görev #5).
 - Küçük kullanıcı değerlendirmesi (görev #48) yapılmamıştır: dışarıdan katılımcı bulmak ve oturumları yürütmek için süre yetmemiştir (proje etik kurul onayı gerektirmemektedir). Bu nedenle bu raporda kullanıcıdan toplanmış veri yoktur.
 - Kullanılan tüm yazılım araçları açık kaynak veya hizmet sağlayıcının şartlarına uygun ücretli API'lerdir (görev #4).
 
@@ -120,9 +128,9 @@ Film sesli betimlemesinin otomatik üretimi için MAD veri kümesi (Soldan vd., 
 
 Genel akış Şekil 1'dedir.
 
-![Şekil 1: Sistem mimarisi. Video, sol kolonda boşluk tespiti, karakter bağlama, sahne betimleme, uzunluk kontrollü sıkıştırma, sesli betimleme ve SRL değerlendirmesine; sağ kolonda konuşma tanıma, özel isim düzeltme, ses olayı etiketleme ve ayrıntılı altyazıya akar. Kesikli oklar iki hat arasındaki diyalog bağlarını (isimler, diyalog bağlamı, konuşmacı adları) gösterir. Mavi kutular ana araştırma katkılarıdır.](../basvuru/sistem_mimarisi.png)
+Şekil 1, sistemin modül yapısını ve hatlar arası bağları gösterir. Şekil başvuru belgesindeki tasarımdır; sıkıştırma kutusundaki TURNA çalışan hatta bağlanmamıştır, sığdırmayı DeepSeek yapar (bölüm 3.3.7). Kaynak: `docs/basvuru/sistem_mimarisi.png`.
 
-Şekil 1, sistemin modül yapısını ve hatlar arası bağları gösterir. Kaynak: `docs/basvuru/sistem_mimarisi.png`.
+![Şekil 1: Sistem mimarisi. Video, sol kolonda boşluk tespiti, karakter bağlama, sahne betimleme, uzunluk kontrollü sıkıştırma, sesli betimleme ve SRL değerlendirmesine; sağ kolonda konuşma tanıma, özel isim düzeltme, ses olayı etiketleme ve ayrıntılı altyazıya akar. Kesikli oklar iki hat arasındaki diyalog bağlarını (isimler, diyalog bağlamı, konuşmacı adları) gösterir. Mavi kutular ana araştırma katkılarıdır.](../basvuru/sistem_mimarisi.png)
 
 #### 3.3.1. Konuşma tanıma ve konuşmacı ayrımı
 
@@ -134,7 +142,7 @@ WhisperX (Bain vd., 2023; Whisper: Radford vd., 2023) ile kelime düzeyinde zama
 
 #### 3.3.3. Ses olayı etiketleme
 
-`src/tvacc/audio_events.py`: AudioSet (Gemmeke vd., 2017) üzerinde eğitilmiş Audio Spectrogram Transformer (AST; Gong vd., 2021) 1 sn'lik pencerelerde çalışır; sonuçlar kapalı bir Türkçe etiket kümesine eşlenir. Müzik, kapı, yağmur ve gülme yakalanır; bağırma ve fısıltı skorları düşüktür (bölüm 4.3). Altyazıda etiketler köşeli parantezle gösterilir.
+`src/tvacc/audio_events.py`: AudioSet (Gemmeke vd., 2017) üzerinde eğitilmiş Audio Spectrogram Transformer (AST; Gong vd., 2021) 1 sn'lik pencerelerde çalışır; sonuçlar kapalı bir Türkçe etiket kümesine eşlenir. Küme müzik, kapı, yağmur, gülme, bağırma ve fısıltının da olduğu 16 etiketten oluşur. Başarım düşüktür: testte F1 0,21'dir (bölüm 3.11), bağırma ve fısıltı skorları da düşüktür (bölüm 4.3). Altyazıda etiketler köşeli parantezle gösterilir.
 
 #### 3.3.4. İki aşamalı sahne betimleme
 
@@ -166,6 +174,8 @@ Betimleme boşluk hece bütçesini aşarsa kısaltılır. Dört yöntem karşıl
 2. `llm_fit` (taban): DeepSeek (`deepseek-chat`) hedef hece sayısına kısaltır; sayaç ölçer, aşarsa en çok 2 yeniden deneme.
 3. `llm_best_of_n` (taban): tek çağrıda 5 aday; sığan en uzun aday seçilir.
 4. `turna_m3`: TURNA (Uludoğan vd., 2024; 1,1 milyar parametre) LoRA (Hu vd., 2022) ile ince ayarlanmıştır (bf16, r=16, EOS düzeltmeli); yerel çalışır, API çağrısı yoktur. Eğitim verisi: DeepSeek ile üretilmiş hece etiketli sentetik sıkıştırma çiftleri (1347 çift; geçerli 1174; süzüldükten sonra 891; 797 eğitim/94 doğrulama).
+
+Çalışan hat 2. yöntemi (DeepSeek) kullanır ve yalnız hece hedefini aşan metni kısaltır. `turna_m3` hatta bağlanmamıştır; yalnız AS3 deneyinde (bölüm 3.9) ölçülmüştür.
 
 #### 3.3.8. Seslendirme ve yerleştirme
 
@@ -199,6 +209,8 @@ Ortam kuruldu (WhisperX, pyannote, InsightFace, edge-tts + Piper, OpenAI uyumlu 
 
 Altı bileşen (transkript, boşluk, taban betimleme, hece sığdırma, TTS yerleştirme, altyazı) sırayla kuruldu. KAPI 1 denemesi `yerdekiler` klibinde tek komutla çalıştırıldı:
 
+*Tablo 4: KAPI 1 denemesinin adımları ve süreleri (`yerdekiler`).*
+
 | Adım | Süre (sn) | Sonuç |
 |---|---:|---|
 | Transkript (WhisperX + pyannote) | 274,8 | 6 segment, 20 konuşma bölgesi |
@@ -217,6 +229,8 @@ Teknik ölçütlerin hepsi karşılandı. Ancak kullanıcı (yazar) videoyu izle
 
 Kök neden analizi 11 maddede görsel model 5, yazar 5, tasarım (zamanlama) 1 olarak dağıldı. Alınan kararlar:
 
+*Tablo 5: KAPI 1 sonrasında alınan kararlar.*
+
 | Karar | Gerekçe / sonuç |
 |---|---|
 | Boşluk başına tek özet; devretme ≤10 sn; hece hedefi kapasitenin %70'i | Olaylar geç ve sırasız anlatılıyordu |
@@ -228,15 +242,17 @@ Kök neden analizi 11 maddede görsel model 5, yazar 5, tasarım (zamanlama) 1 o
 
 Yazar seçiminde (Sivas olay yakalama, tek koşu): DeepSeek dört koşuda 0,55–0,70 (ort. 0,64); Gemini 3.1 Pro 0,60; Claude 0,55; Qwen 0,50; GLM-5.2 0,55; Kimi-K3 0,50; DeepSeek-V4-Pro 0,50 (metne `K1`/`K13` kimliklerini sızdırdı). GLM-5.3 kullanılamadı (düşünme kapatılamıyor, 16k sınırında yanıt kesiliyor). Yerdekiler kontrol listesi hakem puanı KAPI 1 videosunda 1,5 iken son hatta 5,3'tür (w7). Bu puanlar tek koşu ve tek yazar–hakem düzeneğidir; kesin üstünlük göstermez.
 
-Son hat (2026-12-08, "başlangıç için yeterli"): sık video günlüğü + önem işareti → Gemini 3.1 Pro yazar (Vertex) → DeepSeek fit.
+Son hat (2026-12-08, "başlangıç için yeterli"): sık video günlüğü + önem işareti → Gemini 3.1 Pro yazar (Vertex) → DeepSeek fit. Bu, bölüm 3.7'deki S2 (güncel) sistemidir. Ablasyonda ve uçtan uca kıyasta kullanılan `tam` koşusu ise Aşama 1'de video günlüğü yerine kare dizisi kullanır (bölüm 3.11).
 
 ### 3.7. S3: Metrik ve insan değerlendirmesi
 
 Ayrıntı: `docs/rapor/s3_insan_degerlendirme.md`.
 
-**Düzen.** Üç test klibinde (76 boşluk) üç sistem karşılaştırıldı: **S0 taban** (tek aşamalı betimleme, Qwen), **S1 ara** (kare günlüğü + DeepSeek yazar), **S2 güncel** (sık video günlüğü + önem + Gemini yazar). 76×3 = 228 satır, sistem adı gizli, karışık sıra.
+**Düzen.** Üç test klibinde (76 boşluk) üç sistem karşılaştırıldı: **S0 taban** (tek aşamalı betimleme, Qwen3-VL-Plus), **S1 ara** (Gemini 3.1 Pro ile kare günlüğü + DeepSeek yazar), **S2 güncel** (Gemini 3.1 Pro ile sık video günlüğü + önem + Gemini yazar). 76×3 = 228 satır, sistem adı gizli, karışık sıra.
 
-**İnsan puanlaması: plan ve gerçekleşen.** Plan: tüm 228 satırı birinci puanlayıcı olarak proje yürütücüsü (bundan sonra "yürütücü"; kendi sistemlerini puanladığı için yanlılık riski vardır, bkz. 4.3), ikinci kişi 20+25 boşluğu puanlayacaktı. Gerçekleşen: 21 satırlık ön denemeden sonra iki kural netleştirildi (tamamen yanlış cümlede Önem 1; Anlaşılırlık yalnız dil/açıklık). Uzman zaman kısıtıyla 36 satırda (12 boşluk: Bavul 8, Sivas 4) durdu; Teamül'de insan puanı yoktur. İkinci puanlayıcı Bavul'dan 24 satırı puanladı. Kalan satırlar yalnızca LLM paneli tarafından puanlandı.
+**İnsan puanlaması: plan ve gerçekleşen.** Plan: tüm 228 satırı birinci puanlayıcı olarak proje yürütücüsü (bundan sonra "yürütücü"; kendi sistemlerini puanladığı için yanlılık riski vardır, bkz. 4.3), ikinci kişi 20+25 boşluğu puanlayacaktı. Gerçekleşen: 21 satırlık ön denemeden sonra iki kural netleştirildi (tamamen yanlış cümlede Önem 1; Anlaşılırlık yalnız dil/açıklık). Yürütücü zaman kısıtıyla 36 satırda (12 boşluk: Bavul 8, Sivas 4) durdu; asıl puanlamada Teamül'de insan puanı yoktur (ön denemede 3 Teamül boşluğu puanlanmıştır). İkinci puanlayıcı Bavul'dan 24 satırı puanladı. Kalan satırlar yalnızca LLM paneli tarafından puanlandı.
+
+*Tablo 6: İki insan puanlayıcı arasındaki uyuşma (Krippendorff α).*
 
 | Boyut | Ön deneme α (21 satır) | Asıl α (24 satır) |
 |---|---|---|
@@ -247,7 +263,9 @@ Ayrıntı: `docs/rapor/s3_insan_degerlendirme.md`.
 
 Asıl puanlamada hiçbir boyut 0,67'ye ulaşmadı; insanlar arası uyuşma orta ila düşüktür. Bu yüzden sistem karşılaştırması kesin sıralama değil, yönlendirici bulgudur.
 
-**Sistem karşılaştırması** (yürütücü, 36 satır, her sistem 12 satır):
+**Sistem karşılaştırması.** Yürütücünün puanları Tablo 7'de, ikinci puanlayıcının puanları Tablo 8'dedir.
+
+*Tablo 7: Yürütücünün sistem puanları (36 satır, sistem başına 12 satır).*
 
 | Sistem | Doğruluk | Önem | Anlaşılırlık | En iyi seçilme (12 boşluk) |
 |---|---|---|---|---|
@@ -255,9 +273,23 @@ Asıl puanlamada hiçbir boyut 0,67'ye ulaşmadı; insanlar arası uyuşma orta 
 | S1 Ara | 4,33 | 3,58 | 3,33 | 5 |
 | S2 Güncel | 3,75 | 3,25 | 2,67 | 4 |
 
-Beklenenin aksine en gelişmiş sistem (S2) bu örneklemde üstünlük göstermedi: S1 Doğruluk, Önem ve En iyi seçiminde önde, S2 Anlaşılırlıkta en düşüktür. Farklar çoğunlukla 0,5 puan civarındadır ve 12 boşluk ile düşük α'da anlamlı sayılamaz. Olası bir neden S2'nin daha uzun ve yoğun cümleler üretmesidir; bu neden sınanmamıştır.
+Beklenenin aksine en gelişmiş sistem (S2) yürütücünün puanlarında üstünlük göstermedi: S1 Doğruluk, Önem ve En iyi seçiminde önde, S2 Anlaşılırlıkta en düşüktür. Farklar çoğunlukla 0,5 puan civarındadır ve 12 boşluk ile düşük α'da anlamlı sayılamaz. Olası bir neden S2'nin daha uzun ve yoğun cümleler üretmesidir; bu neden sınanmamıştır.
+
+P2'nin puanlarında iki aşamalı sistemler (S1 ve S2) üç boyutta da tek aşamalı S0'ın üzerindedir; S2'nin Anlaşılırlıkta en düşük olduğu bulgusu P2'de yinelenmez.
+
+*Tablo 8: İkinci puanlayıcının (P2) sistem puanları (24 satır, sistem başına 8 Bavul boşluğu).*
+
+| Sistem | Doğruluk | Önem | Anlaşılırlık | En iyi seçilme (8 boşluk) |
+|---|---|---|---|---|
+| S0 Taban | 3,50 | 3,25 | 3,50 | 2 |
+| S1 Ara | 4,63 | 4,25 | 4,13 | 4 |
+| S2 Güncel | 4,50 | 3,75 | 4,00 | 2 |
+
+**Ortak puanlanan boşluklar (keşifsel).** İki kişinin de puanladığı 15 boşlukta (8 Bavul boşluğu ile 7 ön deneme boşluğu) iki puanın ortalaması alındığında Doğruluk S0'da 3,07, S1'de 4,40, S2'de 4,47'dir (eşleştirilmiş tam Wilcoxon: S0–S1 p=0,019; S0–S2 p=0,004). Önem 3,00 / 3,57 / 3,73'tür (S0–S1 p=0,27; S0–S2 p=0,022); Anlaşılırlıkta fark yoktur (p≥0,52). S1 ile S2 hiçbir boyutta ayrışmaz (p≥0,48). Bu, iki aşamalı hat lehine bir işarettir, kanıt değildir: 7 boşluk eski rubrikle puanlanmıştır; dokuz karşılaştırmalık Bonferroni düzeltmesinden sonra (eşik 0,0056) yalnız S0–S2 Doğruluk farkı anlamlı kalır; S0 ile S1 arasında yalnız aşama sayısı değil görsel model de değişir (Qwen3-VL-Plus yerine Gemini 3.1 Pro). Kaynak: `data/annotations/` altındaki S3 puan dosyaları.
 
 **Otomatik metrikler** (76 boşluk veya 12 boşluk; ayrıntı ve dipnotlar `s3_insan_degerlendirme.md`):
+
+*Tablo 9: S3 sistemlerinin otomatik ölçümleri.*
 
 | Ölçüt | S0 | S1 | S2 |
 |---|---|---|---|
@@ -276,11 +308,11 @@ Beklenenin aksine en gelişmiş sistem (S2) bu örneklemde üstünlük gösterme
 
 Şekil 3, ara sistemin Doğruluk ve Önem'de önde olduğunu ve hiçbir boyutta α'nın 0,67 eşiğine ulaşmadığını gösterir. Kaynak: `data/annotations/s3_puanlama_faruk.xlsx`, `s3_puanlama_puanlayici2.xlsx`.
 
-**LLM hakem bulgusu.** Gemini (video gören), Qwen-VL (kare gören) ve Claude 228 satırı puanladı; dördüncü hakem GLM-4.6V HTTP 429 nedeniyle hiç yanıt vermedi (olumsuz bulgu; denemeler iki kez yapıldı). Uzman–hakem α değerleri Doğruluk 0,10–0,42, Önem 0,27–0,42, Anlaşılırlık −0,50…0,15, En iyi ≤0'dır; hakemler Anlaşılırlığa 4–4,9 vererek ayırt etmez. Hiç biri 0,67'ye yaklaşmadığından **LLM paneli sistem karşılaştırmasında kullanılmadı**; bu, LLM hakemin bu görevde güvenilir olmadığına dair olumsuz bir bulgudur. Gemini S2'nin yazarıdır (öz-tercih riski). Ön denemede Gemini–Faruk α Doğruluk'ta 0,62'ye çıkmıştı (7 çağrı, 21 satır): kare gören hakemler S2'yi sistematik düşük puanlarken video gören Gemini Doğruluk'ta öne çıktı; tam koşu için koşul "α≥0,67" sağlanmadı.
+**LLM hakem bulgusu.** Gemini (video gören), Qwen-VL (kare gören) ve Claude 228 satırı puanladı; dördüncü hakem GLM-4.6V HTTP 429 nedeniyle hiç yanıt vermedi (olumsuz bulgu; denemeler iki kez yapıldı). Yürütücü–hakem α değerleri Doğruluk 0,10–0,42, Önem 0,27–0,42, Anlaşılırlık −0,50…0,15, En iyi ≤0'dır; hakemler Anlaşılırlığa 4–4,9 vererek ayırt etmez. Hiçbiri 0,67'ye yaklaşmadığından **LLM paneli sistem karşılaştırmasında kullanılmadı**; bu, LLM hakemin bu görevde güvenilir olmadığına dair olumsuz bir bulgudur. Gemini S2'nin yazarıdır (öz-tercih riski). Ön denemede Gemini–Faruk α Doğruluk'ta 0,62'ye çıkmıştı (7 çağrı, 21 satır): kare gören hakemler S2'yi sistematik düşük puanlarken video gören Gemini Doğruluk'ta öne çıktı; tam koşu için koşul "α≥0,67" sağlanmadı.
 
 ### 3.8. AS4: otomatik metrikler ve SRL metriği
 
-**Spearman korelasyonları** (36 satır):
+*Tablo 10: Otomatik metriklerin yürütücü puanlarıyla Spearman korelasyonu (36 satır).*
 
 | Metrik | Doğruluk ρ | Önem ρ | Anlaşılırlık ρ |
 |---|---|---|---|
@@ -305,6 +337,8 @@ Referans tabanlı metrikler Önem'i yakalarken Doğruluk'u yakalayamaz; tek insa
 
 **İkinci insan referansı ve insan–insan tavanı (#21).** İkinci puanlayıcı 19 boşluk için bağımsız referans yazdı (`teamul #15` için "1 sn'lik betimlenecek şey bulamadım" notuyla `(boş)`).
 
+*Tablo 11: İnsan–insan tavanı: yürütücü ve P2 referanslarının birbirine karşı puanı.*
+
 | Dilim | Boşluk | SRL V0 F1 | BLEU-4 | chrF3 | BERTScore F1 |
 |---|---:|---:|---:|---:|---:|
 | Ana küme | 12 | 0,353 | 0,056 | 0,404 | 0,675 |
@@ -315,13 +349,13 @@ Referans tabanlı metrikler Önem'i yakalarken Doğruluk'u yakalayamaz; tek insa
 
 Şekil 5, sistemlerin insan tavanının altında kaldığını ve BLEU-4'ün insanlar arasında bile çok düşük olduğunu gösterir. Kaynak: `data/processed/s3_coklu_referans.json`.
 
-İki insan arasındaki SRL F1 tavanı 0,35–0,60'tır; güncel sistemin (S2) SRL F1'i ana kümede 0,17 (tavan 0,35), ön denemede 0,35 (tavan 0,58), birleşik 19 boşlukta 0,25'tir (tavan 0,44); yani tavanın yaklaşık %48–61'i düzeyindedir. Referans, puanları veren yürütücüden farklı bir kişinin referansına geçince chrF3 düşerken SRL V0 ana kümede yükselir (Önem ρ +0,33 → +0,50); bu öz-referans yanlılığına karşı bir sağlamlık bulgusudur. Çoklu-referans (`coklu_max`) ile tekil Faruk referansı arasındaki fark bootstrap GA'larında sıfırı keser. İkinci referans yalnızca S3 kümesi (12+7 boşluk) için vardır.
+İki insan arasındaki SRL F1 tavanı 0,35–0,58'dir; güncel sistemin (S2) SRL F1'i ana kümede 0,17 (tavan 0,35), ön denemede 0,35 (tavan 0,58), birleşik 19 boşlukta 0,24'tür (tavan 0,44); yani tavanın yaklaşık %48–61'i düzeyindedir. Referans olarak, puanları veren yürütücününki yerine P2'ninki kullanılınca SRL V0'ın Önem ilişkisi (ρ) ana kümede +0,33'ten +0,50'ye yükselir, ama ön denemede +0,71'den +0,38'e, birleşik kümede +0,53'ten +0,46'ya düşer; chrF3 üç kümede de düşer (birleşik kümede +0,56'dan +0,45'e). Yani SRL V0'ın öz-referans yanlılığına karşı sağlamlığı yalnız ana kümede görülmüştür, genel bir bulgu değildir. Çoklu-referans (`coklu_max`) ile tekil Faruk referansı arasındaki fark bootstrap GA'larında sıfırı keser. İkinci referans yalnızca S3 kümesi (12+7 boşluk) için vardır.
 
 ### 3.9. AS3 (M3): LLM ve damıtılmış TURNA karşılaştırması
 
 Ayrıntı: `docs/rapor/as3_m3_deney.md`. **Düzen.** Üç test klibi, 76 dolu boşluk, 49'u taşan. Tüm modeller ve ayarlar deney öncesi donduruldu; dört yöntem aynı girdi ve hece bütçesiyle koştu (Edge TTS, kadın sesi, en çok 1,2×). Toplam 130 DeepSeek çağrısı. TURNA yerel, 0 çağrı.
 
-**Taşan boşluklar (n=49):**
+*Tablo 12: Taşan boşluklarda (n=49) dört sığdırma yöntemi.*
 
 | Ölçüt | `tts_only` (taban) | `llm_fit` | `llm_best_of_n` | `turna_m3` |
 |---|---|---|---|---|
@@ -345,6 +379,8 @@ Ayrıntı: `docs/rapor/as3_m3_deney.md`. **Düzen.** Üç test klibi, 76 dolu bo
 
 Ayrıntı: `docs/rapor/m3_sikistirma_stratejileri.md`. 49 taşan boşluk × 3 yöntem = 147 çıktı, altı strateji ve bir anlam-kayması bayrağıyla etiketlendi: kural/biçimbilim dedektörü (`compress_ops.py`) + bir LLM dilbilgisi hakemi; 17 çapraz uyarı tek tek incelendi, etiket hatası bulunmadı. İki katmanın da aynı model ailesine dayanması nedeniyle etiketler insanca doğrulanmamıştır (sınırlılık).
 
+*Tablo 13: Taşan 49 boşlukta sıkıştırma stratejileri ve anlam korunumu.*
+
 | Strateji / ölçüt | `llm_fit` | `llm_best_of_n` | `turna_m3` |
 |---|---|---|---|
 | Ekle yoğunlaştırma | %57,1 | %42,9 | %8,2 |
@@ -360,7 +396,7 @@ Bulgu: Büyük LLM'ler Türkçeye özgü eklemeli yoğunlaştırma ve zarf-fiil 
 
 ### 3.11. M1 ve M2 uygulaması; AS1 ve AS2
 
-**M1 yüz kümeleme ve ad eşleme (#33).** InsightFace (GPU, 2 kare/sn) ile 6 klipte yüz kümeleri çıkarıldı. Adlı yüz tespiti (kadro fotoğrafıyla eşleşen/toplam): `cd` 330/381, `sivas_900` 139/236, `teamul` 102/274, `sivas_3000` 52/318; `yerdekiler` ve `bavul` 0 (kadro fotoğrafı yok). Eşikler elle belirlenmiştir; altın etiketlerle ayarlanması bekliyor.
+**M1 yüz kümeleme ve ad eşleme (#33).** InsightFace (GPU, 2 kare/sn) ile 6 klipte yüz kümeleri çıkarıldı. Adlı yüz tespiti (kadro fotoğrafıyla eşleşen/toplam): `cd` 330/381, `sivas_900` 139/236, `teamul` 102/274, `sivas_3000` 52/318; `yerdekiler` ve `bavul` 0 (kadro fotoğrafı yok). Eşikler elle belirlenmiştir; altın etiketlerle yapılan tarama kazanç getirmemiştir (aşağıda, AS1).
 
 **Diyalogdan adlandırma (#34).** Kural tabanlı; 15 birim test. Üç geliştirme klibi için `dialogue_names.json` üretildi.
 
@@ -368,7 +404,7 @@ Bulgu: Büyük LLM'ler Türkçeye özgü eklemeli yoğunlaştırma ve zarf-fiil 
 
 **Aktif konuşmacı ve adlı altyazı (#36).** Adlı konuşmacı oranları: `sivas_900` 4/4, `cd` 3/4, `teamul` 2/3, `yerdekiler` 1/2, `sivas_3000` 0/1, `bavul` 0/3. `cd` içinde SPEAKER_03'te Emre/Duygu çakışması vardır; `sivas_900`'de bir ad iki konuşmacıya düşebilmiştir.
 
-**M2 (#42).** `cd` klibinde 3 boşlukta üç varyant (a: yok, b: yakın, c: adlı+geniş) karşılaştırıldı: sızan K-kodu sayısı a/b varyantlarında 2, c'de 0; adlı betimleme 0 → 2. Örnek çok küçüktür (tek klip, 3 boşluk). Bilinen açık kusur: yazar model (qwen-plus) betimleme metnine `K1`/`K5` kimliklerini sızdırmaktadır; düzeltme betimleme birimine devredilmiştir (K-kodu düzeltmesi, sonradan giderildi: yazar çıktısında `K<sayı>` kodu görülürse yazara bir kez yeniden yazdırılır, yine kalırsa kişi tanımıyla deterministik değiştirme yapılır (`tests/test_kcode.py`). `cd` a/b koşularında 4 sızıntının 4'ü yeniden yazımla düzeldi. Yan etki: yeniden yazım içeriği değiştirebilir (b #0 "su döküyor" → "yemeğe bakıyor")).
+**M2 (#42).** `cd` klibinde 3 boşlukta üç varyant (a: yok, b: yakın, c: adlı+geniş) karşılaştırıldı: sızan K-kodu sayısı a/b varyantlarında 2, c'de 0; adlı betimleme 0 → 2. Örnek çok küçüktür (tek klip, 3 boşluk). Yazar model (qwen-plus) betimleme metnine `K1`/`K5` kimliklerini sızdırıyordu; kusur sonradan giderildi: yazar çıktısında `K<sayı>` kodu görülürse yazara bir kez yeniden yazdırılır, yine kalırsa kişi tanımıyla deterministik değiştirme yapılır (`tests/test_kcode.py`). `cd` a/b koşularında 4 sızıntının 4'ü yeniden yazımla düzeldi. Yan etki: yeniden yazım içeriği değiştirebilir (b #0 "su döküyor" → "yemeğe bakıyor").
 
 ![Şekil 7: Klip başına yüz tespiti sayısı ve kadro eşlemesiyle adı bulunan tespit oranı.](sekiller/yuz_kumeleme.png)
 
@@ -380,7 +416,7 @@ Bulgu: Büyük LLM'ler Türkçeye özgü eklemeli yoğunlaştırma ve zarf-fiil 
 
 **AS1 (#37): karakter adlandırma kaynağı.** Ayrıntı: `docs/rapor/as1_karakter.md`, sayılar `data/processed/as1_results.json`. Koşullar: (a) yalnız diyalog (M1 kural tabanlı adlandırma), (b) yalnız kadro fotoğrafı (yüz kümesi + tek yüz aktif konuşmacı), (c) birleşim. Her altın konuşma segmenti, en çok zaman örtüşen sistem segmentiyle eşlenir; kapsam = ad verilen/tüm, kesinlik = doğru/verilen, duyarlılık = doğru/tüm. "Altın girdi" koşulunda sistem transkripti ve diarizasyonu yerine altın metin ve segment sınırları verilir (kusursuz diarizasyon, ad yok). MATCH_SIM/MATCH_MARGIN eşikleri yalnız geliştirme kliplerinde tarandı; 0,40–0,55 aralığında sonuç düz çıktı (seçilen 0,55/0,10, test sonuçları varsayılanla birebir aynı), yani eşik ayarı bir kazanım getirmedi.
 
-*Ana tablo, yalnız insan etiketleri* (sivas_900, sivas_3000 ve bavul; 67 segment):
+*Tablo 14: AS1 ana sonucu: konuşmacı adlandırma, yalnız insan etiketleri (`sivas_900`, `sivas_3000` ve `bavul`; 67 segment).*
 
 | Koşul | Kapsam | Kesinlik | Duyarlılık | F1 |
 |---|---|---|---|---|
@@ -392,11 +428,13 @@ Bulgu: Büyük LLM'ler Türkçeye özgü eklemeli yoğunlaştırma ve zarf-fiil 
 
 Boşlukta görünen karakter (insan, 64 altın ad): (b) kesinlik 1,00, duyarlılık 0,17, F1 0,29 (yalnız fotoğraflı karakterlerde 0,51); (c) 1,00 / 0,19 / 0,32 (fotoğraflı 0,55). *Gümüş etiketlere karşı (yalnız bilgi amaçlı, 90 segment, 4 klip):* (a) F1 0,45, (b) 0,65, (c) 0,66; altın girdili (c) 0,82. Gümüş değerler insan değerlerinden belirgin iyimserdir; ancak insan kümesi tek klibe (sivas_900, 53 segment) dayandığından fark etiket kalitesinden ayrıştırılamaz ve gümüş etiketler Gemini kaynaklıdır.
 
-Bulgular: (1) Birleşim kapsamı artırır (0,48 → 0,79) ancak insan alt kümesinde kesinliği düşürür (0,31 → 0,19); yanlış kimlik fazladan kimlikten kötü olduğundan (c) bu kümede varsayılan olarak savunulamaz. (2) Altın transkript ve diarizasyon, diyalog adlandırmasında kesinliği 0,24'ten 0,69'a çıkarır (kapsam düşer); darboğaz adlandırma kuralları değil ASR ve konuşmacı ayrımıdır. (3) Yüz kesinliği yüksek, duyarlılık düşüktür: karakterlerin çoğunun fotoğrafı yoktur. Test insan alt kümesi (14 segment) yalnızca betimleyicidir: (a), (b), (c) hiç doğru ad üretmemiştir.
+Bulgular: (1) Birleşim kapsamı artırır (0,48 → 0,79) ancak insan alt kümesinde kesinliği düşürür (0,31 → 0,19); yanlış kimlik fazladan kimlikten kötü olduğundan (c) bu kümede varsayılan olarak savunulamaz. (2) Altın transkript ve diarizasyon, diyalog adlandırmasında kesinliği 0,24'ten 0,69'a çıkarır (kapsam düşer); yani ASR ve konuşmacı ayrımı hataları yanlış ad üretir. Ancak altın girdiyle bile 67 segmentin yalnız 11'i doğru adlandırılır (duyarlılık (a)'da 0,10'dan 0,16'ya, (c)'de 0,15'ten 0,16'ya çıkar). Asıl sınır bu nedenle adlandırmanın kendisidir; olası nedenler diyalogda adın az geçmesi, kadro fotoğrafı eksikliği ve aktif konuşmacı sezgisinin hatalarıdır. (3) Yüz kesinliği yüksek, duyarlılık düşüktür: karakterlerin çoğunun fotoğrafı yoktur. Test insan alt kümesi (14 segment) yalnızca betimleyicidir: (a), (b), (c) hiç doğru ad üretmemiştir.
 
 *Hata örnekleri ((c)):* `sivas_900` 10,0 sn "Ne oldu lan?": altın Öğretmen, sistem Aslan (ekrandaki tek yüz dinleyen Aslan olduğundan aktif konuşmacı sezgisi öğretmenin konuşmacı kimliğini Aslan kümesine bağlar; öğretmenin 22 segmenti Aslan diye adlandırıldı). `sivas_3000` 131,9 sn: altın Baba, sistem Şahin (Baba'nın fotoğrafı yok; neden ayrıca doğrulanmadı). `cd` 26,7 sn: altın Duygu, sistem Emre (çok kişili sahnede çakışan repliklerde diarizasyon karışmış olabilir; doğrulanmadı).
 
-**AS2 (#43) ve modül çıkarma ablasyonu (#45).** Aynı 6 klip ve 137 boşlukta, aynı model ve bayraklarla yalnız koşul değiştirilerek beş koşul karşılaştırıldı (tek koşu): `tam` (M1 yüz/kadro adları ve işaretli kareler, M2 yakın diyalog bağlamı, M3 hece sığdırma), `m2siz` (diyalog bağlamı yok), `genis` (geniş diyalog bağlamı), `m1siz` (karakter adı ve işaret yok), `m3suz` (sığdırma öncesi yazar metni, `betimleme_ham`; ayrı koşu değildir). Sonuçlar `data/processed/eval_systems.json` (`abl:*`, `eslesmis_tam_vs`) ve `docs/rapor/s5_karsilastirma.md` içindedir. Tablo insan alt kümesindedir (43 dolu, 13 boş boşluk); son sütun chrF farkıdır (koşul − `tam`, eşleştirilmiş Wilcoxon).
+**AS2 (#43) ve modül çıkarma ablasyonu (#45).** Aynı 6 klip ve 137 boşlukta, aynı model ve bayraklarla yalnız koşul değiştirilerek beş koşul karşılaştırıldı (tek koşu): `tam` (M1 yüz/kadro adları ve işaretli kareler, M2 yakın diyalog bağlamı, DeepSeek ile M3 hece sığdırma), `m2siz` (diyalog bağlamı yok), `genis` (geniş diyalog bağlamı), `m1siz` (karakter adı ve işaret yok), `m3suz` (sığdırma ve ekran yazısı ekleme öncesi yazar metni, `betimleme_ham`; ayrı koşu değildir). Koşulların tümü Aşama 1'de video günlüğü değil kare dizisi kullanır, çünkü yüz işaretleme (`--mark-faces`) yalnız karelerle çalışır; bu yönüyle 3.6'daki son hattan ayrılırlar. Sonuçlar `data/processed/eval_systems.json` (`abl:*`, `eslesmis_tam_vs`) ve `docs/rapor/s5_karsilastirma.md` içindedir. Tablo insan alt kümesindedir (43 dolu, 13 boş boşluk); son sütun chrF farkıdır (koşul − `tam`, eşleştirilmiş Wilcoxon).
+
+*Tablo 15: Ablasyon sonuçları (insan alt kümesi: 43 dolu, 13 boş boşluk).*
 
 | Koşul | Doldurma | Doğru susma | Hece sığma | chrF | BERTScore F1 | SRL F1 | chrF farkı (koşul − tam), Wilcoxon p |
 |---|---|---|---|---|---|---|---|
@@ -410,7 +448,7 @@ Bulgular: (1) Birleşim kapsamı artırır (0,48 → 0,79) ancak insan alt küme
 
 BERTScore farklarının hiçbiri anlamlı değildir (p≥0,10); doldurma farkları McNemar p=1,0'dır. Tüm boşluklarda (insan ve gümüş, n=112) hiçbir chrF veya BERTScore farkı anlamlı değildir (p≥0,17).
 
-Yorum: Hipotezler desteklenmedi. İnsan alt kümesinde M1 ve M2'yi kaldırmak referans örtüşmesini düşürmedi; tersine chrF ve SRL F1 arttı (`m2siz` için anlamlı, `m1siz` için sınırda). Tüm boşluklarda fark yoktur. Olası açıklamalar şunlardır (hiçbiri ayrıca sınanmadı). (1) AS1 bulgusuna göre birleşik adlandırma `sivas_900`'de öğretmeni "Aslan" diye adlandırır; `tam` koşulu bu yanlış adları betimlemeye taşıyor olabilir ve insan alt kümesi büyük ölçüde `sivas_900` ve `bavul` boşluklarından gelir. (2) İnsan referansları çoğunlukla "adam", "çocuk" gibi genel ifadeler kullanır; ad kullanan betimleme sözcük örtüşmesinde ceza alabilir ve chrF ile SRL F1 ad doğruluğunu ödüllendirmez. (3) Tek koşu, n=43 ve çoklu karşılaştırma düzeltmesi yoktur; `m2siz` için p=0,029, Bonferroni düzeltmesiyle (4 karşılaştırma, eşik 0,0125) anlamlı değildir. M3 için: sığdırma hece sığmayı korurken referans örtüşmesini anlamlı değiştirmedi. Maliyet: 24 koşu yaklaşık 9,9 $ Vertex kredisi (tahmini; fatura görülmedi).
+Yorum: Hipotezler desteklenmedi. İnsan alt kümesinde M1 ve M2'yi kaldırmak referans örtüşmesini düşürmedi; tersine chrF ve SRL F1 arttı (`m2siz` için anlamlı, `m1siz` için sınırda). Tüm boşluklarda fark yoktur. Olası açıklamalar şunlardır (hiçbiri ayrıca sınanmadı). (1) AS1 bulgusuna göre birleşik adlandırma `sivas_900`'de öğretmeni "Aslan" diye adlandırır; `tam` koşulu bu yanlış adları betimlemeye taşıyor olabilir ve insan alt kümesi büyük ölçüde `sivas_900` ve `bavul` boşluklarından gelir. (2) İnsan referansları çoğunlukla "adam", "çocuk" gibi genel ifadeler kullanır; ad kullanan betimleme sözcük örtüşmesinde ceza alabilir ve chrF ile SRL F1 ad doğruluğunu ödüllendirmez. (3) Tek koşu, n=43 ve çoklu karşılaştırma düzeltmesi yoktur; `m2siz` için p=0,029, Bonferroni düzeltmesiyle (4 karşılaştırma, eşik 0,0125) anlamlı değildir. M3'ün etkisi bu ablasyonla ölçülememiştir: `tam` koşusunda yazar metinlerinin hiçbiri hece hedefini aşmadığından sığdırma hiç devreye girmemiştir (DeepSeek çağrısı 0). `m3suz` ile `tam` arasındaki fark, 6 metne kodla eklenen ekran yazılarından gelir. M3'ün kanıtı AS3 deneyidir (bölüm 3.9). Maliyet: 24 koşu yaklaşık 9,9 $ Vertex kredisi (tahmini; fatura görülmedi).
 
 ![Şekil 9: AS1 karakter adlandırma F1 ve ablasyon koşullarında chrF/SRL F1 (insan alt kümesi).](sekiller/as1_as2_sonuc.png)
 
@@ -418,13 +456,15 @@ Yorum: Hipotezler desteklenmedi. İnsan alt kümesinde M1 ve M2'yi kaldırmak re
 
 **ASR, konuşmacı ayrımı ve ses olayı ölçümü (#18, #16).** Ayrıntı: `docs/rapor/s5_asr_ses.md`, ham sonuç `data/processed/asr_sounds_eval.json`; API çağrısı yok, tek koşu. İnsan altın alt kümesi küçüktür (66 segment, 192 kelime; çoğu `sivas_900`), gümüş altın Gemini kaynaklıdır; güven aralığı verilmemiştir, sayılar yön göstericidir.
 
+*Tablo 16: WhisperX hata oranları.*
+
 | Altın kaynağı | Segment | Kelime | WER | CER |
 |---|---|---|---|---|
 | İnsan (ana sonuç) | 66 | 192 | 0,141 | 0,075 |
 | Gümüş | 90 | 368 | 0,185 | 0,076 |
 | Tümü | 156 | 560 | 0,170 | 0,076 |
 
-WhisperX segment düzeyinde, altın segment kimliğiyle eşlenerek ölçüldü. 164 segmentten 4 Whisper halüsinasyonu ve altın metni yalnız `[Kürtçe]` etiketinden oluşan 4 `bavul` segmenti (Türkçe kelime içermez) çıkarıldı; 156 segment kaldı. Ses olaylarında 35 altın olayın 12'si (dev 7, test 5) AST etiket kümesinde karşılığı olmayan `diger:*` sınıfındadır ve puanlanmadı; 23 olay puanlandı (dev 12, test 11). Klip bazında WER 0,11–0,32 aralığındadır (`sivas_900` insan 0,137, `bavul` insan 0,177, `teamul` gümüş 0,323). Whisper halüsinasyonu yalnız `yerdekiler`'de görüldü (4/6 segment); diğer beş klipte yoktur. Konuşmacı ayrımı (süre ağırlıklı Macar eşlemesiyle segment doğruluğu; tam DER değildir): `sivas_900` 0,906, `bavul` 0,900, `cd` 0,791, `teamul` 0,483, `sivas_3000` 0,304; `sivas_3000`'de altın 7 konuşmacıya karşın sistem tek konuşmacı buldu (kümeleme çökmesi). Bu, AS1'deki bulguyla (darboğaz ASR/diarizasyon) tutarlıdır. Ses olayı (AST; IoU ≥ 0,3 veya merkez içeride; AST beyaz listesi dışı 5 olay hariç): geliştirme kliplerinde (12 olay) eşik taraması ayırt edici değildir (F1 0,095 → 0,100, fark bir olay); mevcut eşikler korundu. Test klipleri (11 puanlanan olay): kesinlik 0,176, duyarlılık 0,273, F1 0,214 (yalnız insan etiketli 3 olayda F1 0,200). Kapı F1 0,67, köpek havlaması 1,0; müzik 12 yanlış pozitif üretti, konuşma içi bağırma 4 kez kaçırıldı. Hata örnekleri: `teamul` seg. 2 altın "Eskiler alıyorum, hurdalar alıyorum!" / sistem "Emin oluyor, eski alıyor, onur alıyor!" (sokak satıcısı bağırması ve gürültü); `sivas_900` seg. 52 altın "Hindistan cevizleri nerede kardeş?" / sistem "İnsan gözlerini arttır." Sınırlılık: ses kümesi çok küçüktür, AST skorları kaydedilmediğinden eşik yalnız yükseltme yönünde tarandı.
+WhisperX segment düzeyinde, altın segment kimliğiyle eşlenerek ölçüldü. 164 segmentten 4 Whisper halüsinasyonu ve altın metni yalnız `[Kürtçe]` etiketinden oluşan 4 `bavul` segmenti (Türkçe kelime içermez) çıkarıldı; 156 segment kaldı. Ses olaylarında 35 altın olayın 12'si (dev 7, test 5) AST etiket kümesinde karşılığı olmayan `diger:*` sınıfındadır ve puanlanmadı; 23 olay puanlandı (dev 12, test 11). Klip bazında WER 0,11–0,32 aralığındadır (`sivas_900` insan 0,137, `bavul` insan 0,177, `teamul` gümüş 0,323). Whisper halüsinasyonu yalnız `yerdekiler`'de görüldü (4/6 segment); diğer beş klipte yoktur. Konuşmacı ayrımı (süre ağırlıklı Macar eşlemesiyle segment doğruluğu; tam DER değildir): `sivas_900` 0,906, `bavul` 0,900, `cd` 0,791, `teamul` 0,483, `sivas_3000` 0,304; `sivas_3000`'de altın 7 konuşmacıya karşın sistem tek konuşmacı buldu (kümeleme çökmesi). Bu, AS1'de altın girdinin yanlış adları azaltmasıyla tutarlıdır. Ses olayı (AST; IoU ≥ 0,3 veya merkez içeride; AST beyaz listesi dışı 5 olay hariç): geliştirme kliplerinde (12 olay) eşik taraması ayırt edici değildir (F1 0,095 → 0,100, fark bir olay); mevcut eşikler korundu. Test klipleri (11 puanlanan olay): kesinlik 0,176, duyarlılık 0,273, F1 0,214 (yalnız insan etiketli 3 olayda F1 0,200). Kapı F1 0,67, köpek havlaması 1,0; müzik 12 yanlış pozitif üretti, konuşma içi bağırma 4 kez kaçırıldı. Hata örnekleri: `teamul` seg. 2 altın "Eskiler alıyorum, hurdalar alıyorum!" / sistem "Emin oluyor, eski alıyor, onur alıyor!" (sokak satıcısı bağırması ve gürültü); `sivas_900` seg. 52 altın "Hindistan cevizleri nerede kardeş?" / sistem "İnsan gözlerini arttır." Sınırlılık: ses kümesi çok küçüktür, AST skorları kaydedilmediğinden eşik yalnız yükseltme yönünde tarandı.
 
 ### 3.12. Uçtan uca çok kipli LLM karşılaştırması (#46)
 
@@ -432,7 +472,7 @@ WhisperX segment düzeyinde, altın segment kimliğiyle eşlenerek ölçüldü. 
 
 **Düzen.** 4 model × 6 klip × 2 koşul = 48 çıktı: Gemini 3.1 Pro ve Gemini 3.8 Flash (Vertex), `qwen3.5-omni-plus` ve `qwen3-omni-flash` (DashScope; Qwen3-Omni: Xu vd., 2025). Koşullar: (a) `serbest`: yalnız video+ses; (b) `bosluklu`: video+ses + sistemin boşluk listesi ve hece sınırları. Maliyet üst sınırı 15 $ olarak onaylandı; gerçekleşen toplam **2,51 $** (Gemini 1,20 $; Qwen 1,31 $). `qwen3-omni-flash` 150 sn'lik süre sınırı nedeniyle 180 sn'lik klipler 2×90 sn parçaya bölündü ve önceki parçanın betimlemeleri bağlam olarak verildi; `cd` (90 sn) bölünmedi. Qwen modellerine videolar 10 MB base64 sınırı nedeniyle 360p/10 fps'e düşürülerek verildi, Gemini orijinal videoyu aldı (adil olmayan bir koşul farkı; bölüm 4.3). Türkçe desteği Qwen-Omni sayfalarında adıyla doğrulanmamıştı; pilot koşuyla sınanmıştır.
 
-**Boşluklu koşul** (137 boşlukta; hece sığma yalnız üretilen çıktılar üzerinden):
+*Tablo 17: Boşluklu koşulda uçtan uca modeller (137 boşluk; hece sığma yalnız üretilen çıktılar üzerinden).*
 
 | Model | Üretilen / 137 boşluk | Sığan | Hece sığma (üretilen içinde) | Maliyet ($) |
 |---|---:|---:|---:|---:|
@@ -441,7 +481,7 @@ WhisperX segment düzeyinde, altın segment kimliğiyle eşlenerek ölçüldü. 
 | qwen3.5-omni-plus | 137 | 101 | 0,74 | 0,869 |
 | qwen3-omni-flash | 137 | 75 | 0,55 | 0,444 |
 
-Gemini modelleri bazı boşlukları boş bırakır: doldurulan boşluk oranı Pro 120/137 (%88), Flash 76/137 (%55), iki Qwen modeli 137/137. Üretilen boşluklarda tam sığma, boş bırakma tercihiyle birlikte okunmalıdır; boş bırakılan boşluk "doğru karar" mı "kaçırma" mı, referans AD olmadan söylenemez. Her iki Qwen modeli `cd` klibinde 3 boşluğun 0'ında sığma sağlayamadı. `qwen3-omni-flash`, serbest koşulda 164 çıktı üretti (cd klibinde 52) ve bir çıktısı bozuk/boştu; Pro 56, Flash 46, plus 57 çıktı üretti. Serbest koşulda çıktının bir boşlukla ilişkisi olmadığından sığma hesaplanmaz; bunun yerine betimleme süresinin diyalogla çakışması (örnek: Pro `sivas_900` için 23,03 sn, oran 0,224; Flash `teamul` 2,98 sn) ölçüldü. Çakışma oranı = çakışan süre / betimleme süresidir. Altı klip toplamında oran Gemini 3.8 Flash %6, Gemini 3.1 Pro %9, qwen3.5-omni-plus %14, qwen3-omni-flash %21'dir (`ozet.json`). Çakışma, uçtan uca modellerin boşluk bilgisi olmadan sessiz bölgeyi seçemediğini gösterir; modüler hatta çakışma 0'dır.
+Gemini modelleri bazı boşlukları boş bırakır: doldurulan boşluk oranı Pro 120/137 (%88), Flash 76/137 (%55), iki Qwen modeli 137/137. Üretilen boşluklarda tam sığma, boş bırakma tercihiyle birlikte okunmalıdır; boş bırakılan boşluk "doğru karar" mı "kaçırma" mı, referans AD olmadan söylenemez. Her iki Qwen modeli `cd` klibinde 3 boşluğun hiçbirinde sığma sağlayamadı. `qwen3-omni-flash`, serbest koşulda 164 çıktı üretti (cd klibinde 52) ve bir çıktısı bozuk/boştu; Pro 56, Flash 46, plus 57 çıktı üretti. Serbest koşulda çıktının bir boşlukla ilişkisi olmadığından sığma hesaplanmaz; bunun yerine betimleme süresinin diyalogla çakışması (örnek: Pro `sivas_900` için 23,03 sn, oran 0,224; Flash `teamul` 2,98 sn) ölçüldü. Çakışma oranı = çakışan süre / betimleme süresidir. Altı klip toplamında oran Gemini 3.8 Flash %6, Gemini 3.1 Pro %9, qwen3.5-omni-plus %14, qwen3-omni-flash %21'dir (`ozet.json`). Çakışma, uçtan uca modellerin boşluk bilgisi olmadan sessiz bölgeyi seçemediğini gösterir; modüler hatta çakışma 0'dır.
 
 ![Şekil 10: Modüler hat (güncel `tam` koşusu ve eski çıktı) ile dört uçtan uca çok kipli modelin insan alt kümesinde davranış (doldurma, doğru susma, hece sığma) ve referansla örtüşme (chrF, BERTScore, SRL F1) ölçüleri. Eski modüler çıktı `cd` klibini içermez (134 boşluk).](sekiller/sistem_karsilastirma.png)
 
@@ -450,16 +490,20 @@ Gemini modelleri bazı boşlukları boş bırakır: doldurulan boşluk oranı Pr
 
 **Modüler hatla kıyas ve referans metrikleri.** Ayrıntı: `docs/rapor/s5_karsilastirma.md`, ham sonuç `data/processed/eval_systems.json`. Altı klip, 137 boşluk; metrikler referansı dolu boşluklarda hesaplanır (sistem boşsa 0), "doldurma" ve "doğru susma" sırasıyla referansı dolu ve `(boş)` boşluklarda orandır. **Ana sonuç insan alt kümesidir** (56 boşluk: 43 dolu, 13 boş):
 
+*Tablo 18: Modüler hat ve uçtan uca modeller (insan alt kümesi: 43 dolu, 13 boş boşluk).*
+
 | Sistem | Doldurma | Doğru susma | Hece sığma | chrF | BERTScore F1 | BLEU-4 | SRL F1 |
 |---|---|---|---|---|---|---|---|
 | Gemini 3.1 Pro | 0,907 | 0,692 | 1,000 | 0,188 | 0,541 | 0,042 | 0,120 |
 | Gemini 3.8 Flash | 0,581 | 0,769 | 1,000 | 0,138 | 0,342 | 0,026 | 0,105 |
 | qwen3.5-omni-plus | 1,000 | 0,000 | 0,875 | 0,207 | 0,607 | 0,039 | 0,100 |
 | qwen3-omni-flash | 1,000 | 0,000 | 0,804 | 0,206 | 0,563 | 0,029 | 0,056 |
-| Modüler hat (son sürüm) | 1,000 | 0,154 | 1,000 | 0,223 | 0,619 | 0,062 | 0,124 |
-| Modüler hat (`tam`, ablasyon koşusu) | 0,930 | 0,538 | 0,978 | 0,226 | 0,562 | 0,042 | 0,106 |
+| Modüler hat (eski çıktı) | 1,000 | 0,154 | 1,000 | 0,223 | 0,619 | 0,062 | 0,124 |
+| Modüler hat (güncel, `tam`) | 0,930 | 0,538 | 0,978 | 0,226 | 0,562 | 0,042 | 0,106 |
 
-Modüler hat için "son sürüm", ablasyon koşularından önce geliştirme sürecinde üretilmiş son çıktıdır (`fit.2v5-gemini-3.1-pro-preview.deepseek-chat.json`); `cd` klibinde bu dosya olmadığından 134 boşluk üzerinden hesaplandı ve ablasyondaki `tam` koşuluyla aynı değildir. `tam` koşusu (M1+M2+M3, 6 klip, 137 boşluk, uçtan uca modellerle aynı gün) karşılaştırma için ayrıca satır olarak verilmiştir; güncel hat budur. Bulgular: (1) Modüler hat insan alt kümesinde en yüksek chrF (0,223), BERTScore (0,619), BLEU-4 ve SRL F1 değerlerine sahiptir ve hece sınırına tam uyar; ancak sistemler arası farklar küçüktür ve her sistem tek koşudur, güven aralığı verilmemiştir, bu nedenle sıralama temkinli okunmalıdır. (2) Her iki Qwen modeli her boşluğu doldurur (doğru susma 0,00) ve hece sınırını aşar (sığma 0,80–0,88). (3) Gemini 3.1 Pro, referansı boş boşluklarda kısmen susmayı bilir (0,69; n=13, çok küçük örnek); eski modüler çıktı 0,15 ile zayıftır, güncel `tam` koşusu ise 0,54'e çıkar (Gemini 3.1 Pro'ya yakın) ama chrF dışında örtüşme ölçüleri biraz düşer; gereksiz betimleme sorunu (bölüm 3.13 f) ölçülmüş oldu. (4) Tüm sistemlerde chrF 0,14–0,22 ve SRL F1 0,06–0,12'dir; bu, iki insan arasındaki tavanın (SRL F1 0,44) altındadır.
+Modüler hattın "eski çıktı" satırı, ablasyon koşularından önce geliştirme sürecinde video günlüğüyle üretilmiş son çıktıdır (`fit.2v5-gemini-3.1-pro-preview.deepseek-chat.json`); `cd` klibinde bu dosya olmadığından 134 boşluk üzerinden hesaplandı. Güncel hat `tam` koşusudur (M1+M2+M3, 6 klip, 137 boşluk) ve Aşama 1'de yüz işaretli kare dizisi kullanır (bölüm 3.11). İki satır arasında hem modüller hem Aşama 1 girdisi değiştiğinden aradaki fark modüllerin etkisi olarak okunamaz.
+
+Bulgular: (1) Güncel hat uçtan uca modellere göre yalnız chrF'de birincidir (0,226). BERTScore'da qwen3.5-omni-plus (0,607), SRL F1'de Gemini 3.1 Pro (0,120) daha yüksektir; hece sığmada iki Gemini modeli (1,000) öndedir. Eski çıktı dört örtüşme metriğinde de uçtan uca modellerin biraz üzerindedir, ama doğru susması zayıftır (0,15). Farklar küçüktür, her sistem tek koşudur ve güven aralığı verilmemiştir; bu deneyde sistemler ayırt edilememiştir. (2) Her iki Qwen modeli her boşluğu doldurur (doğru susma 0,00) ve hece sınırını aşar (sığma 0,80–0,88). (3) Gemini 3.1 Pro, referansı boş boşluklarda kısmen susmayı bilir (0,69; n=13, çok küçük örnek); güncel hat 0,54'tedir. Bu 13 boşluğun 12'si geliştirme klibi `sivas_900`'dendir (bölüm 4.3). Gereksiz betimleme sorunu (bölüm 3.13 f) böylece ölçülmüş oldu. (4) Tüm sistemlerde chrF 0,14–0,23 ve SRL F1 0,06–0,12'dir; bu, iki insan arasındaki tavanın (SRL F1 0,44) altındadır.
 
 *Gümüş alt küme* (81 boşluk; **Gemini 3.1 Pro ile üretilmiş referanslar, Gemini tabanlı sistemler kayrılır, yalnız bilgi amaçlı**): Gemini 3.1 Pro chrF 0,275, BERTScore 0,620, SRL F1 0,237; modüler hat 0,173 / 0,542 / 0,109. Gümüşte sıralamanın insan alt kümesinden farklı çıkması öz-referans etkisiyle tutarlıdır ama ayrıştırılamaz.
 
@@ -492,6 +536,8 @@ Bu bölümdeki örnekler kaynak dosyalardaki çıktılardan olduğu gibi alınm�
 
 **(j) SRL yüklem eşleme hatası**: *Ayşe*–*çocuk*, *uzanmak*–*yatmak* eşleşmedi; `sivas_3000`'de üç sistemin SRL F1'i 0,00'dır.
 
+*Tablo 19: (a)–(d) örneklerinin özeti; yüksek BERTScore ağır anlam hatalarını yakalamaz (kaynak: `as3_m3_deney.md` bölüm 4).*
+
 | Örnek | Kaynak betimleme (özet) | `turna_m3` çıktısı | Hata türü | BERTScore F1 |
 |---|---|---|---|---|
 | `bavul #00` | "İki ayak, çizgili çorap ve ... ıslak zeminin üzerine yanaşır. Zeminde su lekeleri ve ... boru uzanır." | "... ıslak zeminin üzerine uzanır." | Özne–yüklem kaynaşması | 0,856 |
@@ -499,9 +545,9 @@ Bu bölümdeki örnekler kaynak dosyalardaki çıktılardan olduğu gibi alınm�
 | `teamul #07` | "... yeşil arabayı iterek yavaşça yolun ortasına giriyor." | "Bisikletli kişi arabaya giriyor." | Nesne→dolaylı tümleç kayması | 0,740 |
 | `bavul #14` | "... çantayı düzeltir. Sonra sepeti kaldırıp koşarak dışarı çıkar." | "Başörtülü kadın çantayı düzeltiyor." | Aşırı kısaltma, eylem kaybı | 0,735 |
 
-*Tablo: Aynı örneklerin özeti; yüksek BERTScore ağır anlam hatalarını yakalamaz. Kaynak: `as3_m3_deney.md` bölüm 4.*
-
 ### 3.14. Planlanan çalışma ile gerçekleşen çalışma
+
+*Tablo 20: Planlanan ve gerçekleşen çalışma.*
 
 | Planlanan | Gerçekleşen | Neden / not |
 |---|---|---|
@@ -514,12 +560,12 @@ Bu bölümdeki örnekler kaynak dosyalardaki çıktılardan olduğu gibi alınm�
 | BERTurk SRL eğitimi (koşullu) | Açılmadı | LLM-SRL %79–85 yeterli bulundu |
 | SRL V2 (gömme) | Ön kayıtlı deney reddedildi | Sahte yüksek benzerlik |
 | M1 görsel işaretleme ana hatta | Önce bağlanmadı; M2'de `--mark-faces` ile bağlandı | Plan sırası |
-| Kare tabanlı Aşama 1 | Video günlüğü ana hat | Kritik olayları daha iyi yakaladı |
+| Kare tabanlı Aşama 1 | S2 sisteminde video günlüğü; `tam` koşusunda (ablasyon ve kıyas) yine kare tabanlı | Video günlüğü kritik olayları daha iyi yakaladı; yüz işaretleme ise yalnız karelerle çalışır |
 | Yazar DeepSeek | Gemini 3.1 Pro | Kontrol listesi 6+4 / 4+3; ancak uydurma |
 | Kör insan akıcılık puanlaması (AS3) | Şablon hazır, puanlanmadı | Zaman |
 | Küçük kullanıcı değerlendirmesi (#48) | Yapılmadı | Dışarıdan katılımcı gerektiriyordu; süre yetmedi |
 | Yayın/sunum | Yok | Ders projesi |
-| Demo videosu (#51) | Tamamlandı: `sivas_900`, tam sistem çıktısı (16 betimleme, adlı altyazı); telif nedeniyle depoda yoktur, Google Drive'da paylaşıldı (https://drive.google.com/file/d/1yk7wVtYD6MdO10Zv_TBmFeOOVZ-hzJLs/view); iki ekran görüntüsü Şekil 11–12'dedir | |
+| Demo videosu (#51) | Tamamlandı: `sivas_900`, tam sistem çıktısı (16 betimleme, adlı altyazı); telif nedeniyle depoda yoktur, Google Drive'da paylaşıldı (bağlantı bölüm 5'te); iki ekran görüntüsü Şekil 11–12'dedir | |
 | Veri paketi (#52) | Tamamlandı: `dataset/tvacc-tr-ad-v1` (GitHub, CC BY-NC 4.0) | Videosuz, YouTube kimliği + başlangıç saniyesiyle |
 | KAPI 2 deneyleri (AS1, AS2) | AS1, AS2 ve ablasyon tamamlandı; AS2/ablasyonda M1/M2 çıkarmak referans örtüşmesini düşürmedi (bölüm 3.11) | AS1'de birleşim insan alt kümesinde kesinliği düşürdü, eşik ayarı kazanç getirmedi |
 
@@ -528,6 +574,8 @@ Bu bölümdeki örnekler kaynak dosyalardaki çıktılardan olduğu gibi alınm�
 Bu bölüm iki ayrı kullanımı birbirinden ayırır.
 
 **A. Projenin geliştirilmesinde kullanılan üretken YZ araçları** (geliştirme yardımcısı rolü):
+
+*Tablo 21: Geliştirmede kullanılan üretken YZ araçları.*
 
 | Araç | Ne için kullanıldı | Yürütücünün rolü |
 |---|---|---|
@@ -539,6 +587,8 @@ Proje yürütücüsü tek kişidir; "her üyenin katkısı" bu nedenle tek kişi
 
 **B. Sistemin kendi içinde çalışma zamanında kullandığı modeller** (ürünün parçası):
 
+*Tablo 22: Sistemin çalışma zamanında ve deneylerde kullandığı modeller.*
+
 | Bileşen | Model | Görev |
 |---|---|---|
 | Konuşma tanıma | WhisperX (Whisper), pyannote | Transkript ve konuşmacı ayrımı |
@@ -546,7 +596,7 @@ Proje yürütücüsü tek kişidir; "her üyenin katkısı" bu nedenle tek kişi
 | Yüz | InsightFace `buffalo_l` | Yüz kümeleme |
 | Aşama 1 VLM | Gemini 3.1 Pro (Vertex, ana); Qwen3-VL-Plus; GLM-4.6V-Flash (ücretsiz, deneme) | Olay günlüğü |
 | Aşama 2 yazar | Gemini 3.1 Pro (ana); DeepSeek; qwen-plus | Betimleme yazımı |
-| Sığdırma | DeepSeek (`deepseek-chat`); TURNA + LoRA (yerel) | Hece bütçesine sıkıştırma |
+| Sığdırma | DeepSeek (`deepseek-chat`, çalışan hat); TURNA + LoRA (yerel, yalnız AS3 deneyi) | Hece bütçesine sıkıştırma |
 | SRL çıkarımı | DeepSeek | Yüklem–rol JSON |
 | TTS | ElevenLabs `multilingual_v2` (İrem); Edge TTS (ölçüm); yazgi-tts (yedek) | Seslendirme |
 | Uçtan uca karşılaştırma | Gemini 3.1 Pro, 3.8 Flash; qwen3.5-omni-plus, qwen3-omni-flash | Bölüm 3.12 |
@@ -561,37 +611,39 @@ Bu modeller ücretli API veya yerel ağırlıklardır; sürümler `configs/model
 ### 4.1. Ana bulgular
 
 1. **Sistem çalışır.** Altı klibin tamamında transkript, boşluk, betimleme, sığdırma, seslendirme ve altyazı üretilir; KAPI 1 klibinde tek komutla 32/32 betimleme konuşmayla çakışmadan yerleşti (3 dk video için yaklaşık 10 dk işlem).
-2. **M3: sıfır API ile LLM'lere yakın sığma.** Damıtılmış TURNA, `tts_only` tabanına karşı büyük ve anlamlı üstünlük sağlar (taşan boşluklarda 1,2× sığma %95,9 vs %53,1) ve büyük LLM tabanlarından anlamlı biçimde farklı değildir (denklik testi yapılmadı). Bedeli, ekle yoğunlaştırma ve zarf-fiil kullanamayıp kesmeye yönelmesi ve LLM tabanlarına göre daha çok ağır anlam hatası (%14,3 vs %6,1/%0,0) olmasıdır.
+2. **M3: sıfır API ile LLM'lere yakın sığma.** Damıtılmış TURNA, `tts_only` tabanına karşı büyük ve anlamlı üstünlük sağlar (taşan boşluklarda 1,2× sığma %95,9 vs %53,1) ve büyük LLM tabanlarından anlamlı biçimde farklı değildir (denklik testi yapılmadı). Bedeli, ekle yoğunlaştırma ve zarf-fiil yerine kesmeye yönelmesi ve anlamı daha az korumasıdır: tam anlam korunumu %28,6 (`llm_fit` %63,3, `llm_best_of_n` %40,8), ağır anlam hatası %14,3'tür (%6,1 ve %0,0). TURNA yalnız bu deneyde sınanmıştır; çalışan hat sığdırmayı DeepSeek ile yapar.
 3. **Metrik bulgusu.** Referans tabanlı metrikler Önem'le ilişkilidir ama Doğruluk'la değil; SRL V0, keşifsel birleşik kümede (57 satır; ana kümede değil) chrF3 sabit tutulduğunda ek bilgi taşıyan tek metrik olarak görünmüştür; ancak küçük örneklemde küme varyansı yüksektir. Otomatik metrikler (BERTScore, GPT-2 NLL) ağır olgusal hataları yakalamaz.
 4. **LLM hakem yetersiz.** Üç hakem de 0,67 eşiğine ulaşmadı; LLM puanları insan puanının yerine kullanılmadı.
-5. **İnsan–insan uyuşması da düşüktür.** Doğruluk α=0,53, Önem 0,52; tek doğru betimleme yoktur. SRL F1'de insan–insan tavanı 0,44 olduğundan sistem tavanın %50–65'indedir.
-6. **Gelişmiş sistem her zaman üstün değil.** En gelişmiş sistem (S2) küçük örneklemde taban (S0) ve ara (S1) sistemlerden insan puanıyla ayırt edilemedi, Anlaşılırlıkta daha düşüktü.
+5. **İnsan–insan uyuşması da düşüktür.** Doğruluk α=0,53, Önem 0,52; tek doğru betimleme yoktur. SRL F1'de insan–insan tavanı 19 boşlukta 0,44'tür; bölüm 3.7'deki güncel sistem (S2) 0,24 ile tavanın yaklaşık %56'sındadır (ana kümede %48, ön denemede %61).
+6. **İki aşamalı hat lehine keşifsel işaret.** Yürütücünün puanladığı 12 boşlukta üç sistem ayırt edilemedi ve en gelişmiş sistem (S2) Anlaşılırlıkta en düşük puanı aldı; bu son bulgu ikinci puanlayıcıda yinelenmedi. İki kişinin ortak puanladığı 15 boşlukta Doğruluk iki aşamalı sistemlerde tabandan yüksektir (S0 3,07; S1 4,40; S2 4,47), ancak örneklem küçük ve çözümleme keşifseldir (bölüm 3.7). S2 ile S1 arasında fark saptanmadı.
 7. **Uçtan uca modeller** boşluk listesi verilince insan alt kümesinde Gemini 3.1 Pro hece bütçesine tam uyar ama dolu referanslı boşlukların %9'unu boş bırakır (tüm 137 boşlukta 17 boşluk); Qwen-Omni modellerinde sığma insan alt kümesinde 0,80–0,88, tüm boşluklarda 0,55–0,74'tür ve her boşluğu doldururlar. Serbest koşulda diyalog çakışması %6–21'dir.
-8. **Modüler hat ve uçtan uca (insan alt kümesi).** Eski modüler çıktı en yüksek BERTScore (0,619) ve SRL F1 (0,124) değerine sahiptir ama doğru susması zayıftır (0,15); güncel `tam` koşusu chrF'de en yüksektir (0,226) ve doğru susmayı 0,54'e çıkarır (Gemini 3.1 Pro 0,69), hece sığma 0,98'dir. Farklar küçük, tek koşu ve güven aralıksızdır; kesin üstünlük iddia edilmez. Gümüş referanslarda sıralama Gemini lehine kayar (öz-referans uyarısı).
-9. **Karakter adlandırma (AS1).** Birleşim (diyalog + kadro fotoğrafı) kapsamı artırır (0,48 → 0,79) ama insan alt kümesinde kesinliği düşürür (0,31 → 0,19); altın transkript ve diarizasyon diyalog kesinliğini 0,24'ten 0,69'a çıkarır; yani darboğaz ASR ve konuşmacı ayrımıdır. Kadro fotoğrafı olmayan karakterler (yerdekiler, bavul) adlandırılamaz. Eşik ayarı kazanç getirmedi.
-10. **Diyalog bağlamı (AS2) ve modül katkıları (ablasyon):** İnsan alt kümesinde (n=43) M1 veya M2'yi kaldırmak chrF ve SRL F1'i düşürmedi, artırdı (`m2siz` chrF +0,035, p=0,029; `m1siz` +0,050, p=0,054); BERTScore farkları anlamlı değildir ve tüm boşluklarda (n=112) hiçbir fark anlamlı değildir. Hipotez desteklenmedi; olası nedenler AS1'deki adlandırma hatası ve genel ifadeli insan referanslarıdır, `m2siz` p değeri Bonferroni sonrası anlamlı değildir (bölüm 3.11). M3 sığdırması referans örtüşmesini anlamlı değiştirmedi.
+8. **Modüler hat ve uçtan uca modeller ayırt edilemedi (insan alt kümesi).** Güncel `tam` koşusu uçtan uca modellere göre yalnız chrF'de birincidir (0,226). BERTScore'da qwen3.5-omni-plus (0,562'ye karşı 0,607); SRL F1'de (0,106'ya karşı 0,120), doğru susmada (0,54'e karşı 0,69) ve hece sığmada (0,98'e karşı 1,00) Gemini 3.1 Pro öndedir. Eski modüler çıktı örtüşme metriklerinde biraz daha yüksektir (BERTScore 0,619; SRL F1 0,124) ama doğru susması zayıftır (0,15). Farklar küçük, tek koşu ve güven aralıksızdır. Gümüş referanslarda sıralama Gemini lehine kayar (öz-referans uyarısı).
+9. **Karakter adlandırma (AS1).** Birleşim (diyalog + kadro fotoğrafı) kapsamı artırır (0,48 → 0,79) ama insan alt kümesinde kesinliği düşürür (0,31 → 0,19). Altın transkript ve diarizasyon diyalog kesinliğini 0,24'ten 0,69'a çıkarır, yani ASR ve konuşmacı ayrımı hataları yanlış ad üretir; ancak duyarlılık altın girdiyle bile 0,16'da kalır, asıl sınır adlandırmanın kendisidir. Kadro fotoğrafı olmayan karakterler (yerdekiler, bavul) adlandırılamaz. Eşik ayarı kazanç getirmedi.
+10. **Diyalog bağlamı (AS2) ve modül katkıları (ablasyon):** İnsan alt kümesinde (n=43) M1 veya M2'yi kaldırmak chrF ve SRL F1'i düşürmedi, artırdı (`m2siz` chrF +0,035, p=0,029; `m1siz` +0,050, p=0,054); BERTScore farkları anlamlı değildir ve tüm boşluklarda (n=112) hiçbir fark anlamlı değildir. Hipotez desteklenmedi; olası nedenler AS1'deki adlandırma hatası ve genel ifadeli insan referanslarıdır, `m2siz` p değeri Bonferroni sonrası anlamlı değildir (bölüm 3.11). M3'ün etkisi bu ablasyonla ölçülemedi, çünkü `tam` koşusunda hiçbir metin sığdırma gerektirmedi.
 11. **ASR ve ses olayı:** WhisperX WER'i insan altın alt kümesinde 0,141 (CER 0,075), gümüşte 0,185; konuşmacı doğruluğu klip başına 0,30–0,91 (`sivas_3000`'de sistem tek konuşmacı buldu); ses olayı test F1 0,214 ve eşik ayırt edici değil (bölüm 3.11).
 
 ### 4.2. Hipotezlerin durumu
 
+*Tablo 23: Beklentiler ve durumları.*
+
 | Beklenti | Durum |
 |---|---|
-| İki aşamalı hat tek aşamalıdan iyidir | İnsan puanı ve olay yakalamada kanıtlanamadı (S0 olay yakalama 0,64; S2 0,60; fark gürültü) |
+| İki aşamalı hat tek aşamalıdan iyidir | Keşifsel işaret var, kanıtlanmadı: iki puanlayıcının ortak 15 boşluğunda Doğruluk daha yüksek (S0 3,07; S1 4,40; S2 4,47); yürütücünün 12 boşluğunda fark anlamlı değil, olay yakalamada fark gürültü düzeyinde (S0 0,64; S2 0,60) |
 | Daha gelişmiş sistem insan puanında üstündür | Desteklenmedi (örneklem küçük) |
 | SRL metriği yüzeysel metriklerden fazlasını yakalar | Kısmen doğrulandı (bağımsız 21 satırda ve birleşikte kısmi korelasyonla; ana kümede anlamlı değil) |
 | BERTurk SRL gerekir | Gerekmedi |
 | Birleşim (diyalog + fotoğraf) karakter adlandırmada tek başına kaynaklardan iyidir (AS1) | Kapsamda desteklendi, kesinlikte desteklenmedi (insan alt kümesi) |
-| Uçtan uca çok kipli model modüler hattın yerini alır | Desteklenmedi: insan alt kümesinde modüler hat metrik ve hece sığmada önde, ancak doğru susmada Gemini 3.1 Pro önde; tek koşu |
-| Diyalog bağlamı ve M1/M3 betimlemeyi iyileştirir (AS2, ablasyon) | Desteklenmedi: insan alt kümesinde M1/M2 çıkarılınca chrF ve SRL F1 düşmedi, arttı; tüm boşluklarda fark yok; tek koşu |
+| Uçtan uca çok kipli model modüler hattın yerini alır | Tek koşuda ayırt edilemedi: güncel modüler hat yalnız chrF'de önde; BERTScore'da qwen3.5-omni-plus, SRL F1, hece sığma ve doğru susmada Gemini 3.1 Pro önde; farklar küçük |
+| Diyalog bağlamı ve M1/M3 betimlemeyi iyileştirir (AS2, ablasyon) | Desteklenmedi: insan alt kümesinde M1/M2 çıkarılınca chrF ve SRL F1 düşmedi, arttı; tüm boşluklarda fark yok; tek koşu. M3 bu koşuda devreye girmediği için sınanmadı |
 | Gömme tabanlı yüklem eşlemesi V0'dan iyidir | Reddedildi |
 | LLM hakem insan puanının yerine geçer | Desteklenmedi (α eşiğin altında) |
-| Küçük TURNA, API'siz LLM tabanıyla yarışır | Sığmada doğrulandı, anlam korunumunda kısmen |
+| Küçük TURNA, API'siz LLM tabanıyla yarışır | Sığmada doğrulandı; anlam korunumunda geride (tam korunum %28,6; `llm_fit` %63,3) |
 
 ### 4.3. Sınırlılıklar
 
-- **Geliştirme/test karışması:** AS1, ablasyon ve uçtan uca tablolarındaki "insan alt kümesi" geliştirme klibi `sivas_900` ile test klipleri `bavul` ve `sivas_3000`'ü birlikte içerir (AS1'de 67 segmentin 53'ü `sivas_900`'dendir). Bu deneylerde ayar yapılmadığı için sızıntı yoktur, ancak sonuçlar geliştirme klibine ağırlıklıdır ve test sonucu olarak okunmamalıdır.
+- **Geliştirme/test karışması:** AS1, ablasyon ve uçtan uca tablolarındaki "insan alt kümesi" geliştirme klibi `sivas_900` ile test kliplerini birlikte içerir (AS1'de 67 segmentin 53'ü; ablasyon ve uçtan uca kıyasta 43 dolu boşluğun 12'si ve 13 boş boşluğun 12'si `sivas_900`'dendir). Modüler hattın istem ve model seçimleri ile AS1'in eşik taraması `sivas_900`'ün de olduğu geliştirme kliplerinde yapılmıştır; insan alt kümesi sonuçları bu nedenle modüler hat lehine yanlı olabilir. "Doğru susma" neredeyse tümüyle bu klipte ölçülmüştür. Sonuçlar test sonucu olarak okunmamalıdır. Yalnız test kliplerindeki 31 dolu boşlukta da sonuç aynı yöndedir: güncel hat uçtan uca modellere göre chrF'de birincidir (0,233); BERTScore'da qwen3.5-omni-plus'ın (0,623'e karşı 0,579), SRL F1'de Gemini 3.8 Flash'ın (0,121'e karşı 0,117) gerisindedir (`eval_systems.json` içindeki boşluk kayıtlarından).
 - **Örneklem:** Altı klip, 137 boşluk; yürütücü puanı yalnız 12 boşluk (36 satır). Korelasyon p-değerleri bootstrap dışında yönlendiricidir. Kısa boşluk alt kümesi n=13'tür.
-- **Tek yapım ağırlığı:** Sivas klibi iki klipte yer alır (geliştirme ve test); test kümesinde tür çeşitliliği sınırlıdır.
+- **Tek yapım ağırlığı:** Sivas yapımı iki klipte yer alır (geliştirme ve test); test kümesinde tür çeşitliliği sınırlıdır.
 - **Hibrit altın veri:** Yalnız `sivas_900` ve `bavul` tamamen insan etiketlidir; diğer dört klipte boş hücreler Gemini 3.1 Pro ile "gümüş" doldurulmuştur (insan: transkript 70, betimleme 56, boşluk karakteri 47, ses olayı 13 kayıt; gümüş: 94 / 81 / 90 / 22). Gümüş etiketler insan doğrulamasından geçmemiştir ve Gemini tabanlı sistemleri kayırabilir; ana sonuçlar insan alt kümesindedir. İnsan alt kümesi AS1'de 67 segment ve ağırlıkla tek klip (sivas_900), uçtan uca kıyasta 56 boşluk (13'ü `(boş)`) olduğundan klip bazında çıkarım yapılamaz ve güven aralığı verilmemiştir.
 - **Tek insan referansı** ana kümede; ikinci referans yalnız 19 boşluk için. SRL çıkarımının insan doğrulaması yoktur.
 - **Rubrik sürümü değişti:** Ön deneme (21 satır) ve asıl puanlama farklı rubrik sürümleriyle yapıldı; α değerleri doğrudan kıyaslanmaz.
@@ -600,10 +652,10 @@ Bu modeller ücretli API veya yerel ağırlıklardır; sürümler `configs/model
 - **TTS motor farkı:** Sığma ölçümleri Edge TTS ile yapıldı; ElevenLabs'te hız/duraklama farklı olabilir.
 - **Boşluk tespiti:** Her ≥1 sn sessizlik aday olur; gereksiz betimleme önem kapısı olmadan üretilir.
 - **Ses olayı:** Bağırma/fısıltı skorları düşük; AST eşikleri altın ses olayı etiketleriyle (13 insan, 22 gümüş olay) sınandı: test F1 0,214, eşik taraması ayırt edici değil; ses kümesi çok küçüktür.
-- **Konuşmacı ayrımı** bazı kliplerde zayıf; AS1'de altın transkriptle diyalog kesinliği 0,24'ten 0,69'a çıktı, yani hata ASR/diarizasyondan gelir; WER insan alt kümesinde 0,141, gümüşte 0,185; konuşmacı doğruluğu klip başına 0,30–0,91, `sivas_3000`'de sistem tek konuşmacı buldu.
+- **Konuşmacı ayrımı** bazı kliplerde zayıf; AS1'de altın transkriptle diyalog kesinliği 0,24'ten 0,69'a çıktı, yani yanlış adların bir bölümü ASR/diarizasyondan gelir (duyarlılık altın girdiyle de 0,16'da kalır); WER insan alt kümesinde 0,141, gümüşte 0,185; konuşmacı doğruluğu klip başına 0,30–0,91, `sivas_3000`'de sistem tek konuşmacı buldu.
 - **Kadro fotoğrafı eksikliği:** Yerdekiler ve Bavul'da adlı yüz yok.
 - **Kör akıcılık puanlaması** (60 satır) yapılmadı. Küçük kullanıcı değerlendirmesi (#48) de yapılmadı.
-- **Modüler hat çıktısı** geliştirme sürecinde üretilmiş eski koşudur; uçtan uca kıyasta tek koşu ve güven aralığı yoktur; `cd` klibinde modüler çıktı yoktur (134 boşluk).
+- **Modüler hat çıktıları** tek koşudur, güven aralığı yoktur. Eski çıktı geliştirme sürecinde üretilmiştir ve `cd` klibini içermez (134 boşluk); güncel `tam` koşusu altı klibi kapsar.
 - **AS1 eşik ayarı** dev'in tek insan klibine ve gümüş bir klibe dayanır; kazanç getirmedi.
 - **Uçtan uca koşul farkı:** Qwen modellerine video 10 MB base64 sınırı nedeniyle 360p/10 fps verildi, Gemini orijinali aldı; `qwen3-omni-flash` 2×90 sn parçalandı. Qwen sonuçları bu nedenle model kalitesinden çok girdi kalitesini de yansıtabilir.
 - **Uçtan uca karşılaştırma** aynı model sürümü ve tek koşuya dayanır; maliyetler token oranı varsayımlarıyla ön hesaplanmış, gerçekleşen değerler `usage` alanından alınmıştır.
@@ -611,7 +663,7 @@ Bu modeller ücretli API veya yerel ağırlıklardır; sürümler `configs/model
 
 ### 4.4. Gelecek çalışma
 
-Önem kapısı ile gereksiz betimlemenin atılması; TURNA damıtma verisinin ekle yoğunlaştırma ve `-arak/-ken → -ıp` örnekleriyle zenginleştirilmesi ve karşıt örneklerle (özne-yüklem kaynaşması, renk değişimi) güçlendirilmesi; SRL'de bağlamlı yüklem eşlemesi; daha çok insan etiketli klip ve puanlayıcı (gümüş etiketlerin insanca doğrulanması); hedef kullanıcılarla (görme ve işitme engelli izleyiciler) küçük bir değerlendirme; ASR/diarizasyon iyileştirmesi (AS1 darboğazı); ElevenLabs sesiyle sığma ölçümü.
+Önem kapısı ile gereksiz betimlemenin atılması; TURNA damıtma verisinin ekle yoğunlaştırma ve `-arak/-ken → -ıp` örnekleriyle zenginleştirilmesi ve karşıt örneklerle (özne-yüklem kaynaşması, renk değişimi) güçlendirilmesi; SRL'de bağlamlı yüklem eşlemesi; daha çok insan etiketli klip ve puanlayıcı (gümüş etiketlerin insanca doğrulanması); hedef kullanıcılarla (görme ve işitme engelli izleyiciler) küçük bir değerlendirme; karakter adlandırmanın duyarlılığını artırma (AS1) ve ASR/diarizasyon iyileştirmesi; ElevenLabs sesiyle sığma ölçümü.
 
 ---
 
@@ -639,6 +691,8 @@ Bu modeller ücretli API veya yerel ağırlıklardır; sürümler `configs/model
 ## 6. Proje ile ilgili harcama kalemleri hakkında ayrıntılı bilgi
 
 Bu çalışma Doğal Dil İşleme dersi dönem projesi olarak yürütülmüştür; TÜBİTAK 2209-A başvurusunun sonucu rapor tarihinde henüz belli değildir ve projeye herhangi bir destek kullanılmamıştır. Aşağıda planlarda ve raporlarda kayıtlı API ve donanım kullanımı sıralanmıştır; yürütücünün kendi cebinden ya da kredi/kota karşılığı yapılan harcamalardır.
+
+*Tablo 24: Harcama kalemleri.*
 
 | Kalem | Kullanım | Tutar |
 |---|---|---|

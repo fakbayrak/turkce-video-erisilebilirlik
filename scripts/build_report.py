@@ -72,7 +72,7 @@ def table(doc, rows):
         for j in range(n):
             c = t.cell(i, j); p = c.paragraphs[0]
             inline(p, r[j] if j < len(r) else "", 9 if n > 5 else 10, bold=(i == 0))
-            if i < 2: p.paragraph_format.keep_with_next = True
+            if i < 2 or len(rows) <= 9 and i < len(rows) - 1: p.paragraph_format.keep_with_next = True  # küçük tablo sayfada bölünmesin
     doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
 def cells(line): return [c.strip() for c in line.strip().strip("|").split("|")]
@@ -100,6 +100,8 @@ def main():
     for i, s in enumerate(pending, 1): print(f"  {i}. {s}")
 
     doc = Document(TPL)
+    cp = doc.core_properties  # şablonun üst verisi PDF'e taşınmasın
+    cp.author = cp.last_modified_by = "Faruk Akbayrak"; cp.title = "Türkçe Video Erişilebilirlik Sistemi: Sonuç Raporu"
     body = doc.element.body
     info_t, sig_t = doc.tables[0]._tbl, doc.tables[1]._tbl
     for el in list(body):
@@ -187,9 +189,15 @@ def main():
             img = (MD.parent / m[2]).resolve()
             p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             p.paragraph_format.keep_with_next = True
-            if img.exists(): p.add_run().add_picture(str(img), width=Cm(16))
+            if img.exists():
+                pic = p.add_run().add_picture(str(img), width=Cm(16))
+                pic._inline.docPr.set("descr", re.sub(r"[`*]", "", m[1]))  # ekran okuyucu için alt metin
             else:
                 print("UYARI: şekil dosyası yok:", m[2]); r = p.add_run(f"[[BEKLİYOR: şekil dosyası yok: {m[2]}]]"); r.font.highlight_color = WD_COLOR_INDEX.YELLOW
+            para(doc, m[1], 10, align=WD_ALIGN_PARAGRAPH.CENTER, italic=True)
+            i += 1; continue
+        m = re.match(r"\*(Tablo \d+: .*)\*$", s)
+        if m:  # tablo başlığı, şekil altyazısıyla aynı biçimde
             para(doc, m[1], 10, align=WD_ALIGN_PARAGRAPH.CENTER, italic=True)
             i += 1; continue
         m = re.match(r"(\s*)([-*]|\d+\.) (.*)", ln)
