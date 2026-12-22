@@ -23,6 +23,8 @@ def setfont(run, size=None, name=FONT):
 
 TOK = re.compile(r"(\[\[BEKLİYOR[^\]]*\]\]|\*\*.+?\*\*|`[^`]+`|\*[^*\s][^*]*?\*|\[[^\]]+\]\([^)]+\)|<br>)")
 def inline(p, text, size=12, bold=False, italic=False):
+    # kod içindeki * italik/kalın sayılmasın: yer tutucuyla koru, kod dalında geri koy
+    text = re.sub(r"`[^`]+`", lambda m: m[0].replace("*", "\x00"), text)
     for part in TOK.split(text):
         if not part: continue
         if part == "<br>":
@@ -33,7 +35,7 @@ def inline(p, text, size=12, bold=False, italic=False):
         elif part.startswith("**"):
             inline(p, part[2:-2], size, True, italic); continue
         elif part.startswith("`"):
-            r = p.add_run(part[1:-1]); setfont(r, size - 2, "Consolas"); r.bold = bold; r.italic = italic; continue
+            r = p.add_run(part[1:-1].replace("\x00", "*")); setfont(r, size - 2, "Consolas"); r.bold = bold; r.italic = italic; continue
         elif part.startswith("*") and part.endswith("*") and len(part) > 2:
             inline(p, part[1:-1], size, bold, True); continue
         elif part.startswith("["):
@@ -59,12 +61,18 @@ def borders(tbl):
 
 def table(doc, rows):
     n = max(len(r) for r in rows)
+    if doc.paragraphs: doc.paragraphs[-1].paragraph_format.keep_with_next = True  # başlık/giriş tablodan kopmasın
     t = doc.add_table(rows=len(rows), cols=n); borders(t)
+    for i, row in enumerate(t.rows):
+        trPr = row._tr.get_or_add_trPr()
+        trPr.append(OxmlElement("w:cantSplit"))
+        if i == 0: trPr.append(OxmlElement("w:tblHeader"))
     t.autofit = True
     for i, r in enumerate(rows):
         for j in range(n):
             c = t.cell(i, j); p = c.paragraphs[0]
             inline(p, r[j] if j < len(r) else "", 9 if n > 5 else 10, bold=(i == 0))
+            if i < 2: p.paragraph_format.keep_with_next = True
     doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
 def cells(line): return [c.strip() for c in line.strip().strip("|").split("|")]
