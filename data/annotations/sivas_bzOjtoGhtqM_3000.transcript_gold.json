@@ -1,0 +1,238 @@
+{
+  "klip": "sivas_bzOjtoGhtqM_3000",
+  "kilavuz_surumu": "v1.0",
+  "annotator": "faruk",
+  "silver_model": "gemini-3.1-pro-preview",
+  "segments": [
+    {
+      "segment_id": 0,
+      "start": 12.5,
+      "end": 13.2,
+      "whisper_text": "Ayşe!",
+      "gold_text": "Ayşe!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 1,
+      "start": 13.2,
+      "end": 14.8,
+      "whisper_text": "Niye oraya gittin?",
+      "gold_text": "Niye oraya gittin?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 2,
+      "start": 15.1,
+      "end": 15.6,
+      "whisper_text": "İşte.",
+      "gold_text": "İşte.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 3,
+      "start": 32.2,
+      "end": 32.7,
+      "whisper_text": "Aslan!",
+      "gold_text": "Aslan!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 4,
+      "start": 33.3,
+      "end": 34.8,
+      "whisper_text": "Biz de geliyoruz!",
+      "gold_text": "Biz de geliyoruz!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 5,
+      "start": 35.2,
+      "end": 36.0,
+      "whisper_text": "Ömer'im ben!",
+      "gold_text": "Ömer!!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 6,
+      "start": 36.2,
+      "end": 37.5,
+      "whisper_text": "Ben de geleceğim lan!",
+      "gold_text": "Ben de geleceğim lan!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 7,
+      "start": 58.5,
+      "end": 59.8,
+      "whisper_text": "Oğlum sen göreceksin var ya.",
+      "gold_text": "Oğlum sen göreceksin var ya.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 8,
+      "start": 60.1,
+      "end": 61.8,
+      "whisper_text": "Pozman'ın anasını sikecek anasını.",
+      "gold_text": "Bozo'nun anasını sikecek anasını.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 9,
+      "start": 62.5,
+      "end": 64.0,
+      "whisper_text": "Ayakkabım çıktı oğlum, bekle lan!",
+      "gold_text": "Ayakkabım çıktı oğlum, bekle lan!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 10,
+      "start": 64.5,
+      "end": 64.7,
+      "whisper_text": "Lan!",
+      "gold_text": "Lan!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 11,
+      "start": 66.1,
+      "end": 70.1,
+      "whisper_text": "Bekle lan!",
+      "gold_text": "Bekle lan!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 12,
+      "start": 70.1,
+      "end": 70.5,
+      "whisper_text": "Aslı!",
+      "gold_text": "Aslan!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 13,
+      "start": 77.0,
+      "end": 78.3,
+      "whisper_text": "Göreceksin amına koyayım.",
+      "gold_text": "Göreceksin amına koyayım.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 14,
+      "start": 103.5,
+      "end": 104.4,
+      "whisper_text": "Hazır mısınız lan?",
+      "gold_text": "Hazır mısınız lan?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 15,
+      "start": 108.9,
+      "end": 111.9,
+      "whisper_text": "Yeterin de oğlum, onüstüne kaldı lan, yemiyor mu?",
+      "gold_text": "Getirin de oğlum, domuz sırasına geçti lan, yemiyor mu?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 16,
+      "start": 112.1,
+      "end": 113.5,
+      "whisper_text": "Yusuf, Yusuf, Yusuf ediyor lan!",
+      "gold_text": "Yusuf, Yusuf, Yusuf ediyor lan!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 17,
+      "start": 113.8,
+      "end": 118.7,
+      "whisper_text": "Hadi bozu, hadi bozu!",
+      "gold_text": "Hadi bozu, hadi bozu!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 18,
+      "start": 118.7,
+      "end": 120.2,
+      "whisper_text": "Hadi bozu, hadi bozu!",
+      "gold_text": "Hadi bozu, hadi bozu!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 19,
+      "start": 120.2,
+      "end": 123.0,
+      "whisper_text": "Hadi bozu, hadi bozu!",
+      "gold_text": "Hadi bozu, hadi bozu!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 20,
+      "start": 123.0,
+      "end": 126.2,
+      "whisper_text": "Hadi bozu, hadi bozu!",
+      "gold_text": "Hadi bozu, hadi bozu!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 21,
+      "start": 165.5,
+      "end": 167.0,
+      "whisper_text": "Yavaş, yavaş, bir dakika yavaş.",
+      "gold_text": "Yavaş, yavaş, bir dakika yavaş.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 22,
+      "start": 171.8,
+      "end": 173.2,
+      "whisper_text": "Yavaş, yavaş, işte yavaş.",
+      "gold_text": "Yavaş, yavaş, işte yavaş.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    }
+  ]
+}

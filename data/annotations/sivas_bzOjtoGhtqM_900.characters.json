@@ -1,0 +1,763 @@
+{
+  "klip": "sivas_bzOjtoGhtqM_900",
+  "kilavuz_surumu": "v1.0",
+  "kadro_disi_notlari": {},
+  "konusmacilar": [
+    {
+      "segment_id": 0,
+      "start": 10.038,
+      "end": 10.418,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 1,
+      "start": 11.999,
+      "end": 12.259,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 2,
+      "start": 17.841,
+      "end": 18.421,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 3,
+      "start": 18.561,
+      "end": 19.021,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 4,
+      "start": 20.021,
+      "end": 20.321,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 5,
+      "start": 25.163,
+      "end": 25.743,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 6,
+      "start": 29.485,
+      "end": 30.045,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 7,
+      "start": 36.927,
+      "end": 38.147,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 8,
+      "start": 38.948,
+      "end": 39.628,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 9,
+      "start": 41.412,
+      "end": 42.132,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 10,
+      "start": 42.673,
+      "end": 43.093,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 11,
+      "start": 43.954,
+      "end": 44.314,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 12,
+      "start": 45.294,
+      "end": 45.454,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 13,
+      "start": 46.475,
+      "end": 46.895,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 14,
+      "start": 48.256,
+      "end": 48.856,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 15,
+      "start": 49.757,
+      "end": 52.258,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 16,
+      "start": 52.338,
+      "end": 52.439,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 17,
+      "start": 53.619,
+      "end": 54.42,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 18,
+      "start": 55.44,
+      "end": 55.66,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 19,
+      "start": 56.061,
+      "end": 57.562,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 20,
+      "start": 59.463,
+      "end": 59.583,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 21,
+      "start": 59.603,
+      "end": 60.223,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 22,
+      "start": 62.424,
+      "end": 62.825,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 23,
+      "start": 63.765,
+      "end": 64.005,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 24,
+      "start": 67.107,
+      "end": 67.267,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 25,
+      "start": 67.287,
+      "end": 68.308,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 26,
+      "start": 73.703,
+      "end": 74.103,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 27,
+      "start": 76.326,
+      "end": 77.587,
+      "konusmaci": "Aslan",
+      "muhatap": "Öğretmen",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 28,
+      "start": 79.829,
+      "end": 81.03,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 29,
+      "start": 81.07,
+      "end": 81.571,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 30,
+      "start": 88.858,
+      "end": 96.526,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "kismi",
+      "not": null
+    },
+    {
+      "segment_id": 31,
+      "start": 96.546,
+      "end": 96.766,
+      "konusmaci": "Öğretmen",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 32,
+      "start": 131.929,
+      "end": 133.11,
+      "konusmaci": "Baba",
+      "muhatap": "Belirsiz",
+      "gorunuyor": "evet",
+      "not": "Konuşmacı arkası dönük bir şekilde evin içine sesleniyor."
+    },
+    {
+      "segment_id": 33,
+      "start": 137.492,
+      "end": 138.753,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 34,
+      "start": 138.793,
+      "end": 140.514,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 35,
+      "start": 140.534,
+      "end": 141.934,
+      "konusmaci": "DisSes",
+      "muhatap": "Kalabalik",
+      "gorunuyor": "hayir",
+      "not": "Televizyondan bir konuşma"
+    },
+    {
+      "segment_id": 36,
+      "start": 141.994,
+      "end": 142.174,
+      "konusmaci": "DisSes",
+      "muhatap": "Kalabalik",
+      "gorunuyor": "hayir",
+      "not": "Televizyondan bir konuşma"
+    },
+    {
+      "segment_id": 37,
+      "start": 142.194,
+      "end": 142.375,
+      "konusmaci": "DisSes",
+      "muhatap": "Kalabalik",
+      "gorunuyor": "hayir",
+      "not": "Televizyondan bir konuşma"
+    },
+    {
+      "segment_id": 38,
+      "start": 142.395,
+      "end": 144.896,
+      "konusmaci": "DisSes",
+      "muhatap": "Kalabalik",
+      "gorunuyor": "hayir",
+      "not": "Televizyondan bir konuşma"
+    },
+    {
+      "segment_id": 39,
+      "start": 147.117,
+      "end": 147.958,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 40,
+      "start": 147.978,
+      "end": 150.079,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 41,
+      "start": 150.239,
+      "end": 151.68,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 42,
+      "start": 151.74,
+      "end": 153.14,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 43,
+      "start": 153.16,
+      "end": 153.821,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 44,
+      "start": 153.841,
+      "end": 155.982,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 45,
+      "start": 156.022,
+      "end": 157.943,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 46,
+      "start": 160.647,
+      "end": 161.988,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 47,
+      "start": 162.048,
+      "end": 163.95,
+      "konusmaci": "Baba",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 48,
+      "start": 171.017,
+      "end": 171.317,
+      "konusmaci": "Baba",
+      "muhatap": "Anne",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 49,
+      "start": 171.337,
+      "end": 171.937,
+      "konusmaci": "Baba",
+      "muhatap": "Anne",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 50,
+      "start": 171.957,
+      "end": 173.078,
+      "konusmaci": "Baba",
+      "muhatap": "Anne",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 51,
+      "start": 173.479,
+      "end": 174.26,
+      "konusmaci": "Anne",
+      "muhatap": "Baba",
+      "gorunuyor": "hayir",
+      "not": null
+    },
+    {
+      "segment_id": 52,
+      "start": 175.801,
+      "end": 176.442,
+      "konusmaci": "DisSes",
+      "muhatap": "Kalabalik",
+      "gorunuyor": "hayir",
+      "not": "Televizyondan bir konuşma"
+    }
+  ],
+  "bosluklar": [
+    {
+      "gap_id": 0,
+      "start": 0.0,
+      "end": 5.002,
+      "gorunen_karakterler": [
+        "Aslan"
+      ],
+      "odak_karakterler": [
+        "Aslan"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 1,
+      "start": 5.002,
+      "end": 10.004,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [
+        "Öğretmen"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 2,
+      "start": 12.35,
+      "end": 17.834,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 3,
+      "start": 20.382,
+      "end": 25.141,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 4,
+      "start": 25.816,
+      "end": 29.478,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 5,
+      "start": 30.102,
+      "end": 36.92,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 6,
+      "start": 39.687,
+      "end": 41.375,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 7,
+      "start": 50.457,
+      "end": 51.989,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 8,
+      "start": 57.592,
+      "end": 59.431,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 9,
+      "start": 60.224,
+      "end": 62.3,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 10,
+      "start": 68.341,
+      "end": 73.64,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 11,
+      "start": 74.163,
+      "end": 76.289,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 12,
+      "start": 77.723,
+      "end": 79.765,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 13,
+      "start": 81.571,
+      "end": 88.726,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 14,
+      "start": 96.91,
+      "end": 104.583,
+      "gorunen_karakterler": [
+        "Öğretmen",
+        "Aslan"
+      ],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 15,
+      "start": 104.583,
+      "end": 111.41,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 16,
+      "start": 111.41,
+      "end": 118.237,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 17,
+      "start": 118.237,
+      "end": 125.065,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 18,
+      "start": 125.065,
+      "end": 131.892,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 19,
+      "start": 133.124,
+      "end": 137.492,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 20,
+      "start": 145.223,
+      "end": 147.046,
+      "gorunen_karakterler": [
+        "Şahin"
+      ],
+      "odak_karakterler": [
+        "Şahin"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 21,
+      "start": 164.157,
+      "end": 168.106,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 22,
+      "start": 168.275,
+      "end": 170.975,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 23,
+      "start": 176.763,
+      "end": 180.0,
+      "gorunen_karakterler": [
+        "Şahin",
+        "Aslan"
+      ],
+      "odak_karakterler": [
+        "Şahin",
+        "Aslan"
+      ],
+      "not": null
+    }
+  ]
+}

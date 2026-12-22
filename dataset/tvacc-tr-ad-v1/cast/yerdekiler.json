@@ -1,0 +1,31 @@
+{
+ "production": {
+  "id": "yerdekiler",
+  "title": "Yerdekiler",
+  "year": 2016
+ },
+ "characters": [
+  {
+   "ad": "Baba",
+   "oyuncu": null,
+   "hitaplar": [
+    "baba"
+   ],
+   "gorunum": "İşitme ve konuşma engelli genç/orta yaşlı temizlik işçisi baba.",
+   "kaynak": [
+    "transkript:yerdekiler_huqBz7K8REQ_180"
+   ]
+  },
+  {
+   "ad": "Oğlu",
+   "oyuncu": null,
+   "hitaplar": [
+    "oğlum"
+   ],
+   "gorunum": "Babasının tek varlığı olan küçük erkek çocuk.",
+   "kaynak": [
+    "transkript:yerdekiler_huqBz7K8REQ_180"
+   ]
+  }
+ ]
+}

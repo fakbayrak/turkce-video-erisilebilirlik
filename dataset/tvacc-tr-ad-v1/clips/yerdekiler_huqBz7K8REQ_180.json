@@ -1,0 +1,931 @@
+{
+ "clip_id": "yerdekiler_huqBz7K8REQ_180",
+ "youtube_id": "huqBz7K8REQ",
+ "youtube_url": "https://www.youtube.com/watch?v=huqBz7K8REQ",
+ "start_s": 180,
+ "duration_s": 180.0,
+ "production": {
+  "id": "yerdekiler",
+  "title": "Yerdekiler",
+  "year": 2016
+ },
+ "split": "dev",
+ "guideline_version": "v1.0",
+ "time_note": "start/end = klip içi saniye; yt_start/yt_end = YouTube video saati (start_s + klip içi).",
+ "transcript": [
+  {
+   "segment_id": 0,
+   "start": 21.3,
+   "end": 25.4,
+   "yt_start": 201.3,
+   "yt_end": 205.4,
+   "whisper_text": "Baba!",
+   "gold_text": "Baba!",
+   "hallucination": false,
+   "speaker": "Oğlu",
+   "addressee": "Baba",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 1,
+   "start": 89.0,
+   "end": 90.1,
+   "yt_start": 269.0,
+   "yt_end": 270.1,
+   "whisper_text": "Eee?",
+   "gold_text": "Eee?",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": "Oğlu",
+   "visible": "evet",
+   "note": "İşitme engelli babanın çıkardığı ses",
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 2,
+   "start": 90.5,
+   "end": 90.7,
+   "yt_start": 270.5,
+   "yt_end": 270.7,
+   "whisper_text": "Eee?",
+   "gold_text": "",
+   "hallucination": true,
+   "speaker": "Belirsiz",
+   "addressee": null,
+   "visible": "hayir",
+   "note": "whisper_halusinasyonu",
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 3,
+   "start": 95.8,
+   "end": 97.1,
+   "yt_start": 275.8,
+   "yt_end": 277.1,
+   "whisper_text": "abone ol",
+   "gold_text": "",
+   "hallucination": true,
+   "speaker": "Belirsiz",
+   "addressee": null,
+   "visible": "hayir",
+   "note": "whisper_halusinasyonu",
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 4,
+   "start": 131.3,
+   "end": 132.5,
+   "yt_start": 311.3,
+   "yt_end": 312.5,
+   "whisper_text": "Altyazı M.K.",
+   "gold_text": "",
+   "hallucination": true,
+   "speaker": "Belirsiz",
+   "addressee": null,
+   "visible": "hayir",
+   "note": "whisper_halusinasyonu",
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 5,
+   "start": 165.1,
+   "end": 170.7,
+   "yt_start": 345.1,
+   "yt_end": 350.7,
+   "whisper_text": "Altyazı M.K.",
+   "gold_text": "",
+   "hallucination": true,
+   "speaker": "Belirsiz",
+   "addressee": null,
+   "visible": "hayir",
+   "note": "whisper_halusinasyonu",
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  }
+ ],
+ "ad_refs": [
+  {
+   "gap_id": 0,
+   "start": 0.0,
+   "end": 7.0,
+   "yt_start": 180.0,
+   "yt_end": 187.0,
+   "duration": 7.0,
+   "max_syllables": 30,
+   "text": "Baba, kaldırımdaki çöpleri toplar.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Baba",
+    "KadroDisi_1"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 1,
+   "start": 7.0,
+   "end": 14.165,
+   "yt_start": 187.0,
+   "yt_end": 194.165,
+   "duration": 7.165,
+   "max_syllables": 30,
+   "text": "Çöp kutusuna asılı bir poşet ekmek bulur.",
+   "is_empty": false,
+   "syllables": 15,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 2,
+   "start": 14.165,
+   "end": 21.33,
+   "yt_start": 194.165,
+   "yt_end": 201.33,
+   "duration": 7.165,
+   "max_syllables": 30,
+   "text": "Poşete bakar.",
+   "is_empty": false,
+   "syllables": 5,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 3,
+   "start": 25.748,
+   "end": 29.2,
+   "yt_start": 205.748,
+   "yt_end": 209.2,
+   "duration": 3.452,
+   "max_syllables": 18,
+   "text": "Ekmeği oğluna verir.",
+   "is_empty": false,
+   "syllables": 8,
+   "visible_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "focus_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 4,
+   "start": 29.2,
+   "end": 34.32,
+   "yt_start": 209.2,
+   "yt_end": 214.32,
+   "duration": 5.12,
+   "max_syllables": 27,
+   "text": "Birlikte sokakta yürürler.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "focus_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 5,
+   "start": 34.32,
+   "end": 42.1,
+   "yt_start": 214.32,
+   "yt_end": 222.1,
+   "duration": 7.78,
+   "max_syllables": 30,
+   "text": "Baba, kirli bir lavaboda ellerini yıkar.",
+   "is_empty": false,
+   "syllables": 15,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 6,
+   "start": 42.1,
+   "end": 49.88,
+   "yt_start": 222.1,
+   "yt_end": 229.88,
+   "duration": 7.78,
+   "max_syllables": 30,
+   "text": "Suyu kapatır.",
+   "is_empty": false,
+   "syllables": 5,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 7,
+   "start": 49.88,
+   "end": 52.96,
+   "yt_start": 229.88,
+   "yt_end": 232.96,
+   "duration": 3.08,
+   "max_syllables": 16,
+   "text": "Yerdeki sofraya otururlar.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "focus_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 8,
+   "start": 52.96,
+   "end": 56.44,
+   "yt_start": 232.96,
+   "yt_end": 236.44,
+   "duration": 3.48,
+   "max_syllables": 18,
+   "text": "Baba ekmeği böler.",
+   "is_empty": false,
+   "syllables": 7,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 9,
+   "start": 56.44,
+   "end": 62.502,
+   "yt_start": 236.44,
+   "yt_end": 242.502,
+   "duration": 6.062,
+   "max_syllables": 30,
+   "text": "Ekmeği çorbaya banarak yerler.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "focus_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 10,
+   "start": 63.565,
+   "end": 70.64,
+   "yt_start": 243.565,
+   "yt_end": 250.64,
+   "duration": 7.075,
+   "max_syllables": 30,
+   "text": "Çorba kasesi yakından görünür.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 11,
+   "start": 70.64,
+   "end": 73.977,
+   "yt_start": 250.64,
+   "yt_end": 253.977,
+   "duration": 3.337,
+   "max_syllables": 17,
+   "text": "Bir kız çocuğu simit tezgahına bakar.",
+   "is_empty": false,
+   "syllables": 13,
+   "visible_characters": [
+    "KadroDisi_2",
+    "Oğlu"
+   ],
+   "focus_characters": [
+    "KadroDisi_2"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 12,
+   "start": 74.028,
+   "end": 76.56,
+   "yt_start": 254.028,
+   "yt_end": 256.56,
+   "duration": 2.532,
+   "max_syllables": 13,
+   "text": "Tezgahtaki simitler.",
+   "is_empty": false,
+   "syllables": 7,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 13,
+   "start": 76.56,
+   "end": 79.56,
+   "yt_start": 256.56,
+   "yt_end": 259.56,
+   "duration": 3.0,
+   "max_syllables": 15,
+   "text": "Baba elindeki bozuklukları sayar.",
+   "is_empty": false,
+   "syllables": 13,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 14,
+   "start": 79.56,
+   "end": 82.32,
+   "yt_start": 259.56,
+   "yt_end": 262.32,
+   "duration": 2.76,
+   "max_syllables": 14,
+   "text": "Düşünceli görünür.",
+   "is_empty": false,
+   "syllables": 7,
+   "visible_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 15,
+   "start": 82.32,
+   "end": 84.963,
+   "yt_start": 262.32,
+   "yt_end": 264.963,
+   "duration": 2.643,
+   "max_syllables": 13,
+   "text": "Paraları cebine koyar.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 16,
+   "start": 86.026,
+   "end": 88.777,
+   "yt_start": 266.026,
+   "yt_end": 268.777,
+   "duration": 2.751,
+   "max_syllables": 14,
+   "text": "Oğluna iki simit verir.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "focus_characters": [
+    "Baba",
+    "Oğlu"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 17,
+   "start": 91.004,
+   "end": 95.847,
+   "yt_start": 271.004,
+   "yt_end": 275.847,
+   "duration": 4.843,
+   "max_syllables": 25,
+   "text": "Baba çöpten eşya alırken iki adam kavgaya tutuşur.",
+   "is_empty": false,
+   "syllables": 19,
+   "visible_characters": [
+    "Baba",
+    "KadroDisi_3",
+    "KadroDisi_4"
+   ],
+   "focus_characters": [
+    "Baba",
+    "KadroDisi_3",
+    "KadroDisi_4"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 18,
+   "start": 97.056,
+   "end": 104.858,
+   "yt_start": 277.056,
+   "yt_end": 284.858,
+   "duration": 7.802,
+   "max_syllables": 30,
+   "text": "Adamlardan biri diğerini bıçaklar. Baba korkuyla saklanır.",
+   "is_empty": false,
+   "syllables": 21,
+   "visible_characters": [
+    "Baba",
+    "KadroDisi_3",
+    "KadroDisi_4"
+   ],
+   "focus_characters": [
+    "Baba",
+    "KadroDisi_3",
+    "KadroDisi_4"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 19,
+   "start": 105.702,
+   "end": 109.56,
+   "yt_start": 285.702,
+   "yt_end": 289.56,
+   "duration": 3.858,
+   "max_syllables": 20,
+   "text": "Saldırgan kaçar. Baba saklandığı yerden çıkar.",
+   "is_empty": false,
+   "syllables": 15,
+   "visible_characters": [
+    "Baba",
+    "KadroDisi_4"
+   ],
+   "focus_characters": [
+    "Baba",
+    "KadroDisi_4"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 20,
+   "start": 109.56,
+   "end": 113.78,
+   "yt_start": 289.56,
+   "yt_end": 293.78,
+   "duration": 4.22,
+   "max_syllables": 22,
+   "text": "Baba yerde yatan yaralı adamın yanına gider.",
+   "is_empty": false,
+   "syllables": 17,
+   "visible_characters": [
+    "Baba",
+    "KadroDisi_3"
+   ],
+   "focus_characters": [
+    "Baba",
+    "KadroDisi_3"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 21,
+   "start": 113.78,
+   "end": 118.0,
+   "yt_start": 293.78,
+   "yt_end": 298.0,
+   "duration": 4.22,
+   "max_syllables": 22,
+   "text": "Baba yaraya bastırırken bir polis gelir.",
+   "is_empty": false,
+   "syllables": 14,
+   "visible_characters": [
+    "Baba",
+    "KadroDisi_3",
+    "KadroDisi_5"
+   ],
+   "focus_characters": [
+    "Baba",
+    "KadroDisi_5"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 22,
+   "start": 118.0,
+   "end": 122.0,
+   "yt_start": 298.0,
+   "yt_end": 302.0,
+   "duration": 4.0,
+   "max_syllables": 21,
+   "text": "Polis babayı kelepçeler. Baba çırpınır.",
+   "is_empty": false,
+   "syllables": 14,
+   "visible_characters": [
+    "Baba",
+    "KadroDisi_3",
+    "KadroDisi_5"
+   ],
+   "focus_characters": [
+    "Baba",
+    "KadroDisi_5"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 23,
+   "start": 122.0,
+   "end": 126.653,
+   "yt_start": 302.0,
+   "yt_end": 306.653,
+   "duration": 4.653,
+   "max_syllables": 24,
+   "text": "Polis babayı zorla götürür.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Baba",
+    "KadroDisi_5"
+   ],
+   "focus_characters": [
+    "Baba",
+    "KadroDisi_5"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 24,
+   "start": 126.653,
+   "end": 131.305,
+   "yt_start": 306.653,
+   "yt_end": 311.305,
+   "duration": 4.653,
+   "max_syllables": 24,
+   "text": "Baba karanlık bir odaya itilir.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 25,
+   "start": 132.466,
+   "end": 136.753,
+   "yt_start": 312.466,
+   "yt_end": 316.753,
+   "duration": 4.287,
+   "max_syllables": 22,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 26,
+   "start": 136.753,
+   "end": 141.04,
+   "yt_start": 316.753,
+   "yt_end": 321.04,
+   "duration": 4.287,
+   "max_syllables": 22,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 27,
+   "start": 141.04,
+   "end": 144.08,
+   "yt_start": 321.04,
+   "yt_end": 324.08,
+   "duration": 3.04,
+   "max_syllables": 15,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 28,
+   "start": 144.08,
+   "end": 146.84,
+   "yt_start": 324.08,
+   "yt_end": 326.84,
+   "duration": 2.76,
+   "max_syllables": 14,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 29,
+   "start": 146.84,
+   "end": 150.84,
+   "yt_start": 326.84,
+   "yt_end": 330.84,
+   "duration": 4.0,
+   "max_syllables": 21,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 30,
+   "start": 150.84,
+   "end": 155.18,
+   "yt_start": 330.84,
+   "yt_end": 335.18,
+   "duration": 4.34,
+   "max_syllables": 23,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 31,
+   "start": 155.18,
+   "end": 159.52,
+   "yt_start": 335.18,
+   "yt_end": 339.52,
+   "duration": 4.34,
+   "max_syllables": 23,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 32,
+   "start": 159.52,
+   "end": 165.102,
+   "yt_start": 339.52,
+   "yt_end": 345.102,
+   "duration": 5.582,
+   "max_syllables": 29,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 33,
+   "start": 171.312,
+   "end": 173.438,
+   "yt_start": 351.312,
+   "yt_end": 353.438,
+   "duration": 2.126,
+   "max_syllables": 10,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  }
+ ],
+ "characters": {
+  "cast": [
+   {
+    "ad": "Baba",
+    "oyuncu": null,
+    "hitaplar": [
+     "baba"
+    ],
+    "gorunum": "İşitme ve konuşma engelli genç/orta yaşlı temizlik işçisi baba.",
+    "kaynak": [
+     "transkript:yerdekiler_huqBz7K8REQ_180"
+    ]
+   },
+   {
+    "ad": "Oğlu",
+    "oyuncu": null,
+    "hitaplar": [
+     "oğlum"
+    ],
+    "gorunum": "Babasının tek varlığı olan küçük erkek çocuk.",
+    "kaynak": [
+     "transkript:yerdekiler_huqBz7K8REQ_180"
+    ]
+   }
+  ],
+  "out_of_cast_notes": {
+   "KadroDisi_1": "Sokakta yürüyen adam",
+   "KadroDisi_2": "Simit tezgahına bakan kız çocuğu",
+   "KadroDisi_3": "Kavga eden adamlardan bıçaklanan",
+   "KadroDisi_4": "Kavga eden adamlardan bıçaklayan",
+   "KadroDisi_5": "Polis memuru"
+  }
+ },
+ "sound_events": [
+  {
+   "start": 0.0,
+   "end": 5.0,
+   "yt_start": 180.0,
+   "yt_end": 185.0,
+   "label": "araba sesi",
+   "overlaps_speech": false,
+   "importance": "dusuk",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 34.0,
+   "end": 48.0,
+   "yt_start": 214.0,
+   "yt_end": 228.0,
+   "label": "diger:su sesi",
+   "overlaps_speech": false,
+   "importance": "orta",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 70.0,
+   "end": 90.0,
+   "yt_start": 250.0,
+   "yt_end": 270.0,
+   "label": "araba sesi",
+   "overlaps_speech": true,
+   "importance": "dusuk",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 85.0,
+   "end": 95.0,
+   "yt_start": 265.0,
+   "yt_end": 275.0,
+   "label": "diger:çöp karıştırma sesi",
+   "overlaps_speech": true,
+   "importance": "dusuk",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 95.0,
+   "end": 105.0,
+   "yt_start": 275.0,
+   "yt_end": 285.0,
+   "label": "diger:kavga sesleri",
+   "overlaps_speech": false,
+   "importance": "yuksek",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 105.0,
+   "end": 110.0,
+   "yt_start": 285.0,
+   "yt_end": 290.0,
+   "label": "ayak sesleri",
+   "overlaps_speech": false,
+   "importance": "orta",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 118.0,
+   "end": 125.0,
+   "yt_start": 298.0,
+   "yt_end": 305.0,
+   "label": "bağırma",
+   "overlaps_speech": false,
+   "importance": "yuksek",
+   "note": "Baba'nın çırpınırken çıkardığı sesler",
+   "source": "silver_vlm"
+  }
+ ]
+}

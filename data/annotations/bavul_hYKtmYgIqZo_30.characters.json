@@ -1,0 +1,385 @@
+{
+  "klip": "bavul_hYKtmYgIqZo_30",
+  "kilavuz_surumu": "v1.0",
+  "kadro_disi_notlari": {
+    "KadroDisi_1": "Fatma'nın erkek kardeşi"
+  },
+  "konusmacilar": [
+    {
+      "segment_id": 0,
+      "start": 62.003,
+      "end": 62.323,
+      "konusmaci": "Anne",
+      "muhatap": null,
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 1,
+      "start": 63.444,
+      "end": 64.705,
+      "konusmaci": "Anne",
+      "muhatap": null,
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 2,
+      "start": 66.085,
+      "end": 67.807,
+      "konusmaci": "Anne",
+      "muhatap": null,
+      "gorunuyor": "evet",
+      "not": "dil_disi:kurtce"
+    },
+    {
+      "segment_id": 3,
+      "start": 72.147,
+      "end": 74.109,
+      "konusmaci": "Anne",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": "dil_disi:kurtce"
+    },
+    {
+      "segment_id": 4,
+      "start": 74.129,
+      "end": 76.391,
+      "konusmaci": "Anne",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": "dil_disi:kurtce"
+    },
+    {
+      "segment_id": 5,
+      "start": 76.431,
+      "end": 83.098,
+      "konusmaci": "Anne",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": "dil_disi:kurtce"
+    },
+    {
+      "segment_id": 6,
+      "start": 148.132,
+      "end": 149.494,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "Anne",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 7,
+      "start": 149.954,
+      "end": 150.795,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "Anne",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 8,
+      "start": 150.815,
+      "end": 154.339,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "Anne",
+      "gorunuyor": "evet",
+      "not": null
+    },
+    {
+      "segment_id": 9,
+      "start": 154.439,
+      "end": 155.841,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "Anne",
+      "gorunuyor": "evet",
+      "not": null
+    }
+  ],
+  "bosluklar": [
+    {
+      "gap_id": 0,
+      "start": 0.0,
+      "end": 6.333,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 1,
+      "start": 6.333,
+      "end": 12.666,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 2,
+      "start": 12.666,
+      "end": 19.0,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 3,
+      "start": 19.0,
+      "end": 25.333,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 4,
+      "start": 25.333,
+      "end": 29.967,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 5,
+      "start": 30.035,
+      "end": 35.982,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 6,
+      "start": 35.982,
+      "end": 41.928,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 7,
+      "start": 41.928,
+      "end": 47.875,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 8,
+      "start": 47.875,
+      "end": 54.894,
+      "gorunen_karakterler": [
+        "Anne"
+      ],
+      "odak_karakterler": [
+        "Anne"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 9,
+      "start": 54.894,
+      "end": 61.912,
+      "gorunen_karakterler": [
+        "Anne"
+      ],
+      "odak_karakterler": [
+        "Anne"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 10,
+      "start": 68.29,
+      "end": 72.087,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 11,
+      "start": 85.807,
+      "end": 88.777,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 12,
+      "start": 93.485,
+      "end": 96.083,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 13,
+      "start": 96.083,
+      "end": 103.375,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 14,
+      "start": 103.375,
+      "end": 110.666,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 15,
+      "start": 110.666,
+      "end": 117.958,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null
+    },
+    {
+      "gap_id": 16,
+      "start": 117.958,
+      "end": 125.483,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 17,
+      "start": 125.483,
+      "end": 133.008,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 18,
+      "start": 133.008,
+      "end": 140.533,
+      "gorunen_karakterler": [
+        "Fatma"
+      ],
+      "odak_karakterler": [
+        "Fatma"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 19,
+      "start": 140.533,
+      "end": 148.058,
+      "gorunen_karakterler": [
+        "Fatma",
+        "KadroDisi_1",
+        "Anne"
+      ],
+      "odak_karakterler": [
+        "Anne",
+        "KadroDisi_1"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 20,
+      "start": 156.547,
+      "end": 158.42,
+      "gorunen_karakterler": [
+        "Fatma",
+        "KadroDisi_1",
+        "Anne"
+      ],
+      "odak_karakterler": [
+        "Anne",
+        "KadroDisi_1"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 21,
+      "start": 164.039,
+      "end": 172.019,
+      "gorunen_karakterler": [
+        "Fatma",
+        "KadroDisi_1",
+        "Anne"
+      ],
+      "odak_karakterler": [
+        "KadroDisi_1"
+      ],
+      "not": null
+    },
+    {
+      "gap_id": 22,
+      "start": 172.019,
+      "end": 180.0,
+      "gorunen_karakterler": [
+        "Fatma",
+        "KadroDisi_1",
+        "Anne"
+      ],
+      "odak_karakterler": [
+        "KadroDisi_1",
+        "Fatma",
+        "Anne"
+      ],
+      "not": null
+    }
+  ]
+}

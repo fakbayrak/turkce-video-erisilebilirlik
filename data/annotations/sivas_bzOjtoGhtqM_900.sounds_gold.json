@@ -1,0 +1,74 @@
+[
+  {
+    "klip": "sivas_bzOjtoGhtqM_900",
+    "start": 5.0,
+    "end": 8.0,
+    "label": "kapı",
+    "konusma_ile_cakisiyor": false,
+    "onem": "dusuk",
+    "not": null
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_900",
+    "start": 98.0,
+    "end": 101.0,
+    "label": "kapı",
+    "konusma_ile_cakisiyor": false,
+    "onem": "dusuk",
+    "not": null
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_900",
+    "start": 104.0,
+    "end": 121.0,
+    "label": "ayak sesleri",
+    "konusma_ile_cakisiyor": false,
+    "onem": "dusuk",
+    "not": null
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_900",
+    "start": 115.0,
+    "end": 118.0,
+    "label": "diger:at nal yürüme sesi",
+    "konusma_ile_cakisiyor": false,
+    "onem": "orta",
+    "not": null
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_900",
+    "start": 128.0,
+    "end": 129.0,
+    "label": "kapı",
+    "konusma_ile_cakisiyor": false,
+    "onem": "yuksek",
+    "not": null
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_900",
+    "start": 135.0,
+    "end": 137.0,
+    "label": "diger:tabak-çanak sesi",
+    "konusma_ile_cakisiyor": false,
+    "onem": "dusuk",
+    "not": null
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_900",
+    "start": 138.0,
+    "end": 140.0,
+    "label": "diger:soba alev sesi",
+    "konusma_ile_cakisiyor": true,
+    "onem": "orta",
+    "not": null
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_900",
+    "start": 155.0,
+    "end": 157.0,
+    "label": "diger:inek möö sesi",
+    "konusma_ile_cakisiyor": true,
+    "onem": "dusuk",
+    "not": null
+  }
+]

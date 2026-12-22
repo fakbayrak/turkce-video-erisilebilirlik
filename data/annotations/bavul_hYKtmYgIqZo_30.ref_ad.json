@@ -1,0 +1,260 @@
+{
+  "klip": "bavul_hYKtmYgIqZo_30",
+  "kilavuz_surumu": "v1.0",
+  "annotator": "faruk",
+  "gaps": [
+    {
+      "gap_id": 0,
+      "start": 0.0,
+      "end": 6.333,
+      "duration": 6.333,
+      "max_syl": 30,
+      "text": "Fatma terasta ayakkabıyı kuruması için asıyor.",
+      "is_empty": false,
+      "syllables": 19,
+      "not": null
+    },
+    {
+      "gap_id": 1,
+      "start": 6.333,
+      "end": 12.666,
+      "duration": 6.333,
+      "max_syl": 30,
+      "text": "Fatma, hortumu alıp başka bir yere koyuyor.",
+      "is_empty": false,
+      "syllables": 15,
+      "not": null
+    },
+    {
+      "gap_id": 2,
+      "start": 12.666,
+      "end": 19.0,
+      "duration": 6.333,
+      "max_syl": 30,
+      "text": "Fatma sepeti alıp çamaşırları toplamaya başlıyor.",
+      "is_empty": false,
+      "syllables": 19,
+      "not": null
+    },
+    {
+      "gap_id": 3,
+      "start": 19.0,
+      "end": 25.333,
+      "duration": 6.333,
+      "max_syl": 30,
+      "text": "Fatma telefonuna gelen mesaja bakıyor.",
+      "is_empty": false,
+      "syllables": 15,
+      "not": null
+    },
+    {
+      "gap_id": 4,
+      "start": 25.333,
+      "end": 29.967,
+      "duration": 4.634,
+      "max_syl": 24,
+      "text": "Fatma telefonunda Zeynep'ten gelen mesajı okuyor.",
+      "is_empty": false,
+      "syllables": 18,
+      "not": null
+    },
+    {
+      "gap_id": 5,
+      "start": 30.035,
+      "end": 35.982,
+      "duration": 5.947,
+      "max_syl": 30,
+      "text": "Fatma telefonda mesaj yazıyor.",
+      "is_empty": false,
+      "syllables": 11,
+      "not": null
+    },
+    {
+      "gap_id": 6,
+      "start": 35.982,
+      "end": 41.928,
+      "duration": 5.947,
+      "max_syl": 30,
+      "text": "Fatma çamaşırları topluyor.",
+      "is_empty": false,
+      "syllables": 10,
+      "not": null
+    },
+    {
+      "gap_id": 7,
+      "start": 41.928,
+      "end": 47.875,
+      "duration": 5.947,
+      "max_syl": 30,
+      "text": "Fatma çamaşırları topluyor.",
+      "is_empty": false,
+      "syllables": 10,
+      "not": null
+    },
+    {
+      "gap_id": 8,
+      "start": 47.875,
+      "end": 54.894,
+      "duration": 7.019,
+      "max_syl": 30,
+      "text": "Telefon çalıyor.",
+      "is_empty": false,
+      "syllables": 6,
+      "not": null
+    },
+    {
+      "gap_id": 9,
+      "start": 54.894,
+      "end": 61.912,
+      "duration": 7.018,
+      "max_syl": 30,
+      "text": "Anne telefonu açıyor.",
+      "is_empty": false,
+      "syllables": 9,
+      "not": null
+    },
+    {
+      "gap_id": 10,
+      "start": 68.29,
+      "end": 72.087,
+      "duration": 3.797,
+      "max_syl": 20,
+      "text": "Fatma çamaşır sepetiyle odaya giriyor.",
+      "is_empty": false,
+      "syllables": 15,
+      "not": null
+    },
+    {
+      "gap_id": 11,
+      "start": 85.807,
+      "end": 88.777,
+      "duration": 2.97,
+      "max_syl": 15,
+      "text": "Fatma bavula çamaşır yerleştiriyor.",
+      "is_empty": false,
+      "syllables": 13,
+      "not": null
+    },
+    {
+      "gap_id": 12,
+      "start": 93.485,
+      "end": 96.083,
+      "duration": 2.598,
+      "max_syl": 13,
+      "text": "Fatma kıyafet dürüp bavula koyuyor.",
+      "is_empty": false,
+      "syllables": 13,
+      "not": null
+    },
+    {
+      "gap_id": 13,
+      "start": 96.083,
+      "end": 103.375,
+      "duration": 7.292,
+      "max_syl": 30,
+      "text": "Fatma, kıyafetleri yerleştirmeyi bitirip bavulun fermuarını kapatıyor.",
+      "is_empty": false,
+      "syllables": 27,
+      "not": null
+    },
+    {
+      "gap_id": 14,
+      "start": 103.375,
+      "end": 110.666,
+      "duration": 7.292,
+      "max_syl": 30,
+      "text": "Fatma, bavulu kapattıktan sonra çamaşır sepetini alıp odadan ayrılıyor.",
+      "is_empty": false,
+      "syllables": 27,
+      "not": null
+    },
+    {
+      "gap_id": 15,
+      "start": 110.666,
+      "end": 117.958,
+      "duration": 7.292,
+      "max_syl": 30,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 16,
+      "start": 117.958,
+      "end": 125.483,
+      "duration": 7.525,
+      "max_syl": 30,
+      "text": "Fatma, aynanın karşısında başörtüsünü düzeltiyor.",
+      "is_empty": false,
+      "syllables": 18,
+      "not": null
+    },
+    {
+      "gap_id": 17,
+      "start": 125.483,
+      "end": 133.008,
+      "duration": 7.525,
+      "max_syl": 30,
+      "text": "Fatma ayna karşısında başörtüsünü düzeltiyor, çantasını omzuna takıp ayrılıyor.",
+      "is_empty": false,
+      "syllables": 30,
+      "not": null
+    },
+    {
+      "gap_id": 18,
+      "start": 133.008,
+      "end": 140.533,
+      "duration": 7.525,
+      "max_syl": 30,
+      "text": "Fatma evin kapısından çıkarak valizi ve ayakkabılarını yere bırakıyor.",
+      "is_empty": false,
+      "syllables": 28,
+      "not": null
+    },
+    {
+      "gap_id": 19,
+      "start": 140.533,
+      "end": 148.058,
+      "duration": 7.525,
+      "max_syl": 30,
+      "text": "Fatma'nın kardeşi ve annesi kapıya geliyor.",
+      "is_empty": false,
+      "syllables": 16,
+      "not": null
+    },
+    {
+      "gap_id": 20,
+      "start": 156.547,
+      "end": 158.42,
+      "duration": 1.873,
+      "max_syl": 9,
+      "text": "Kardeş ve anne sarılıyor.",
+      "is_empty": false,
+      "syllables": 9,
+      "not": null
+    },
+    {
+      "gap_id": 21,
+      "start": 164.039,
+      "end": 172.019,
+      "duration": 7.981,
+      "max_syl": 30,
+      "text": "Kardeş, ayakkabılarını giyiyor ve asansör çağırıyor.",
+      "is_empty": false,
+      "syllables": 20,
+      "not": null
+    },
+    {
+      "gap_id": 22,
+      "start": 172.019,
+      "end": 180.0,
+      "duration": 7.981,
+      "max_syl": 30,
+      "text": "Kardeş bavulunu alıp ailesiyle vedalaşıyor ve asansöre binip ayrılıyor.",
+      "is_empty": false,
+      "syllables": 29,
+      "not": null
+    }
+  ]
+}

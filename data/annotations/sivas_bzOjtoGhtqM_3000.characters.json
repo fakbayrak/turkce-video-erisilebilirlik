@@ -1,0 +1,630 @@
+{
+  "klip": "sivas_bzOjtoGhtqM_3000",
+  "kilavuz_surumu": "v1.0",
+  "kadro_disi_notlari": {
+    "KadroDisi_1": "Kısa saçlı, mavi montlu, diğer köpeği tutan erkek çocuk.",
+    "KadroDisi_2": "Kısa saçlı, yeşil montlu erkek çocuk."
+  },
+  "silver_model": "gemini-3.1-pro-preview",
+  "konusmacilar": [
+    {
+      "segment_id": 0,
+      "start": 12.5,
+      "end": 13.2,
+      "konusmaci": "Aslan",
+      "muhatap": "Ayşe",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 1,
+      "start": 13.2,
+      "end": 14.8,
+      "konusmaci": "Aslan",
+      "muhatap": "Ayşe",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 2,
+      "start": 15.1,
+      "end": 15.6,
+      "konusmaci": "Ayşe",
+      "muhatap": "Aslan",
+      "gorunuyor": "hayir",
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 3,
+      "start": 32.2,
+      "end": 32.7,
+      "konusmaci": "Belirsiz",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 4,
+      "start": 33.3,
+      "end": 34.8,
+      "konusmaci": "Kalabalik",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 5,
+      "start": 35.2,
+      "end": 36.0,
+      "konusmaci": "Belirsiz",
+      "muhatap": "Belirsiz",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 6,
+      "start": 36.2,
+      "end": 37.5,
+      "konusmaci": "Belirsiz",
+      "muhatap": "Belirsiz",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "human"
+    },
+    {
+      "segment_id": 7,
+      "start": 58.5,
+      "end": 59.8,
+      "konusmaci": "Aslan",
+      "muhatap": "Hasan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 8,
+      "start": 60.1,
+      "end": 61.8,
+      "konusmaci": "Aslan",
+      "muhatap": "Hasan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 9,
+      "start": 62.5,
+      "end": 64.0,
+      "konusmaci": "Hasan",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 10,
+      "start": 64.5,
+      "end": 64.7,
+      "konusmaci": "Hasan",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 11,
+      "start": 66.1,
+      "end": 70.1,
+      "konusmaci": "Hasan",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 12,
+      "start": 70.1,
+      "end": 70.5,
+      "konusmaci": "Hasan",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 13,
+      "start": 77.0,
+      "end": 78.3,
+      "konusmaci": "Aslan",
+      "muhatap": "Hasan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 14,
+      "start": 103.5,
+      "end": 104.4,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "Kalabalik",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 15,
+      "start": 108.9,
+      "end": 111.9,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 16,
+      "start": 112.1,
+      "end": 113.5,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "Aslan",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 17,
+      "start": 113.8,
+      "end": 118.7,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "KadroDisi_1",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 18,
+      "start": 118.7,
+      "end": 120.2,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "KadroDisi_1",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 19,
+      "start": 120.2,
+      "end": 123.0,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "KadroDisi_1",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 20,
+      "start": 123.0,
+      "end": 126.2,
+      "konusmaci": "KadroDisi_1",
+      "muhatap": "KadroDisi_1",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 21,
+      "start": 165.5,
+      "end": 167.0,
+      "konusmaci": "KadroDisi_2",
+      "muhatap": "Kalabalik",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 22,
+      "start": 171.8,
+      "end": 173.2,
+      "konusmaci": "KadroDisi_2",
+      "muhatap": "Kalabalik",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    }
+  ],
+  "bosluklar": [
+    {
+      "gap_id": 0,
+      "start": 0.0,
+      "end": 5.913,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Ayşe"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "Ayşe"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 1,
+      "start": 5.913,
+      "end": 11.827,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Ayşe"
+      ],
+      "odak_karakterler": [
+        "Ayşe"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 2,
+      "start": 16.113,
+      "end": 20.16,
+      "gorunen_karakterler": [
+        "Aslan"
+      ],
+      "odak_karakterler": [
+        "Aslan"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 3,
+      "start": 20.16,
+      "end": 24.208,
+      "gorunen_karakterler": [
+        "Aslan"
+      ],
+      "odak_karakterler": [
+        "Aslan"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 4,
+      "start": 24.208,
+      "end": 28.285,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Sivas",
+        "Kalabalik"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 5,
+      "start": 28.285,
+      "end": 32.363,
+      "gorunen_karakterler": [
+        "Sivas",
+        "Kalabalik"
+      ],
+      "odak_karakterler": [
+        "Kalabalik"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 6,
+      "start": 38.523,
+      "end": 42.632,
+      "gorunen_karakterler": [
+        "Sivas",
+        "Kalabalik"
+      ],
+      "odak_karakterler": [
+        "Kalabalik"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 7,
+      "start": 42.632,
+      "end": 46.741,
+      "gorunen_karakterler": [
+        "Sivas",
+        "Hasan",
+        "Kalabalik"
+      ],
+      "odak_karakterler": [
+        "Hasan"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 8,
+      "start": 48.428,
+      "end": 50.825,
+      "gorunen_karakterler": [
+        "Sivas",
+        "Hasan"
+      ],
+      "odak_karakterler": [
+        "Hasan"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 9,
+      "start": 51.938,
+      "end": 58.385,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Hasan",
+        "Sivas"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "Hasan",
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 10,
+      "start": 70.737,
+      "end": 73.876,
+      "gorunen_karakterler": [
+        "Hasan"
+      ],
+      "odak_karakterler": [
+        "Hasan"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 11,
+      "start": 74.517,
+      "end": 76.93,
+      "gorunen_karakterler": [
+        "Hasan",
+        "Aslan",
+        "Sivas"
+      ],
+      "odak_karakterler": [
+        "Hasan"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 12,
+      "start": 78.258,
+      "end": 83.421,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Hasan",
+        "Kalabalik"
+      ],
+      "odak_karakterler": [
+        "Kalabalik"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 13,
+      "start": 83.421,
+      "end": 88.583,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Hasan",
+        "Sivas"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "Hasan"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 14,
+      "start": 88.583,
+      "end": 94.875,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Sivas",
+        "KadroDisi_1"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 15,
+      "start": 94.875,
+      "end": 99.333,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Sivas",
+        "KadroDisi_1"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "Sivas",
+        "KadroDisi_1"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 16,
+      "start": 99.333,
+      "end": 103.441,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Sivas"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 17,
+      "start": 104.403,
+      "end": 108.892,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Sivas",
+        "KadroDisi_1"
+      ],
+      "odak_karakterler": [
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 18,
+      "start": 127.1,
+      "end": 133.565,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Sivas",
+        "KadroDisi_1"
+      ],
+      "odak_karakterler": [
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 19,
+      "start": 133.565,
+      "end": 140.029,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Sivas",
+        "KadroDisi_1"
+      ],
+      "odak_karakterler": [
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 20,
+      "start": 140.029,
+      "end": 146.493,
+      "gorunen_karakterler": [
+        "Aslan",
+        "Sivas",
+        "KadroDisi_1"
+      ],
+      "odak_karakterler": [
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 21,
+      "start": 146.493,
+      "end": 152.958,
+      "gorunen_karakterler": [
+        "Kalabalik"
+      ],
+      "odak_karakterler": [
+        "Kalabalik"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 22,
+      "start": 152.958,
+      "end": 158.082,
+      "gorunen_karakterler": [
+        "Aslan",
+        "KadroDisi_2",
+        "Kalabalik"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "KadroDisi_2"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 23,
+      "start": 159.01,
+      "end": 165.457,
+      "gorunen_karakterler": [
+        "Aslan",
+        "KadroDisi_2",
+        "Sivas"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "KadroDisi_2",
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 24,
+      "start": 169.0,
+      "end": 171.785,
+      "gorunen_karakterler": [
+        "Aslan",
+        "KadroDisi_2",
+        "Sivas"
+      ],
+      "odak_karakterler": [
+        "Aslan",
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 25,
+      "start": 173.557,
+      "end": 180.0,
+      "gorunen_karakterler": [
+        "Sivas"
+      ],
+      "odak_karakterler": [
+        "Sivas"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    }
+  ]
+}

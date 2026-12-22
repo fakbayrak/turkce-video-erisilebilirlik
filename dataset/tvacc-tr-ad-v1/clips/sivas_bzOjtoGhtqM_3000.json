@@ -1,0 +1,1216 @@
+{
+ "clip_id": "sivas_bzOjtoGhtqM_3000",
+ "youtube_id": "bzOjtoGhtqM",
+ "youtube_url": "https://www.youtube.com/watch?v=bzOjtoGhtqM",
+ "start_s": 3000,
+ "duration_s": 180.0,
+ "production": {
+  "id": "sivas",
+  "title": "Sivas",
+  "year": 2014
+ },
+ "split": "test",
+ "guideline_version": "v1.0",
+ "time_note": "start/end = klip içi saniye; yt_start/yt_end = YouTube video saati (start_s + klip içi).",
+ "transcript": [
+  {
+   "segment_id": 0,
+   "start": 12.5,
+   "end": 13.2,
+   "yt_start": 3012.5,
+   "yt_end": 3013.2,
+   "whisper_text": "Ayşe!",
+   "gold_text": "Ayşe!",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Ayşe",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 1,
+   "start": 13.2,
+   "end": 14.8,
+   "yt_start": 3013.2,
+   "yt_end": 3014.8,
+   "whisper_text": "Niye oraya gittin?",
+   "gold_text": "Niye oraya gittin?",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Ayşe",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 2,
+   "start": 15.1,
+   "end": 15.6,
+   "yt_start": 3015.1,
+   "yt_end": 3015.6,
+   "whisper_text": "İşte.",
+   "gold_text": "İşte.",
+   "hallucination": false,
+   "speaker": "Ayşe",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 3,
+   "start": 32.2,
+   "end": 32.7,
+   "yt_start": 3032.2,
+   "yt_end": 3032.7,
+   "whisper_text": "Aslan!",
+   "gold_text": "Aslan!",
+   "hallucination": false,
+   "speaker": "Belirsiz",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 4,
+   "start": 33.3,
+   "end": 34.8,
+   "yt_start": 3033.3,
+   "yt_end": 3034.8,
+   "whisper_text": "Biz de geliyoruz!",
+   "gold_text": "Biz de geliyoruz!",
+   "hallucination": false,
+   "speaker": "Kalabalik",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 5,
+   "start": 35.2,
+   "end": 36.0,
+   "yt_start": 3035.2,
+   "yt_end": 3036.0,
+   "whisper_text": "Ömer'im ben!",
+   "gold_text": "Ömer!!",
+   "hallucination": false,
+   "speaker": "Belirsiz",
+   "addressee": "Belirsiz",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 6,
+   "start": 36.2,
+   "end": 37.5,
+   "yt_start": 3036.2,
+   "yt_end": 3037.5,
+   "whisper_text": "Ben de geleceğim lan!",
+   "gold_text": "Ben de geleceğim lan!",
+   "hallucination": false,
+   "speaker": "Belirsiz",
+   "addressee": "Belirsiz",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 7,
+   "start": 58.5,
+   "end": 59.8,
+   "yt_start": 3058.5,
+   "yt_end": 3059.8,
+   "whisper_text": "Oğlum sen göreceksin var ya.",
+   "gold_text": "Oğlum sen göreceksin var ya.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Hasan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 8,
+   "start": 60.1,
+   "end": 61.8,
+   "yt_start": 3060.1,
+   "yt_end": 3061.8,
+   "whisper_text": "Pozman'ın anasını sikecek anasını.",
+   "gold_text": "Bozo'nun anasını sikecek anasını.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Hasan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 9,
+   "start": 62.5,
+   "end": 64.0,
+   "yt_start": 3062.5,
+   "yt_end": 3064.0,
+   "whisper_text": "Ayakkabım çıktı oğlum, bekle lan!",
+   "gold_text": "Ayakkabım çıktı oğlum, bekle lan!",
+   "hallucination": false,
+   "speaker": "Hasan",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 10,
+   "start": 64.5,
+   "end": 64.7,
+   "yt_start": 3064.5,
+   "yt_end": 3064.7,
+   "whisper_text": "Lan!",
+   "gold_text": "Lan!",
+   "hallucination": false,
+   "speaker": "Hasan",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 11,
+   "start": 66.1,
+   "end": 70.1,
+   "yt_start": 3066.1,
+   "yt_end": 3070.1,
+   "whisper_text": "Bekle lan!",
+   "gold_text": "Bekle lan!",
+   "hallucination": false,
+   "speaker": "Hasan",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 12,
+   "start": 70.1,
+   "end": 70.5,
+   "yt_start": 3070.1,
+   "yt_end": 3070.5,
+   "whisper_text": "Aslı!",
+   "gold_text": "Aslan!",
+   "hallucination": false,
+   "speaker": "Hasan",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 13,
+   "start": 77.0,
+   "end": 78.3,
+   "yt_start": 3077.0,
+   "yt_end": 3078.3,
+   "whisper_text": "Göreceksin amına koyayım.",
+   "gold_text": "Göreceksin amına koyayım.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Hasan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 14,
+   "start": 103.5,
+   "end": 104.4,
+   "yt_start": 3103.5,
+   "yt_end": 3104.4,
+   "whisper_text": "Hazır mısınız lan?",
+   "gold_text": "Hazır mısınız lan?",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "Kalabalik",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 15,
+   "start": 108.9,
+   "end": 111.9,
+   "yt_start": 3108.9,
+   "yt_end": 3111.9,
+   "whisper_text": "Yeterin de oğlum, onüstüne kaldı lan, yemiyor mu?",
+   "gold_text": "Getirin de oğlum, domuz sırasına geçti lan, yemiyor mu?",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 16,
+   "start": 112.1,
+   "end": 113.5,
+   "yt_start": 3112.1,
+   "yt_end": 3113.5,
+   "whisper_text": "Yusuf, Yusuf, Yusuf ediyor lan!",
+   "gold_text": "Yusuf, Yusuf, Yusuf ediyor lan!",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 17,
+   "start": 113.8,
+   "end": 118.7,
+   "yt_start": 3113.8,
+   "yt_end": 3118.7,
+   "whisper_text": "Hadi bozu, hadi bozu!",
+   "gold_text": "Hadi bozu, hadi bozu!",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "KadroDisi_1",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 18,
+   "start": 118.7,
+   "end": 120.2,
+   "yt_start": 3118.7,
+   "yt_end": 3120.2,
+   "whisper_text": "Hadi bozu, hadi bozu!",
+   "gold_text": "Hadi bozu, hadi bozu!",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "KadroDisi_1",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 19,
+   "start": 120.2,
+   "end": 123.0,
+   "yt_start": 3120.2,
+   "yt_end": 3123.0,
+   "whisper_text": "Hadi bozu, hadi bozu!",
+   "gold_text": "Hadi bozu, hadi bozu!",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "KadroDisi_1",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 20,
+   "start": 123.0,
+   "end": 126.2,
+   "yt_start": 3123.0,
+   "yt_end": 3126.2,
+   "whisper_text": "Hadi bozu, hadi bozu!",
+   "gold_text": "Hadi bozu, hadi bozu!",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "KadroDisi_1",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 21,
+   "start": 165.5,
+   "end": 167.0,
+   "yt_start": 3165.5,
+   "yt_end": 3167.0,
+   "whisper_text": "Yavaş, yavaş, bir dakika yavaş.",
+   "gold_text": "Yavaş, yavaş, bir dakika yavaş.",
+   "hallucination": false,
+   "speaker": "KadroDisi_2",
+   "addressee": "Kalabalik",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 22,
+   "start": 171.8,
+   "end": 173.2,
+   "yt_start": 3171.8,
+   "yt_end": 3173.2,
+   "whisper_text": "Yavaş, yavaş, işte yavaş.",
+   "gold_text": "Yavaş, yavaş, işte yavaş.",
+   "hallucination": false,
+   "speaker": "KadroDisi_2",
+   "addressee": "Kalabalik",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  }
+ ],
+ "ad_refs": [
+  {
+   "gap_id": 0,
+   "start": 0.0,
+   "end": 5.913,
+   "yt_start": 3000.0,
+   "yt_end": 3005.913,
+   "duration": 5.913,
+   "max_syllables": 30,
+   "text": "İki küçük çocuk bir tepenin üstündeki örtüde yan yana uzanıyor.",
+   "is_empty": false,
+   "syllables": 24,
+   "visible_characters": [
+    "Aslan",
+    "Ayşe"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "Ayşe"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "Kız ve erkek çocuk yerde uzanıyor Erkek çocuk yuvarlanıp kıza yaklaşıyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 1,
+   "start": 5.913,
+   "end": 11.827,
+   "yt_start": 3005.913,
+   "yt_end": 3011.827,
+   "duration": 5.913,
+   "max_syllables": 30,
+   "text": "Ayşe, tepeden aşağıya doğru kayıyor.",
+   "is_empty": false,
+   "syllables": 14,
+   "visible_characters": [
+    "Aslan",
+    "Ayşe"
+   ],
+   "focus_characters": [
+    "Ayşe"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "Kız çocuk yerden kalkıp uzaklaşıyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 2,
+   "start": 16.113,
+   "end": 20.16,
+   "yt_start": 3016.113,
+   "yt_end": 3020.16,
+   "duration": 4.047,
+   "max_syllables": 21,
+   "text": "Aslan örtüde yatıyor.",
+   "is_empty": false,
+   "syllables": 8,
+   "visible_characters": [
+    "Aslan"
+   ],
+   "focus_characters": [
+    "Aslan"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 3,
+   "start": 20.16,
+   "end": 24.208,
+   "yt_start": 3020.16,
+   "yt_end": 3024.208,
+   "duration": 4.047,
+   "max_syllables": 21,
+   "text": "Aslan tepedeki örtünün üzerinde uzanıyor.",
+   "is_empty": false,
+   "syllables": 17,
+   "visible_characters": [
+    "Aslan"
+   ],
+   "focus_characters": [
+    "Aslan"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "Çocuk aynı şekilde yatmaya devam ediyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 4,
+   "start": 24.208,
+   "end": 28.285,
+   "yt_start": 3024.208,
+   "yt_end": 3028.285,
+   "duration": 4.078,
+   "max_syllables": 21,
+   "text": "Aslan ve Sivas aşağıda koşan çocukları izliyor.",
+   "is_empty": false,
+   "syllables": 18,
+   "visible_characters": [
+    "Aslan",
+    "Sivas",
+    "Kalabalik"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "Sivas"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "Çocuklar koşarak okuldan çıkıyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 5,
+   "start": 28.285,
+   "end": 32.363,
+   "yt_start": 3028.285,
+   "yt_end": 3032.363,
+   "duration": 4.078,
+   "max_syllables": 21,
+   "text": "Çocuklar okuldan çıkıyor.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Sivas",
+    "Kalabalik"
+   ],
+   "focus_characters": [
+    "Kalabalik"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 6,
+   "start": 38.523,
+   "end": 42.632,
+   "yt_start": 3038.523,
+   "yt_end": 3042.632,
+   "duration": 4.109,
+   "max_syllables": 21,
+   "text": "Çocuklar uzaklaşıyor.",
+   "is_empty": false,
+   "syllables": 8,
+   "visible_characters": [
+    "Sivas",
+    "Kalabalik"
+   ],
+   "focus_characters": [
+    "Kalabalik"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 7,
+   "start": 42.632,
+   "end": 46.741,
+   "yt_start": 3042.632,
+   "yt_end": 3046.741,
+   "duration": 4.109,
+   "max_syllables": 21,
+   "text": "Hasan koşarak uzaklaşıyor.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Sivas",
+    "Hasan",
+    "Kalabalik"
+   ],
+   "focus_characters": [
+    "Hasan"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 8,
+   "start": 48.428,
+   "end": 50.825,
+   "yt_start": 3048.428,
+   "yt_end": 3050.825,
+   "duration": 2.397,
+   "max_syllables": 12,
+   "text": "Hasan koşuyor.",
+   "is_empty": false,
+   "syllables": 5,
+   "visible_characters": [
+    "Sivas",
+    "Hasan"
+   ],
+   "focus_characters": [
+    "Hasan"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 9,
+   "start": 51.938,
+   "end": 58.385,
+   "yt_start": 3051.938,
+   "yt_end": 3058.385,
+   "duration": 6.447,
+   "max_syllables": 30,
+   "text": "Aslan ve Hasan köpekle mezarlıkta koşuyor.",
+   "is_empty": false,
+   "syllables": 15,
+   "visible_characters": [
+    "Aslan",
+    "Hasan",
+    "Sivas"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "Hasan",
+    "Sivas"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 10,
+   "start": 70.737,
+   "end": 73.876,
+   "yt_start": 3070.737,
+   "yt_end": 3073.876,
+   "duration": 3.139,
+   "max_syllables": 16,
+   "text": "Hasan Aslan'a doğru koşuyor.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Hasan"
+   ],
+   "focus_characters": [
+    "Hasan"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 11,
+   "start": 74.517,
+   "end": 76.93,
+   "yt_start": 3074.517,
+   "yt_end": 3076.93,
+   "duration": 2.413,
+   "max_syllables": 12,
+   "text": "Hasan evlerin yanından geçiyor.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Hasan",
+    "Aslan",
+    "Sivas"
+   ],
+   "focus_characters": [
+    "Hasan"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 12,
+   "start": 78.258,
+   "end": 83.421,
+   "yt_start": 3078.258,
+   "yt_end": 3083.421,
+   "duration": 5.163,
+   "max_syllables": 27,
+   "text": "Çocuklar tepeden koşanları izliyor.",
+   "is_empty": false,
+   "syllables": 13,
+   "visible_characters": [
+    "Aslan",
+    "Hasan",
+    "Kalabalik"
+   ],
+   "focus_characters": [
+    "Kalabalik"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 13,
+   "start": 83.421,
+   "end": 88.583,
+   "yt_start": 3083.421,
+   "yt_end": 3088.583,
+   "duration": 5.162,
+   "max_syllables": 27,
+   "text": "İkili binanın yanından koşuyor.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Aslan",
+    "Hasan",
+    "Sivas"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "Hasan"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 14,
+   "start": 88.583,
+   "end": 94.875,
+   "yt_start": 3088.583,
+   "yt_end": 3094.875,
+   "duration": 6.292,
+   "max_syllables": 30,
+   "text": "Aslan, Sivas'ı tutuyor.",
+   "is_empty": false,
+   "syllables": 8,
+   "visible_characters": [
+    "Aslan",
+    "Sivas",
+    "KadroDisi_1"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "Sivas"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 15,
+   "start": 94.875,
+   "end": 99.333,
+   "yt_start": 3094.875,
+   "yt_end": 3099.333,
+   "duration": 4.458,
+   "max_syllables": 23,
+   "text": "Çocuklar köpekleri tutuyor.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Aslan",
+    "Sivas",
+    "KadroDisi_1"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "Sivas",
+    "KadroDisi_1"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 16,
+   "start": 99.333,
+   "end": 103.441,
+   "yt_start": 3099.333,
+   "yt_end": 3103.441,
+   "duration": 4.108,
+   "max_syllables": 21,
+   "text": "Aslan Sivas'ın tasmasını çözüyor.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Aslan",
+    "Sivas"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "Sivas"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 17,
+   "start": 104.403,
+   "end": 108.892,
+   "yt_start": 3104.403,
+   "yt_end": 3108.892,
+   "duration": 4.489,
+   "max_syllables": 23,
+   "text": "Köpekler birbirine doğru koşuyor.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Aslan",
+    "Sivas",
+    "KadroDisi_1"
+   ],
+   "focus_characters": [
+    "Sivas"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 18,
+   "start": 127.1,
+   "end": 133.565,
+   "yt_start": 3127.1,
+   "yt_end": 3133.565,
+   "duration": 6.465,
+   "max_syllables": 30,
+   "text": "Köpekler boğuşuyor.",
+   "is_empty": false,
+   "syllables": 7,
+   "visible_characters": [
+    "Aslan",
+    "Sivas",
+    "KadroDisi_1"
+   ],
+   "focus_characters": [
+    "Sivas"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 19,
+   "start": 133.565,
+   "end": 140.029,
+   "yt_start": 3133.565,
+   "yt_end": 3140.029,
+   "duration": 6.464,
+   "max_syllables": 30,
+   "text": "Sivas yere düşüyor.",
+   "is_empty": false,
+   "syllables": 7,
+   "visible_characters": [
+    "Aslan",
+    "Sivas",
+    "KadroDisi_1"
+   ],
+   "focus_characters": [
+    "Sivas"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 20,
+   "start": 140.029,
+   "end": 146.493,
+   "yt_start": 3140.029,
+   "yt_end": 3146.493,
+   "duration": 6.464,
+   "max_syllables": 30,
+   "text": "Diğer köpek Sivas'ı ısırıyor.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Aslan",
+    "Sivas",
+    "KadroDisi_1"
+   ],
+   "focus_characters": [
+    "Sivas"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 21,
+   "start": 146.493,
+   "end": 152.958,
+   "yt_start": 3146.493,
+   "yt_end": 3152.958,
+   "duration": 6.465,
+   "max_syllables": 30,
+   "text": "Çocuklar kavgayı izliyor.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Kalabalik"
+   ],
+   "focus_characters": [
+    "Kalabalik"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 22,
+   "start": 152.958,
+   "end": 158.082,
+   "yt_start": 3152.958,
+   "yt_end": 3158.082,
+   "duration": 5.124,
+   "max_syllables": 27,
+   "text": "Çocuklar Sivas'a doğru koşuyor.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Aslan",
+    "KadroDisi_2",
+    "Kalabalik"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "KadroDisi_2"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 23,
+   "start": 159.01,
+   "end": 165.457,
+   "yt_start": 3159.01,
+   "yt_end": 3165.457,
+   "duration": 6.447,
+   "max_syllables": 30,
+   "text": "İki erkek çocuğu koşarak arkadaşlarının yanına geliyor.",
+   "is_empty": false,
+   "syllables": 22,
+   "visible_characters": [
+    "Aslan",
+    "KadroDisi_2",
+    "Sivas"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "KadroDisi_2",
+    "Sivas"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "İki erkek çocuk tepeden koşarak diğer çocuğun yanına geliyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 24,
+   "start": 169.0,
+   "end": 171.785,
+   "yt_start": 3169.0,
+   "yt_end": 3171.785,
+   "duration": 2.785,
+   "max_syllables": 14,
+   "text": "Çocuklar yaralı Sivas'ı seviyor.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Aslan",
+    "KadroDisi_2",
+    "Sivas"
+   ],
+   "focus_characters": [
+    "Aslan",
+    "Sivas"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "Erkek çocuklar yaralı köpeği okşarlar",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 25,
+   "start": 173.557,
+   "end": 180.0,
+   "yt_start": 3173.557,
+   "yt_end": 3180.0,
+   "duration": 6.443,
+   "max_syllables": 30,
+   "text": "Sivas ayağa kalkıp uzaklaşıyor.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Sivas"
+   ],
+   "focus_characters": [
+    "Sivas"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  }
+ ],
+ "characters": {
+  "cast": [
+   {
+    "ad": "Aslan",
+    "oyuncu": "Doğan İzci",
+    "hitaplar": [
+     "Aslan",
+     "oğlum",
+     "kardeşim",
+     "lan"
+    ],
+    "gorunum": "2014'te 11 yaşında, zayıf yapılı, kısa koyu saçlı, sert bakışlı taşra erkek çocuğu; soluk mont/kazak veya okul önlüğü.",
+    "kaynak": [
+     "https://image.tmdb.org/t/p/w500/1T7rwU2MFhX8WbzX0UdUCO6iUop.jpg",
+     "https://tr.web.img4.acsta.net/pictures/14/10/24/15/24/265288.jpg"
+    ]
+   },
+   {
+    "ad": "Sivas",
+    "oyuncu": "Çakır (Kangal köpeği)",
+    "hitaplar": [
+     "Sivas",
+     "Bozu",
+     "köpek",
+     "it"
+    ],
+    "gorunum": "İri cüsseli, boz/açık sarı postlu, siyah maskeli (karabaş) yetişkin Anadolu Kangal dövüş köpeği.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Şahin",
+    "oyuncu": "Ozan Çelik",
+    "hitaplar": [
+     "Şahin",
+     "abi",
+     "Şahin abi",
+     "kardeş"
+    ],
+    "gorunum": "2014'te 27 yaşında, kısa koyu saçlı, hafif sakallı ve bıyıklı taşra genci; günlük mont/ceket/kazak.",
+    "kaynak": [
+     "https://image.tmdb.org/t/p/original/2L2iLYm4xj4PC2yFjxHfFM9h8sv.jpg",
+     "https://images.mubicdn.net/images/cast_member/513037/cache-684571-1623156337/image-w856.jpg",
+     "https://cdn.sinemalar.com/images/person/742087/poster/ozan-celik-1636125765.jpg"
+    ]
+   },
+   {
+    "ad": "Öğretmen",
+    "oyuncu": "Okan Avcı",
+    "hitaplar": [
+     "öğretmenim",
+     "örtmenim",
+     "hocam",
+     "öğretmen"
+    ],
+    "gorunum": "2014'te 30 yaşında, kısa saçlı, görece temiz yüzlü genç yetişkin erkek öğretmen; şehirli-memur kıyafeti.",
+    "kaynak": [
+     "https://images.mubicdn.net/images/cast_member/497209/cache-559089-1592917852/image-w856.jpg",
+     "https://tr.web.img4.acsta.net/pictures/14/08/20/20/47/041440.jpg"
+    ]
+   },
+   {
+    "ad": "Anne",
+    "oyuncu": "Banu Fotocan",
+    "hitaplar": [
+     "anne",
+     "ana"
+    ],
+    "gorunum": "2014'te 43 yaşında yetişkin kadın; geleneksel Anadolu köy kadını görünümünde, başında eşarp ve yöresel hırka/örtü.",
+    "kaynak": [
+     "https://images.mubicdn.net/images/cast_member/14204/cache-175143-1475036164/image-w856.jpg",
+     "https://image.tmdb.org/t/p/w300/aphGLg4MRTgXpK1dUwa8pavNdTp.jpg"
+    ]
+   },
+   {
+    "ad": "Muhtar",
+    "oyuncu": "Muttalip Müjdeci",
+    "hitaplar": [
+     "muhtar",
+     "muhtarım",
+     "amca"
+    ],
+    "gorunum": "2014'te 42–43 yaşında, bıyıklı/hafif sakallı, koyu/kırlaşmış kısa saçlı orta yaşlı taşra erkeği; ceket/kaban ve kasket.",
+    "kaynak": [
+     "https://image.tmdb.org/t/p/w300/3FkKdXe1yzwALt7mUXHNFWZkUta.jpg",
+     "https://artalesfilm.com.tr/wp-content/uploads/2017/07/Muttalip_Mujdeci.jpg"
+    ]
+   },
+   {
+    "ad": "Ayşe",
+    "oyuncu": "Ezgi Ergin",
+    "hitaplar": [
+     "Ayşe",
+     "prenses"
+    ],
+    "gorunum": "2014'te ~11–12 yaşında kız çocuk; okul önlüğü ve sade köy çocuk giysileri.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Osman",
+    "oyuncu": "Furkan Uyar",
+    "hitaplar": [
+     "Osman",
+     "prens",
+     "muhtarın oğlu"
+    ],
+    "gorunum": "2014'te ~11–12 yaşında erkek çocuk; muhtarın oğlu, okul önlüğü ve sade taşra çocuk kıyafetleri.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Hasan",
+    "oyuncu": "Hasan Özdemir",
+    "hitaplar": [
+     "Hasan"
+    ],
+    "gorunum": "2014'te ~11–12 yaşında erkek çocuk; Osman'ın köydeki arkadaşı.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Baba",
+    "oyuncu": "Hasan Yazılıtaş",
+    "hitaplar": [
+     "baba"
+    ],
+    "gorunum": "Orta yaşlı, bıyıklı taşra erkeği; ceket/kaban ve kasket.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Ömer",
+    "oyuncu": null,
+    "hitaplar": [
+     "Ömer"
+    ],
+    "gorunum": "Köy çocuklarından biri (test klibi transkriptinde adı geçiyor).",
+    "kaynak": [
+     "transkript:sivas_bzOjtoGhtqM_3000"
+    ]
+   }
+  ],
+  "out_of_cast_notes": {
+   "KadroDisi_1": "Kısa saçlı, mavi montlu, diğer köpeği tutan erkek çocuk.",
+   "KadroDisi_2": "Kısa saçlı, yeşil montlu erkek çocuk."
+  }
+ },
+ "sound_events": [
+  {
+   "start": 0.0,
+   "end": 12.0,
+   "yt_start": 3000.0,
+   "yt_end": 3012.0,
+   "label": "rüzgâr",
+   "overlaps_speech": false,
+   "importance": "dusuk",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 32.0,
+   "end": 37.5,
+   "yt_start": 3032.0,
+   "yt_end": 3037.5,
+   "label": "bağırma",
+   "overlaps_speech": true,
+   "importance": "orta",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 57.0,
+   "end": 95.0,
+   "yt_start": 3057.0,
+   "yt_end": 3095.0,
+   "label": "ayak sesleri",
+   "overlaps_speech": true,
+   "importance": "orta",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 104.4,
+   "end": 146.5,
+   "yt_start": 3104.4,
+   "yt_end": 3146.5,
+   "label": "köpek havlıyor",
+   "overlaps_speech": true,
+   "importance": "yuksek",
+   "note": "Köpek kavgası sesleri",
+   "source": "silver_vlm"
+  },
+  {
+   "start": 146.5,
+   "end": 153.0,
+   "yt_start": 3146.5,
+   "yt_end": 3153.0,
+   "label": "ayak sesleri",
+   "overlaps_speech": false,
+   "importance": "orta",
+   "note": "Çocukların koşma sesleri",
+   "source": "silver_vlm"
+  }
+ ]
+}

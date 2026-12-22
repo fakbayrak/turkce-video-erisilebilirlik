@@ -1,0 +1,482 @@
+{
+  "klip": "cd_8qpR3Xbqq6A_1416",
+  "kilavuz_surumu": "v1.0",
+  "kadro_disi_notlari": {},
+  "silver_model": "gemini-3.1-pro-preview",
+  "konusmacilar": [
+    {
+      "segment_id": 0,
+      "start": 0.8,
+      "end": 1.6,
+      "konusmaci": "Haluk",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 1,
+      "start": 2.3,
+      "end": 3.1,
+      "konusmaci": "Haluk",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 2,
+      "start": 3.5,
+      "end": 4.5,
+      "konusmaci": "Emre",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 3,
+      "start": 5.2,
+      "end": 6.2,
+      "konusmaci": "Haluk",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 4,
+      "start": 6.2,
+      "end": 7.3,
+      "konusmaci": "Haluk",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 5,
+      "start": 8.1,
+      "end": 9.0,
+      "konusmaci": "Gül",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 6,
+      "start": 9.0,
+      "end": 10.4,
+      "konusmaci": "Gül",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 7,
+      "start": 10.4,
+      "end": 11.4,
+      "konusmaci": "Haluk",
+      "muhatap": "Gül",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 8,
+      "start": 11.5,
+      "end": 13.3,
+      "konusmaci": "Gül",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 9,
+      "start": 13.3,
+      "end": 15.2,
+      "konusmaci": "Emre",
+      "muhatap": "Gül",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 10,
+      "start": 15.3,
+      "end": 18.9,
+      "konusmaci": "Gül",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 11,
+      "start": 18.9,
+      "end": 20.2,
+      "konusmaci": "Haluk",
+      "muhatap": "Gül",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 12,
+      "start": 20.6,
+      "end": 25.0,
+      "konusmaci": "Haluk",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 13,
+      "start": 26.7,
+      "end": 29.1,
+      "konusmaci": "Duygu",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 14,
+      "start": 29.8,
+      "end": 30.0,
+      "konusmaci": "Haluk",
+      "muhatap": null,
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 15,
+      "start": 30.5,
+      "end": 31.4,
+      "konusmaci": "Emre",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 16,
+      "start": 31.7,
+      "end": 33.6,
+      "konusmaci": "Emre",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 17,
+      "start": 33.9,
+      "end": 35.0,
+      "konusmaci": "Emre",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 18,
+      "start": 35.8,
+      "end": 37.3,
+      "konusmaci": "Duygu",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 19,
+      "start": 37.6,
+      "end": 39.0,
+      "konusmaci": "Haluk",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 20,
+      "start": 39.2,
+      "end": 41.5,
+      "konusmaci": "Duygu",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 21,
+      "start": 41.6,
+      "end": 41.8,
+      "konusmaci": "Haluk",
+      "muhatap": null,
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 22,
+      "start": 42.4,
+      "end": 45.0,
+      "konusmaci": "Haluk",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 23,
+      "start": 45.1,
+      "end": 45.8,
+      "konusmaci": "Haluk",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 24,
+      "start": 47.0,
+      "end": 48.5,
+      "konusmaci": "Duygu",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 25,
+      "start": 48.7,
+      "end": 50.2,
+      "konusmaci": "Haluk",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 26,
+      "start": 50.4,
+      "end": 51.6,
+      "konusmaci": "Haluk",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 27,
+      "start": 51.9,
+      "end": 56.6,
+      "konusmaci": "Haluk",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 28,
+      "start": 57.6,
+      "end": 59.4,
+      "konusmaci": "Emre",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 29,
+      "start": 59.6,
+      "end": 60.9,
+      "konusmaci": "Emre",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 30,
+      "start": 61.1,
+      "end": 63.2,
+      "konusmaci": "Emre",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 31,
+      "start": 63.6,
+      "end": 64.5,
+      "konusmaci": "Haluk",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 32,
+      "start": 64.8,
+      "end": 65.5,
+      "konusmaci": "Emre",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 33,
+      "start": 65.6,
+      "end": 68.8,
+      "konusmaci": "Emre",
+      "muhatap": "Haluk",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 34,
+      "start": 68.8,
+      "end": 70.7,
+      "konusmaci": "Haluk",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 35,
+      "start": 73.8,
+      "end": 77.9,
+      "konusmaci": "Duygu",
+      "muhatap": "Meltem",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 36,
+      "start": 78.3,
+      "end": 79.6,
+      "konusmaci": "Emre",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 37,
+      "start": 80.0,
+      "end": 82.3,
+      "konusmaci": "Emre",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 38,
+      "start": 82.5,
+      "end": 83.6,
+      "konusmaci": "Duygu",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 39,
+      "start": 83.9,
+      "end": 85.4,
+      "konusmaci": "Meltem",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 40,
+      "start": 85.7,
+      "end": 87.1,
+      "konusmaci": "Duygu",
+      "muhatap": "Emre",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 41,
+      "start": 87.4,
+      "end": 88.6,
+      "konusmaci": "Emre",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 42,
+      "start": 88.9,
+      "end": 89.6,
+      "konusmaci": "Emre",
+      "muhatap": "Duygu",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    }
+  ],
+  "bosluklar": [
+    {
+      "gap_id": 0,
+      "start": 24.997,
+      "end": 26.683,
+      "gorunen_karakterler": [
+        "Haluk",
+        "Duygu",
+        "Emre"
+      ],
+      "odak_karakterler": [
+        "Duygu"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 1,
+      "start": 45.814,
+      "end": 47.0,
+      "gorunen_karakterler": [
+        "Duygu"
+      ],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 2,
+      "start": 70.712,
+      "end": 73.75,
+      "gorunen_karakterler": [
+        "Haluk",
+        "Duygu",
+        "Emre",
+        "Meltem"
+      ],
+      "odak_karakterler": [
+        "Meltem"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    }
+  ]
+}

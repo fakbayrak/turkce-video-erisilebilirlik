@@ -1,0 +1,484 @@
+{
+  "klip": "sivas_bzOjtoGhtqM_900",
+  "kilavuz_surumu": "v1.0",
+  "annotator": "faruk",
+  "segments": [
+    {
+      "segment_id": 0,
+      "start": 10.038,
+      "end": 10.418,
+      "whisper_text": "Ne oldu lan?",
+      "gold_text": "Ne oldu lan?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 1,
+      "start": 11.999,
+      "end": 12.259,
+      "whisper_text": "Hiç.",
+      "gold_text": "Hiç.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 2,
+      "start": 17.841,
+      "end": 18.421,
+      "whisper_text": "Nereye bakıyorsun oğlum?",
+      "gold_text": "Nereye bakıyorsun oğlum?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 3,
+      "start": 18.561,
+      "end": 19.021,
+      "whisper_text": "Bana mı bakıyorsun?",
+      "gold_text": "Bana mı bakıyorsun?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 4,
+      "start": 20.021,
+      "end": 20.321,
+      "whisper_text": "Ne oldu?",
+      "gold_text": "Ne oldu?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 5,
+      "start": 25.163,
+      "end": 25.743,
+      "whisper_text": "Hasan ne oldu?",
+      "gold_text": "Aslan ne oldu?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 6,
+      "start": 29.485,
+      "end": 30.045,
+      "whisper_text": "La konuşsana.",
+      "gold_text": "La konuşsana.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 7,
+      "start": 36.927,
+      "end": 38.147,
+      "whisper_text": "Ben prens olmak istiyorum.",
+      "gold_text": "Ben prens olmak istiyorum.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 8,
+      "start": 38.948,
+      "end": 39.628,
+      "whisper_text": "Ne olmak istiyorsun?",
+      "gold_text": "Ne olmak istiyorsun?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 9,
+      "start": 41.412,
+      "end": 42.132,
+      "whisper_text": "Bir de sormak istiyorum.",
+      "gold_text": "Prens olmak istiyorum",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 10,
+      "start": 42.673,
+      "end": 43.093,
+      "whisper_text": "Yapalım.",
+      "gold_text": "Yapalım.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 11,
+      "start": 43.954,
+      "end": 44.314,
+      "whisper_text": "Ne zaman?",
+      "gold_text": "Ne zaman?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 12,
+      "start": 45.294,
+      "end": 45.454,
+      "whisper_text": "Şimdi.",
+      "gold_text": "Şimdi.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 13,
+      "start": 46.475,
+      "end": 46.895,
+      "whisper_text": "Şimdi mi?",
+      "gold_text": "Şimdi mi?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 14,
+      "start": 48.256,
+      "end": 48.856,
+      "whisper_text": "Ne oldu oğlum?",
+      "gold_text": "Ne oldu oğlum?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 15,
+      "start": 49.757,
+      "end": 52.258,
+      "whisper_text": "Nereden geliyorsun sen?",
+      "gold_text": "Nereden geliyorsun sen?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 16,
+      "start": 52.338,
+      "end": 52.439,
+      "whisper_text": "Ede.",
+      "gold_text": "Evde.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 17,
+      "start": 53.619,
+      "end": 54.42,
+      "whisper_text": "Ödevleri yaptın mı?",
+      "gold_text": "Ödevleri yaptın mı?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 18,
+      "start": 55.44,
+      "end": 55.66,
+      "whisper_text": "He.",
+      "gold_text": "He.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 19,
+      "start": 56.061,
+      "end": 57.562,
+      "whisper_text": "Matematikle bitti mi?",
+      "gold_text": "Matematik de bitti mi?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 20,
+      "start": 59.463,
+      "end": 59.583,
+      "whisper_text": "He.",
+      "gold_text": "He.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 21,
+      "start": 59.603,
+      "end": 60.223,
+      "whisper_text": "6 kere 7 kaç?",
+      "gold_text": "6 kere 7 kaç?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 22,
+      "start": 62.424,
+      "end": 62.825,
+      "whisper_text": "42.",
+      "gold_text": "42.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 23,
+      "start": 63.765,
+      "end": 64.005,
+      "whisper_text": "Kaç?",
+      "gold_text": "Kaç?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 24,
+      "start": 67.107,
+      "end": 67.267,
+      "whisper_text": "42.",
+      "gold_text": "42.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 25,
+      "start": 67.287,
+      "end": 68.308,
+      "whisper_text": "21 ile 12'yi çarp bakayım.",
+      "gold_text": "21 ile 12'yi çarp bakayım.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 26,
+      "start": 73.703,
+      "end": 74.103,
+      "whisper_text": "Olmadı mı?",
+      "gold_text": "Olmadı mı?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 27,
+      "start": 76.326,
+      "end": 77.587,
+      "whisper_text": "Onu Osman da bilemezdi.",
+      "gold_text": "Onu Osman da bilemezdi.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 28,
+      "start": 79.829,
+      "end": 81.03,
+      "whisper_text": "Oğlum Osman senin arkadaşın ya.",
+      "gold_text": "Oğlum Osman senin arkadaşın ya.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 29,
+      "start": 81.07,
+      "end": 81.571,
+      "whisper_text": "Ayıp değil mi?",
+      "gold_text": "Ayıp değil mi?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 30,
+      "start": 88.858,
+      "end": 96.526,
+      "whisper_text": "Cüce olmanın neresi kötü?",
+      "gold_text": "Cüce olmanın neresi kötü?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 31,
+      "start": 96.546,
+      "end": 96.766,
+      "whisper_text": "Hadi.",
+      "gold_text": "Hadi.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 32,
+      "start": 131.929,
+      "end": 133.11,
+      "whisper_text": "Günahlar bu duman ne lan?",
+      "gold_text": "Bu ne lan, bu duman ne lan?",
+      "halusinasyon": false,
+      "not": "Konuşmacı arkası dönük bir şekilde evin içine sesleniyor."
+    },
+    {
+      "segment_id": 33,
+      "start": 137.492,
+      "end": 138.753,
+      "whisper_text": "Sen yakın yakın çabala yakın.",
+      "gold_text": "Sen yakın yakın çabala yakın.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 34,
+      "start": 138.793,
+      "end": 140.514,
+      "whisper_text": "O yaş tezekkeler bu tezekkeler mi bu sabah?",
+      "gold_text": "O yaş tezekkelerle yanar mı bu soba?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 35,
+      "start": 140.534,
+      "end": 141.934,
+      "whisper_text": "Elinde iğne var.",
+      "gold_text": "Elinde iğne var.",
+      "halusinasyon": false,
+      "not": "Televizyondan bir konuşma"
+    },
+    {
+      "segment_id": 36,
+      "start": 141.994,
+      "end": 142.174,
+      "whisper_text": "İğne.",
+      "gold_text": "İğne.",
+      "halusinasyon": false,
+      "not": "Televizyondan bir konuşma"
+    },
+    {
+      "segment_id": 37,
+      "start": 142.194,
+      "end": 142.375,
+      "whisper_text": "Şşşt.",
+      "gold_text": "Şşşt.",
+      "halusinasyon": false,
+      "not": "Televizyondan bir konuşma"
+    },
+    {
+      "segment_id": 38,
+      "start": 142.395,
+      "end": 144.896,
+      "whisper_text": "İğneyi ver sen kardeş.",
+      "gold_text": "İğneyi versene kardeş.",
+      "halusinasyon": false,
+      "not": "Televizyondan bir konuşma"
+    },
+    {
+      "segment_id": 39,
+      "start": 147.117,
+      "end": 147.958,
+      "whisper_text": "Oğlum ben size dedim.",
+      "gold_text": "Oğlum ben size dedim.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 40,
+      "start": 147.978,
+      "end": 150.079,
+      "whisper_text": "Yirmi yaşına gelmiş at.",
+      "gold_text": "Yirmi yaşına gelmiş at.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 41,
+      "start": 150.239,
+      "end": 151.68,
+      "whisper_text": "Akşamları götürün.",
+      "gold_text": "Akşamları götürün.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 42,
+      "start": 151.74,
+      "end": 153.14,
+      "whisper_text": "Seni oraya geçin.",
+      "gold_text": "Seni oraya geçin.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 43,
+      "start": 153.16,
+      "end": 153.821,
+      "whisper_text": "Alın götürün.",
+      "gold_text": "Alın götürün.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 44,
+      "start": 153.841,
+      "end": 155.982,
+      "whisper_text": "Eskiden git araya bırakmayın.",
+      "gold_text": "Eskiden git araya bırakmayın.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 45,
+      "start": 156.022,
+      "end": 157.943,
+      "whisper_text": "İnekleri, yemini, samanı, alfazı, hepsini oraya getirin.",
+      "gold_text": "İnekleri, yemini, samanı, alfazı, hepsini oraya getirin.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 46,
+      "start": 160.647,
+      "end": 161.988,
+      "whisper_text": "Gelirse bir iki defa daha süreriz.",
+      "gold_text": "Gelirse bir iki defa daha süreriz.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 47,
+      "start": 162.048,
+      "end": 163.95,
+      "whisper_text": "Ondan sonra burada yüz bulamayınca gelmez.",
+      "gold_text": "Ondan sonra burada yüz bulamayınca gelmez.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 48,
+      "start": 171.017,
+      "end": 171.317,
+      "whisper_text": "Ne oldu?",
+      "gold_text": "Ne oldu?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 49,
+      "start": 171.337,
+      "end": 171.937,
+      "whisper_text": "Yemek mi oldu?",
+      "gold_text": "Yemek mi oldu?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 50,
+      "start": 171.957,
+      "end": 173.078,
+      "whisper_text": "Acıdan geberdim ben ya.",
+      "gold_text": "Açlığımdan geberdim ben ya.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 51,
+      "start": 173.479,
+      "end": 174.26,
+      "whisper_text": "Görmüyor musun?",
+      "gold_text": "Görmüyor musun?",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 52,
+      "start": 175.801,
+      "end": 176.442,
+      "whisper_text": "İnsan gözlerini arttır.",
+      "gold_text": "Hindistan cevizleri nerede kardeş?",
+      "halusinasyon": false,
+      "not": "Televizyondan bir konuşma"
+    }
+  ]
+}

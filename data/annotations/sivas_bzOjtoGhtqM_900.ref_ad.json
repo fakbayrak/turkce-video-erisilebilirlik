@@ -1,0 +1,271 @@
+{
+  "klip": "sivas_bzOjtoGhtqM_900",
+  "kilavuz_surumu": "v1.0",
+  "annotator": "faruk",
+  "gaps": [
+    {
+      "gap_id": 0,
+      "start": 0.0,
+      "end": 5.002,
+      "duration": 5.002,
+      "max_syl": 26,
+      "text": "Aslan duvarın arkasından eve bakıyor.",
+      "is_empty": false,
+      "syllables": 14,
+      "not": null
+    },
+    {
+      "gap_id": 1,
+      "start": 5.002,
+      "end": 10.004,
+      "duration": 5.002,
+      "max_syl": 26,
+      "text": "Öğretmen evden çıkıp Aslan'a sesleniyor.",
+      "is_empty": false,
+      "syllables": 14,
+      "not": null
+    },
+    {
+      "gap_id": 2,
+      "start": 12.35,
+      "end": 17.834,
+      "duration": 5.484,
+      "max_syl": 29,
+      "text": "Aslan ve Öğretmen konuşuyorlar.",
+      "is_empty": false,
+      "syllables": 11,
+      "not": null
+    },
+    {
+      "gap_id": 3,
+      "start": 20.382,
+      "end": 25.141,
+      "duration": 4.759,
+      "max_syl": 25,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 4,
+      "start": 25.816,
+      "end": 29.478,
+      "duration": 3.662,
+      "max_syl": 19,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 5,
+      "start": 30.102,
+      "end": 36.92,
+      "duration": 6.817,
+      "max_syl": 30,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 6,
+      "start": 39.687,
+      "end": 41.375,
+      "duration": 1.688,
+      "max_syl": 8,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 7,
+      "start": 50.457,
+      "end": 51.989,
+      "duration": 1.532,
+      "max_syl": 7,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 8,
+      "start": 57.592,
+      "end": 59.431,
+      "duration": 1.839,
+      "max_syl": 9,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 9,
+      "start": 60.224,
+      "end": 62.3,
+      "duration": 2.076,
+      "max_syl": 10,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 10,
+      "start": 68.341,
+      "end": 73.64,
+      "duration": 5.299,
+      "max_syl": 28,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 11,
+      "start": 74.163,
+      "end": 76.289,
+      "duration": 2.126,
+      "max_syl": 10,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 12,
+      "start": 77.723,
+      "end": 79.765,
+      "duration": 2.042,
+      "max_syl": 10,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 13,
+      "start": 81.571,
+      "end": 88.726,
+      "duration": 7.155,
+      "max_syl": 30,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 14,
+      "start": 96.91,
+      "end": 104.583,
+      "duration": 7.673,
+      "max_syl": 30,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null
+    },
+    {
+      "gap_id": 15,
+      "start": 104.583,
+      "end": 111.41,
+      "duration": 6.827,
+      "max_syl": 30,
+      "text": "Baba yürüyor.",
+      "is_empty": false,
+      "syllables": 5,
+      "not": null
+    },
+    {
+      "gap_id": 16,
+      "start": 111.41,
+      "end": 118.237,
+      "duration": 6.827,
+      "max_syl": 30,
+      "text": "Baba ata vuruyor.",
+      "is_empty": false,
+      "syllables": 7,
+      "not": null
+    },
+    {
+      "gap_id": 17,
+      "start": 118.237,
+      "end": 125.065,
+      "duration": 6.827,
+      "max_syl": 30,
+      "text": "Baba evin kapısına varıyor.",
+      "is_empty": false,
+      "syllables": 11,
+      "not": null
+    },
+    {
+      "gap_id": 18,
+      "start": 125.065,
+      "end": 131.892,
+      "duration": 6.827,
+      "max_syl": 30,
+      "text": "Baba kapıdan içeri giriyor.",
+      "is_empty": false,
+      "syllables": 11,
+      "not": null
+    },
+    {
+      "gap_id": 19,
+      "start": 133.124,
+      "end": 137.492,
+      "duration": 4.368,
+      "max_syl": 23,
+      "text": "Soba yanıyor.",
+      "is_empty": false,
+      "syllables": 5,
+      "not": null
+    },
+    {
+      "gap_id": 20,
+      "start": 145.223,
+      "end": 147.046,
+      "duration": 1.823,
+      "max_syl": 9,
+      "text": "Şahin bakıyor.",
+      "is_empty": false,
+      "syllables": 5,
+      "not": null
+    },
+    {
+      "gap_id": 21,
+      "start": 164.157,
+      "end": 168.106,
+      "duration": 3.949,
+      "max_syl": 20,
+      "text": "Baba ceketini askıya asıyor.",
+      "is_empty": false,
+      "syllables": 12,
+      "not": null
+    },
+    {
+      "gap_id": 22,
+      "start": 168.275,
+      "end": 170.975,
+      "duration": 2.7,
+      "max_syl": 14,
+      "text": "Baba Anne'ye sesleniyor.",
+      "is_empty": false,
+      "syllables": 9,
+      "not": null
+    },
+    {
+      "gap_id": 23,
+      "start": 176.763,
+      "end": 180.0,
+      "duration": 3.237,
+      "max_syl": 17,
+      "text": "Şahin Aslan'a sesleniyor.",
+      "is_empty": false,
+      "syllables": 9,
+      "not": null
+    }
+  ]
+}

@@ -391,6 +391,7 @@ def write_descriptions(log: dict, segments: list[dict], gaps: list[dict], provid
                     parsed, desc = again, str(again["metin"]).strip()
         # LLM heceyi sayamıyor: hedefi aşanı geri bildirimli kısaltıcıdan geçir (gereksiz ayrıntıyı kod keser)
         limit = gap_limit(max_syl, [events[i] for i in pick_text])
+        ham = desc  # sığdırma öncesi yazar metni (m3 ablasyonu)
         if count_syllables(desc) > limit:
             desc = fit(desc, limit, fit_provider or provider, None if fit_provider else model)["text"] or desc
         if find_codes(desc):  # yeniden yazımdan sonra da kod kaldıysa deterministik yedek; uzarsa yeniden sığdır
@@ -407,7 +408,7 @@ def write_descriptions(log: dict, segments: list[dict], gaps: list[dict], provid
         syl = count_syllables(desc)
         t0 = final_start(g, s0, syl, engine) if pick else g["start"]
         max_syl = capacity(g["end"] - t0 + 0.01, engine)  # +0.01: kayan nokta int() kesmesi syl-1 vermesin
-        out.append({"kod_duzeltme": kfix, "betimleme": desc, "onemli_an": desc, "cumleler": [desc] if desc else [],
+        out.append({"kod_duzeltme": kfix, "betimleme": desc, "betimleme_ham": ham, "onemli_an": desc, "cumleler": [desc] if desc else [],
                     "olay_zamanlari": [events[i]["t"] for i in pick],
                     "erkenlik": round(key_t - t0, 2) if desc and key_t is not None else None,
                     "devredilen": len(deferred),

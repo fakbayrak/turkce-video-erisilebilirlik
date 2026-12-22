@@ -159,6 +159,10 @@ Adımlar sırayla: transcribe, detect_sounds, find_gaps, describe, fit, render, 
 
 Olay yakalama için referans `data/annotations/<klip>.events.json`, VAD `data/interim/<klip>.vad.json` gerekir. Diğer deney ve değerlendirme betikleri: `srl_score.py` (SRL metriği), `s3_*.py` (insan değerlendirmesi S3), `run_as3_experiment.py` (AS3 akıcılık deneyi), `run_m3_baselines.py`, `train_turna_m3.py`, `eval_m3_dev_compare.py`, `eval_turna_val.py`, `analyze_compress_ops.py` (M3 sıkıştırma). Her betiğin kullanımı dosya başındaki docstring ve `--help` çıktısındadır. Dev/test ayrımı: ayarlar yalnız dev kliplerinde yapılır, test klipleri yalnız ölçüm içindir.
 
+## Veri seti
+
+Videosuz, zaman damgalı etiket paketi [`dataset/tvacc-tr-ad-v1/`](dataset/tvacc-tr-ad-v1/README.md) altındadır: 6 klip (dev 3, test 3), 164 transkript segmenti, 137 betimleme boşluğu ve 35 ses olayı; her kayıtta `source` alanı (`human` / `silver_vlm`) bulunur. Gümüş etiketler Gemini 3.1 Pro ile ön-doldurulmuştur (öz-referans uyarısı pakette), etiketler CC BY-NC 4.0 ile önerilir; videolar pakette yoktur ve `yt-dlp` komutları paket README'sindedir. Paket `scripts/build_dataset.py` ile yeniden üretilir.
+
 ## Testler
 
 ```powershell

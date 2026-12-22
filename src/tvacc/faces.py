@@ -145,9 +145,13 @@ def match_clusters(
     centroids: dict[int, np.ndarray],
     cast_embs: dict[str, np.ndarray],
     sizes: dict[int, int],
+    match_sim: float | None = None,
+    match_margin: float | None = None,
 ) -> dict[int, tuple[str, float]]:
     """Küme -> (ad, benzerlik). Eşik/marj/boyut sağlanmazsa ad=Belirsiz (en iyi benzerlik yine döner)."""
     names = list(cast_embs)
+    sim_min = MATCH_SIM if match_sim is None else match_sim
+    margin_min = MATCH_MARGIN if match_margin is None else match_margin
     res: dict[int, tuple[str, float]] = {}
     for cid, c in centroids.items():
         if not names:
@@ -157,12 +161,13 @@ def match_clusters(
         order = np.argsort(-sims)
         best = float(sims[order[0]])
         second = float(sims[order[1]]) if len(names) > 1 else -1.0
-        ok = best >= MATCH_SIM and best - second >= MATCH_MARGIN and sizes[cid] >= MIN_CLUSTER_N
+        ok = best >= sim_min and best - second >= margin_min and sizes[cid] >= MIN_CLUSTER_N
         res[cid] = (names[order[0]] if ok else UNKNOWN, round(best, 4))
     return res
 
 
-def assign_all(dets: list[dict[str, Any]], cast_embs: dict[str, np.ndarray]) -> dict[str, Any]:
+def assign_all(dets: list[dict[str, Any]], cast_embs: dict[str, np.ndarray],
+               match_sim: float | None = None, match_margin: float | None = None) -> dict[str, Any]:
     """Tespitleri kümele, adlandır. dets yerinde `cluster`,`name`,`sim` alanlarıyla zenginleşir.
 
     Düşük kaliteli tespitler kümelemeye girmez; en yakın merkeze ASSIGN_SIM üstündeyse o kümeye, değilse -1/Belirsiz.
@@ -175,7 +180,7 @@ def assign_all(dets: list[dict[str, Any]], cast_embs: dict[str, np.ndarray]) -> 
             d["cluster"] = int(l)
         cents = {int(c): _centroid(np.stack([d["emb"] for d, l in zip(good, labels) if l == c])) for c in set(labels.tolist())}
         sizes = {c: int((labels == c).sum()) for c in cents}
-        named = match_clusters(cents, cast_embs, sizes)
+        named = match_clusters(cents, cast_embs, sizes, match_sim, match_margin)
         for d in dets:
             if "cluster" not in d:
                 sims = {c: float(v @ d["emb"]) for c, v in cents.items()}

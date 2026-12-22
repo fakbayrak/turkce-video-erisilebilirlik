@@ -1,0 +1,44 @@
+{
+  "klip": "cd_8qpR3Xbqq6A_1416",
+  "kilavuz_surumu": "v1.0",
+  "annotator": "faruk",
+  "silver_model": "gemini-3.1-pro-preview",
+  "gaps": [
+    {
+      "gap_id": 0,
+      "start": 24.997,
+      "end": 26.683,
+      "duration": 1.686,
+      "max_syl": 8,
+      "text": "Duygu bardağı bırakır.",
+      "is_empty": false,
+      "syllables": 8,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 1,
+      "start": 45.814,
+      "end": 47.0,
+      "duration": 1.186,
+      "max_syl": 5,
+      "text": "(boş)",
+      "is_empty": true,
+      "syllables": 0,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 2,
+      "start": 70.712,
+      "end": 73.75,
+      "duration": 3.038,
+      "max_syl": 15,
+      "text": "Meltem masaya yaklaşır.",
+      "is_empty": false,
+      "syllables": 8,
+      "not": null,
+      "source": "silver_vlm"
+    }
+  ]
+}

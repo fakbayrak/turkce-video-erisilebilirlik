@@ -1,0 +1,808 @@
+{
+ "clip_id": "bavul_hYKtmYgIqZo_30",
+ "youtube_id": "hYKtmYgIqZo",
+ "youtube_url": "https://www.youtube.com/watch?v=hYKtmYgIqZo",
+ "start_s": 30,
+ "duration_s": 180.0,
+ "production": {
+  "id": "bavul",
+  "title": "Bavul",
+  "year": 2022
+ },
+ "split": "test",
+ "guideline_version": "v1.0",
+ "time_note": "start/end = klip içi saniye; yt_start/yt_end = YouTube video saati (start_s + klip içi).",
+ "transcript": [
+  {
+   "segment_id": 0,
+   "start": 62.003,
+   "end": 62.323,
+   "yt_start": 92.003,
+   "yt_end": 92.323,
+   "whisper_text": "Alo.",
+   "gold_text": "Alo.",
+   "hallucination": false,
+   "speaker": "Anne",
+   "addressee": null,
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 1,
+   "start": 63.444,
+   "end": 64.705,
+   "yt_start": 93.444,
+   "yt_end": 94.705,
+   "whisper_text": "Uyarık gibi selam.",
+   "gold_text": "Ve aleykümesselam",
+   "hallucination": false,
+   "speaker": "Anne",
+   "addressee": null,
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 2,
+   "start": 66.085,
+   "end": 67.807,
+   "yt_start": 96.085,
+   "yt_end": 97.807,
+   "whisper_text": "Onlarından kardeşler razı değil.",
+   "gold_text": "[Kürtçe]",
+   "hallucination": false,
+   "speaker": "Anne",
+   "addressee": null,
+   "visible": "evet",
+   "note": "dil_disi:kurtce",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 3,
+   "start": 72.147,
+   "end": 74.109,
+   "yt_start": 102.147,
+   "yt_end": 104.109,
+   "whisper_text": "Allah'a şükürler dilerim.",
+   "gold_text": "[Kürtçe]",
+   "hallucination": false,
+   "speaker": "Anne",
+   "addressee": null,
+   "visible": "hayir",
+   "note": "dil_disi:kurtce",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 4,
+   "start": 74.129,
+   "end": 76.391,
+   "yt_start": 104.129,
+   "yt_end": 106.391,
+   "whisper_text": "İsa Allah'a şükürler dilerim.",
+   "gold_text": "[Kürtçe]",
+   "hallucination": false,
+   "speaker": "Anne",
+   "addressee": null,
+   "visible": "hayir",
+   "note": "dil_disi:kurtce",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 5,
+   "start": 76.431,
+   "end": 83.098,
+   "yt_start": 106.431,
+   "yt_end": 113.098,
+   "whisper_text": "İsa Allah'a şükürler dilerim.",
+   "gold_text": "[Kürtçe]",
+   "hallucination": false,
+   "speaker": "Anne",
+   "addressee": null,
+   "visible": "hayir",
+   "note": "dil_disi:kurtce",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 6,
+   "start": 148.132,
+   "end": 149.494,
+   "yt_start": 178.132,
+   "yt_end": 179.494,
+   "whisper_text": "Anne sizin gelmenize gerek yok.",
+   "gold_text": "Anne sizin gelmenize gerek yok.",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "Anne",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 7,
+   "start": 149.954,
+   "end": 150.795,
+   "yt_start": 179.954,
+   "yt_end": 180.795,
+   "whisper_text": "Geç kaldım zaten.",
+   "gold_text": "Geç kaldım zaten.",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "Anne",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 8,
+   "start": 150.815,
+   "end": 154.339,
+   "yt_start": 180.815,
+   "yt_end": 184.339,
+   "whisper_text": "Babam da aşağıda bekliyor.",
+   "gold_text": "Babam da aşağıda bekliyor.",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "Anne",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 9,
+   "start": 154.439,
+   "end": 155.841,
+   "yt_start": 184.439,
+   "yt_end": 185.841,
+   "whisper_text": "Öpeyim elini.",
+   "gold_text": "Öpeyim elini.",
+   "hallucination": false,
+   "speaker": "KadroDisi_1",
+   "addressee": "Anne",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  }
+ ],
+ "ad_refs": [
+  {
+   "gap_id": 0,
+   "start": 0.0,
+   "end": 6.333,
+   "yt_start": 30.0,
+   "yt_end": 36.333,
+   "duration": 6.333,
+   "max_syllables": 30,
+   "text": "Fatma terasta ayakkabıyı kuruması için asıyor.",
+   "is_empty": false,
+   "syllables": 19,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Kadın ıslak balkondaki leğenden yeşil hortumu alıyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 1,
+   "start": 6.333,
+   "end": 12.666,
+   "yt_start": 36.333,
+   "yt_end": 42.666,
+   "duration": 6.333,
+   "max_syllables": 30,
+   "text": "Fatma, hortumu alıp başka bir yere koyuyor.",
+   "is_empty": false,
+   "syllables": 15,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 2,
+   "start": 12.666,
+   "end": 19.0,
+   "yt_start": 42.666,
+   "yt_end": 49.0,
+   "duration": 6.333,
+   "max_syllables": 30,
+   "text": "Fatma sepeti alıp çamaşırları toplamaya başlıyor.",
+   "is_empty": false,
+   "syllables": 19,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 3,
+   "start": 19.0,
+   "end": 25.333,
+   "yt_start": 49.0,
+   "yt_end": 55.333,
+   "duration": 6.333,
+   "max_syllables": 30,
+   "text": "Fatma telefonuna gelen mesaja bakıyor.",
+   "is_empty": false,
+   "syllables": 15,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 4,
+   "start": 25.333,
+   "end": 29.967,
+   "yt_start": 55.333,
+   "yt_end": 59.967,
+   "duration": 4.634,
+   "max_syllables": 24,
+   "text": "Fatma telefonunda Zeynep'ten gelen mesajı okuyor.",
+   "is_empty": false,
+   "syllables": 18,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Kadın cebinden telefonunu çıkarıp gelen mesajı okuyor",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 5,
+   "start": 30.035,
+   "end": 35.982,
+   "yt_start": 60.035,
+   "yt_end": 65.982,
+   "duration": 5.947,
+   "max_syllables": 30,
+   "text": "Fatma telefonda mesaj yazıyor.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 6,
+   "start": 35.982,
+   "end": 41.928,
+   "yt_start": 65.982,
+   "yt_end": 71.928,
+   "duration": 5.947,
+   "max_syllables": 30,
+   "text": "Fatma çamaşırları topluyor.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 7,
+   "start": 41.928,
+   "end": 47.875,
+   "yt_start": 71.928,
+   "yt_end": 77.875,
+   "duration": 5.947,
+   "max_syllables": 30,
+   "text": "Fatma çamaşırları topluyor.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 8,
+   "start": 47.875,
+   "end": 54.894,
+   "yt_start": 77.875,
+   "yt_end": 84.894,
+   "duration": 7.019,
+   "max_syllables": 30,
+   "text": "Telefon çalıyor.",
+   "is_empty": false,
+   "syllables": 6,
+   "visible_characters": [
+    "Anne"
+   ],
+   "focus_characters": [
+    "Anne"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 9,
+   "start": 54.894,
+   "end": 61.912,
+   "yt_start": 84.894,
+   "yt_end": 91.912,
+   "duration": 7.018,
+   "max_syllables": 30,
+   "text": "Anne telefonu açıyor.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Anne"
+   ],
+   "focus_characters": [
+    "Anne"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 10,
+   "start": 68.29,
+   "end": 72.087,
+   "yt_start": 98.29,
+   "yt_end": 102.087,
+   "duration": 3.797,
+   "max_syllables": 20,
+   "text": "Fatma çamaşır sepetiyle odaya giriyor.",
+   "is_empty": false,
+   "syllables": 15,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Kadın elinde kıyafet dolu sepetle odaya girip bavulun yanına oturuyor",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 11,
+   "start": 85.807,
+   "end": 88.777,
+   "yt_start": 115.807,
+   "yt_end": 118.777,
+   "duration": 2.97,
+   "max_syllables": 15,
+   "text": "Fatma bavula çamaşır yerleştiriyor.",
+   "is_empty": false,
+   "syllables": 13,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 12,
+   "start": 93.485,
+   "end": 96.083,
+   "yt_start": 123.485,
+   "yt_end": 126.083,
+   "duration": 2.598,
+   "max_syllables": 13,
+   "text": "Fatma kıyafet dürüp bavula koyuyor.",
+   "is_empty": false,
+   "syllables": 13,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Kadın katladığı kıyafetleri bavula yerleştiriyor",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 13,
+   "start": 96.083,
+   "end": 103.375,
+   "yt_start": 126.083,
+   "yt_end": 133.375,
+   "duration": 7.292,
+   "max_syllables": 30,
+   "text": "Fatma, kıyafetleri yerleştirmeyi bitirip bavulun fermuarını kapatıyor.",
+   "is_empty": false,
+   "syllables": 27,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Kadın katladığı kıyafetleri yerleştirip bavulun fermuarını kapatıyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 14,
+   "start": 103.375,
+   "end": 110.666,
+   "yt_start": 133.375,
+   "yt_end": 140.666,
+   "duration": 7.292,
+   "max_syllables": 30,
+   "text": "Fatma, bavulu kapattıktan sonra çamaşır sepetini alıp odadan ayrılıyor.",
+   "is_empty": false,
+   "syllables": 27,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Kadın sepeti alıp ayağa kalkıyor ve odadan çıkıyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 15,
+   "start": 110.666,
+   "end": 117.958,
+   "yt_start": 140.666,
+   "yt_end": 147.958,
+   "duration": 7.292,
+   "max_syllables": 30,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 16,
+   "start": 117.958,
+   "end": 125.483,
+   "yt_start": 147.958,
+   "yt_end": 155.483,
+   "duration": 7.525,
+   "max_syllables": 30,
+   "text": "Fatma, aynanın karşısında başörtüsünü düzeltiyor.",
+   "is_empty": false,
+   "syllables": 18,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Kadın aynada başörtüsünü düzeltiyor",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 17,
+   "start": 125.483,
+   "end": 133.008,
+   "yt_start": 155.483,
+   "yt_end": 163.008,
+   "duration": 7.525,
+   "max_syllables": 30,
+   "text": "Fatma ayna karşısında başörtüsünü düzeltiyor, çantasını omzuna takıp ayrılıyor.",
+   "is_empty": false,
+   "syllables": 30,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Başörtüsünü düzelten kadın, çantasını omzuna takıp çıkıyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 18,
+   "start": 133.008,
+   "end": 140.533,
+   "yt_start": 163.008,
+   "yt_end": 170.533,
+   "duration": 7.525,
+   "max_syllables": 30,
+   "text": "Fatma evin kapısından çıkarak valizi ve ayakkabılarını yere bırakıyor.",
+   "is_empty": false,
+   "syllables": 28,
+   "visible_characters": [
+    "Fatma"
+   ],
+   "focus_characters": [
+    "Fatma"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Kadın elinde bavulu ve beyaz ayakkabılarıyla evin kapısından çıkıyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 19,
+   "start": 140.533,
+   "end": 148.058,
+   "yt_start": 170.533,
+   "yt_end": 178.058,
+   "duration": 7.525,
+   "max_syllables": 30,
+   "text": "Fatma'nın kardeşi ve annesi kapıya geliyor.",
+   "is_empty": false,
+   "syllables": 16,
+   "visible_characters": [
+    "Fatma",
+    "KadroDisi_1",
+    "Anne"
+   ],
+   "focus_characters": [
+    "Anne",
+    "KadroDisi_1"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 20,
+   "start": 156.547,
+   "end": 158.42,
+   "yt_start": 186.547,
+   "yt_end": 188.42,
+   "duration": 1.873,
+   "max_syllables": 9,
+   "text": "Kardeş ve anne sarılıyor.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Fatma",
+    "KadroDisi_1",
+    "Anne"
+   ],
+   "focus_characters": [
+    "Anne",
+    "KadroDisi_1"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 21,
+   "start": 164.039,
+   "end": 172.019,
+   "yt_start": 194.039,
+   "yt_end": 202.019,
+   "duration": 7.981,
+   "max_syllables": 30,
+   "text": "Kardeş, ayakkabılarını giyiyor ve asansör çağırıyor.",
+   "is_empty": false,
+   "syllables": 20,
+   "visible_characters": [
+    "Fatma",
+    "KadroDisi_1",
+    "Anne"
+   ],
+   "focus_characters": [
+    "KadroDisi_1"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 22,
+   "start": 172.019,
+   "end": 180.0,
+   "yt_start": 202.019,
+   "yt_end": 210.0,
+   "duration": 7.981,
+   "max_syllables": 30,
+   "text": "Kardeş bavulunu alıp ailesiyle vedalaşıyor ve asansöre binip ayrılıyor.",
+   "is_empty": false,
+   "syllables": 29,
+   "visible_characters": [
+    "Fatma",
+    "KadroDisi_1",
+    "Anne"
+   ],
+   "focus_characters": [
+    "KadroDisi_1",
+    "Fatma",
+    "Anne"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human",
+   "second_reference": {
+    "text": "Adam düğmeye basıp bavulla asansöre biniyor İki kadın arkasından bakıyor.",
+    "source": "human"
+   }
+  }
+ ],
+ "characters": {
+  "cast": [
+   {
+    "ad": "Fatma",
+    "oyuncu": "Fatma Nur Vural",
+    "hitaplar": [
+     "Fatma"
+    ],
+    "gorunum": "Üniversiteyi kazanan genç kadın (başrol).",
+    "kaynak": [
+     "https://www.youtube.com/watch?v=hYKtmYgIqZo"
+    ]
+   },
+   {
+    "ad": "Anne",
+    "oyuncu": null,
+    "hitaplar": [
+     "anne"
+    ],
+    "gorunum": "Fatma'nın annesi (oyuncu adı birincil kaynakta doğrulanmadı; Normal Sözlük'te kadroda Zebire Akbaba geçiyor).",
+    "kaynak": [
+     "transkript:bavul_hYKtmYgIqZo_30"
+    ]
+   },
+   {
+    "ad": "Baba",
+    "oyuncu": null,
+    "hitaplar": [
+     "baba",
+     "babam"
+    ],
+    "gorunum": "Fatma'nın babası (oyuncu adı birincil kaynakta doğrulanmadı; Normal Sözlük'te kadroda Bünyamin Polat geçiyor).",
+    "kaynak": [
+     "transkript:bavul_hYKtmYgIqZo_30"
+    ]
+   }
+  ],
+  "out_of_cast_notes": {
+   "KadroDisi_1": "Fatma'nın erkek kardeşi"
+  }
+ },
+ "sound_events": [
+  {
+   "start": 19.0,
+   "end": 21.0,
+   "yt_start": 49.0,
+   "yt_end": 51.0,
+   "label": "diger:telefon bildirim sesi",
+   "overlaps_speech": false,
+   "importance": "yuksek",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 46.0,
+   "end": 60.0,
+   "yt_start": 76.0,
+   "yt_end": 90.0,
+   "label": "telefon çalıyor",
+   "overlaps_speech": false,
+   "importance": "orta",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 64.0,
+   "end": 66.0,
+   "yt_start": 94.0,
+   "yt_end": 96.0,
+   "label": "kapı",
+   "overlaps_speech": true,
+   "importance": "dusuk",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 105.0,
+   "end": 107.0,
+   "yt_start": 135.0,
+   "yt_end": 137.0,
+   "label": "diger:fermuar",
+   "overlaps_speech": false,
+   "importance": "dusuk",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 133.0,
+   "end": 134.0,
+   "yt_start": 163.0,
+   "yt_end": 164.0,
+   "label": "kapı",
+   "overlaps_speech": false,
+   "importance": "yuksek",
+   "note": null,
+   "source": "human"
+  }
+ ]
+}

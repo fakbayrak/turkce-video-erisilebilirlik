@@ -1,0 +1,298 @@
+{
+  "klip": "teamul_3HFwnZfNlSs_300",
+  "kilavuz_surumu": "v1.0",
+  "annotator": "faruk",
+  "silver_model": "gemini-3.1-pro-preview",
+  "segments": [
+    {
+      "segment_id": 0,
+      "start": 8.4,
+      "end": 9.2,
+      "whisper_text": "Eskişi geldi, eskişi!",
+      "gold_text": "Eskici geldi, eskici!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 1,
+      "start": 9.6,
+      "end": 19.5,
+      "whisper_text": "Onur alıyor, emin oluyor!",
+      "gold_text": "Hurdalar alıyorum, eskiler alıyorum!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 2,
+      "start": 19.6,
+      "end": 21.2,
+      "whisper_text": "Emin oluyor, eski alıyor, onur alıyor!",
+      "gold_text": "Eskiler alıyorum, hurdalar alıyorum!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 3,
+      "start": 47.3,
+      "end": 48.2,
+      "whisper_text": "Doğru taşı gel!",
+      "gold_text": "Hurdacı geldi hurdacı!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 4,
+      "start": 48.3,
+      "end": 48.7,
+      "whisper_text": "Doğru taşı!",
+      "gold_text": "Hurdacı!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 5,
+      "start": 85.8,
+      "end": 88.1,
+      "whisper_text": "Abi abi bisikleti alıyor musun?",
+      "gold_text": "Abi, abi bisikleti alıyor musun?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 6,
+      "start": 89.0,
+      "end": 89.8,
+      "whisper_text": "Ağrı sarılı alıyorum.",
+      "gold_text": "Ağır hasarlı alıyorum.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 7,
+      "start": 90.2,
+      "end": 90.3,
+      "whisper_text": "Ne?",
+      "gold_text": "Ne?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 8,
+      "start": 91.8,
+      "end": 92.3,
+      "whisper_text": "Adın ne senin?",
+      "gold_text": "Adın ne senin?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 9,
+      "start": 92.5,
+      "end": 92.9,
+      "whisper_text": "Bekir abi.",
+      "gold_text": "Bekir.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 10,
+      "start": 94.0,
+      "end": 94.9,
+      "whisper_text": "Sigara mı alacaksın parayla?",
+      "gold_text": "Sigara mı alacan parayla?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 11,
+      "start": 95.1,
+      "end": 97.6,
+      "whisper_text": "Yok ya merdivenden düştüm bisiklet yamuldu da.",
+      "gold_text": "Yok ya merdivenden düştüm bisiklet yamuldu da.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 12,
+      "start": 99.5,
+      "end": 101.6,
+      "whisper_text": "Bak gelsin alacaksan getireyim annem görmesin.",
+      "gold_text": "Bak kesin alacaksan getireyim annem görmesin.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 13,
+      "start": 102.3,
+      "end": 102.6,
+      "whisper_text": "Niye?",
+      "gold_text": "Niye?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 14,
+      "start": 103.4,
+      "end": 104.2,
+      "whisper_text": "Alacağım mı almayacağım mı?",
+      "gold_text": "Alacan mı almayacan mı?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 15,
+      "start": 105.9,
+      "end": 106.6,
+      "whisper_text": "İyi getir alacağız artık.",
+      "gold_text": "İyi getir alacağız artık.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 16,
+      "start": 139.2,
+      "end": 139.4,
+      "whisper_text": "Para.",
+      "gold_text": "Para?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 17,
+      "start": 140.6,
+      "end": 141.2,
+      "whisper_text": "Ne parası lan?",
+      "gold_text": "Ne parası lan?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 18,
+      "start": 142.2,
+      "end": 144.3,
+      "whisper_text": "Seni dertten kurtarmıştım senin mi bana para vermen lazım?",
+      "gold_text": "Seni dertten kurtarmışım senin bana para vermen lazım.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 19,
+      "start": 148.3,
+      "end": 148.8,
+      "whisper_text": "Şaka şaka.",
+      "gold_text": "Şaka şaka.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 20,
+      "start": 152.7,
+      "end": 154.0,
+      "whisper_text": "Annemi hırsız çaldın diyeceğim.",
+      "gold_text": "Anneme hırsız çaldı diyeceğim.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 21,
+      "start": 154.8,
+      "end": 155.3,
+      "whisper_text": "Olmadı bu.",
+      "gold_text": "Olmadı bu.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 22,
+      "start": 155.6,
+      "end": 156.1,
+      "whisper_text": "Bozuşursun.",
+      "gold_text": "Bozuşuruz.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 23,
+      "start": 156.8,
+      "end": 157.8,
+      "whisper_text": "Doğruyu söyleyeceğim tamam mı?",
+      "gold_text": "Doğruyu söyleyeceksin tamam mı?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 24,
+      "start": 161.9,
+      "end": 163.5,
+      "whisper_text": "Buralarda kuyruğu kesik bir kedi gördün mü?",
+      "gold_text": "Buralarda kuyruğu kesik bir kedi gördün mü?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 25,
+      "start": 164.0,
+      "end": 164.7,
+      "whisper_text": "Yok görmedim.",
+      "gold_text": "Yok görmedim.",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 26,
+      "start": 166.2,
+      "end": 167.0,
+      "whisper_text": "Doğruyu söyleyeceğim tamam mı?",
+      "gold_text": "Doğruyu söyleyeceksin tamam mı?",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 27,
+      "start": 173.1,
+      "end": 173.6,
+      "whisper_text": "Bekir!",
+      "gold_text": "Bekir!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 28,
+      "start": 176.6,
+      "end": 179.9,
+      "whisper_text": "Annene bisikletin çalınmadığını, eskiciye sattığını söylenen",
+      "gold_text": "Annene bisikletin çalınmadığını, eskiciye sattığını söyleyeceksin!",
+      "halusinasyon": false,
+      "not": null,
+      "source": "silver_vlm"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "tvacc-tr-ad-v1 klip kaydı",
+ "type": "object",
+ "required": [
+  "clip_id",
+  "youtube_id",
+  "youtube_url",
+  "start_s",
+  "duration_s",
+  "production",
+  "split",
+  "guideline_version",
+  "time_note",
+  "transcript",
+  "ad_refs",
+  "characters",
+  "sound_events"
+ ],
+ "properties": {
+  "clip_id": {
+   "type": "string"
+  },
+  "youtube_id": {
+   "type": "string"
+  },
+  "youtube_url": {
+   "type": "string"
+  },
+  "start_s": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "duration_s": {
+   "type": "number",
+   "minimum": 0
+  },
+  "production": {
+   "type": "object",
+   "required": [
+    "id",
+    "title",
+    "year"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    },
+    "year": {
+     "type": "integer"
+    }
+   },
+   "additionalProperties": false
+  },
+  "split": {
+   "enum": [
+    "dev",
+    "test",
+    "reserve"
+   ]
+  },
+  "guideline_version": {
+   "type": "string"
+  },
+  "time_note": {
+   "type": "string"
+  },
+  "transcript": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "segment_id",
+     "start",
+     "end",
+     "yt_start",
+     "yt_end",
+     "whisper_text",
+     "gold_text",
+     "hallucination",
+     "speaker",
+     "addressee",
+     "visible",
+     "note",
+     "source",
+     "speaker_source"
+    ],
+    "properties": {
+     "segment_id": {
+      "type": "integer"
+     },
+     "start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "end": {
+      "type": "number",
+      "minimum": 0
+     },
+     "yt_start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "yt_end": {
+      "type": "number",
+      "minimum": 0
+     },
+     "whisper_text": {
+      "type": "string"
+     },
+     "gold_text": {
+      "type": "string"
+     },
+     "hallucination": {
+      "type": "boolean"
+     },
+     "speaker": {
+      "type": "string"
+     },
+     "addressee": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "visible": {
+      "enum": [
+       "evet",
+       "hayir",
+       "kismi"
+      ]
+     },
+     "note": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "source": {
+      "enum": [
+       "human",
+       "silver_vlm"
+      ]
+     },
+     "speaker_source": {
+      "enum": [
+       "human",
+       "silver_vlm"
+      ]
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "ad_refs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "gap_id",
+     "start",
+     "end",
+     "yt_start",
+     "yt_end",
+     "duration",
+     "max_syllables",
+     "text",
+     "is_empty",
+     "syllables",
+     "visible_characters",
+     "focus_characters",
+     "note",
+     "source",
+     "characters_source"
+    ],
+    "properties": {
+     "gap_id": {
+      "type": "integer"
+     },
+     "start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "end": {
+      "type": "number",
+      "minimum": 0
+     },
+     "yt_start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "yt_end": {
+      "type": "number",
+      "minimum": 0
+     },
+     "duration": {
+      "type": "number",
+      "minimum": 0
+     },
+     "max_syllables": {
+      "type": "integer"
+     },
+     "text": {
+      "type": "string"
+     },
+     "is_empty": {
+      "type": "boolean"
+     },
+     "syllables": {
+      "type": "integer"
+     },
+     "visible_characters": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "focus_characters": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "note": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "source": {
+      "enum": [
+       "human",
+       "silver_vlm"
+      ]
+     },
+     "characters_source": {
+      "enum": [
+       "human",
+       "silver_vlm"
+      ]
+     },
+     "second_reference": {
+      "type": "object",
+      "required": [
+       "text",
+       "source"
+      ],
+      "properties": {
+       "text": {
+        "type": "string"
+       },
+       "source": {
+        "enum": [
+         "human",
+         "silver_vlm"
+        ]
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "additionalProperties": false
+   }
+  },
+  "characters": {
+   "type": "object",
+   "required": [
+    "cast",
+    "out_of_cast_notes"
+   ],
+   "properties": {
+    "cast": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "ad",
+       "oyuncu",
+       "hitaplar",
+       "gorunum",
+       "kaynak"
+      ],
+      "properties": {
+       "ad": {
+        "type": "string"
+       },
+       "oyuncu": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "hitaplar": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "gorunum": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "kaynak": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "out_of_cast_notes": {
+     "type": "object"
+    }
+   },
+   "additionalProperties": false
+  },
+  "sound_events": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "start",
+     "end",
+     "yt_start",
+     "yt_end",
+     "label",
+     "overlaps_speech",
+     "importance",
+     "note",
+     "source"
+    ],
+    "properties": {
+     "start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "end": {
+      "type": "number",
+      "minimum": 0
+     },
+     "yt_start": {
+      "type": "number",
+      "minimum": 0
+     },
+     "yt_end": {
+      "type": "number",
+      "minimum": 0
+     },
+     "label": {
+      "type": "string"
+     },
+     "overlaps_speech": {
+      "type": "boolean"
+     },
+     "importance": {
+      "enum": [
+       "yuksek",
+       "orta",
+       "dusuk"
+      ]
+     },
+     "note": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "source": {
+      "enum": [
+       "human",
+       "silver_vlm"
+      ]
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

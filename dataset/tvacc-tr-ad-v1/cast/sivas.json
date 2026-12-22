@@ -1,0 +1,154 @@
+{
+ "production": {
+  "id": "sivas",
+  "title": "Sivas",
+  "year": 2014
+ },
+ "characters": [
+  {
+   "ad": "Aslan",
+   "oyuncu": "Doğan İzci",
+   "hitaplar": [
+    "Aslan",
+    "oğlum",
+    "kardeşim",
+    "lan"
+   ],
+   "gorunum": "2014'te 11 yaşında, zayıf yapılı, kısa koyu saçlı, sert bakışlı taşra erkek çocuğu; soluk mont/kazak veya okul önlüğü.",
+   "kaynak": [
+    "https://image.tmdb.org/t/p/w500/1T7rwU2MFhX8WbzX0UdUCO6iUop.jpg",
+    "https://tr.web.img4.acsta.net/pictures/14/10/24/15/24/265288.jpg"
+   ]
+  },
+  {
+   "ad": "Sivas",
+   "oyuncu": "Çakır (Kangal köpeği)",
+   "hitaplar": [
+    "Sivas",
+    "Bozu",
+    "köpek",
+    "it"
+   ],
+   "gorunum": "İri cüsseli, boz/açık sarı postlu, siyah maskeli (karabaş) yetişkin Anadolu Kangal dövüş köpeği.",
+   "kaynak": [
+    "https://www.imdb.com/title/tt3894344/"
+   ]
+  },
+  {
+   "ad": "Şahin",
+   "oyuncu": "Ozan Çelik",
+   "hitaplar": [
+    "Şahin",
+    "abi",
+    "Şahin abi",
+    "kardeş"
+   ],
+   "gorunum": "2014'te 27 yaşında, kısa koyu saçlı, hafif sakallı ve bıyıklı taşra genci; günlük mont/ceket/kazak.",
+   "kaynak": [
+    "https://image.tmdb.org/t/p/original/2L2iLYm4xj4PC2yFjxHfFM9h8sv.jpg",
+    "https://images.mubicdn.net/images/cast_member/513037/cache-684571-1623156337/image-w856.jpg",
+    "https://cdn.sinemalar.com/images/person/742087/poster/ozan-celik-1636125765.jpg"
+   ]
+  },
+  {
+   "ad": "Öğretmen",
+   "oyuncu": "Okan Avcı",
+   "hitaplar": [
+    "öğretmenim",
+    "örtmenim",
+    "hocam",
+    "öğretmen"
+   ],
+   "gorunum": "2014'te 30 yaşında, kısa saçlı, görece temiz yüzlü genç yetişkin erkek öğretmen; şehirli-memur kıyafeti.",
+   "kaynak": [
+    "https://images.mubicdn.net/images/cast_member/497209/cache-559089-1592917852/image-w856.jpg",
+    "https://tr.web.img4.acsta.net/pictures/14/08/20/20/47/041440.jpg"
+   ]
+  },
+  {
+   "ad": "Anne",
+   "oyuncu": "Banu Fotocan",
+   "hitaplar": [
+    "anne",
+    "ana"
+   ],
+   "gorunum": "2014'te 43 yaşında yetişkin kadın; geleneksel Anadolu köy kadını görünümünde, başında eşarp ve yöresel hırka/örtü.",
+   "kaynak": [
+    "https://images.mubicdn.net/images/cast_member/14204/cache-175143-1475036164/image-w856.jpg",
+    "https://image.tmdb.org/t/p/w300/aphGLg4MRTgXpK1dUwa8pavNdTp.jpg"
+   ]
+  },
+  {
+   "ad": "Muhtar",
+   "oyuncu": "Muttalip Müjdeci",
+   "hitaplar": [
+    "muhtar",
+    "muhtarım",
+    "amca"
+   ],
+   "gorunum": "2014'te 42–43 yaşında, bıyıklı/hafif sakallı, koyu/kırlaşmış kısa saçlı orta yaşlı taşra erkeği; ceket/kaban ve kasket.",
+   "kaynak": [
+    "https://image.tmdb.org/t/p/w300/3FkKdXe1yzwALt7mUXHNFWZkUta.jpg",
+    "https://artalesfilm.com.tr/wp-content/uploads/2017/07/Muttalip_Mujdeci.jpg"
+   ]
+  },
+  {
+   "ad": "Ayşe",
+   "oyuncu": "Ezgi Ergin",
+   "hitaplar": [
+    "Ayşe",
+    "prenses"
+   ],
+   "gorunum": "2014'te ~11–12 yaşında kız çocuk; okul önlüğü ve sade köy çocuk giysileri.",
+   "kaynak": [
+    "https://www.imdb.com/title/tt3894344/"
+   ]
+  },
+  {
+   "ad": "Osman",
+   "oyuncu": "Furkan Uyar",
+   "hitaplar": [
+    "Osman",
+    "prens",
+    "muhtarın oğlu"
+   ],
+   "gorunum": "2014'te ~11–12 yaşında erkek çocuk; muhtarın oğlu, okul önlüğü ve sade taşra çocuk kıyafetleri.",
+   "kaynak": [
+    "https://www.imdb.com/title/tt3894344/"
+   ]
+  },
+  {
+   "ad": "Hasan",
+   "oyuncu": "Hasan Özdemir",
+   "hitaplar": [
+    "Hasan"
+   ],
+   "gorunum": "2014'te ~11–12 yaşında erkek çocuk; Osman'ın köydeki arkadaşı.",
+   "kaynak": [
+    "https://www.imdb.com/title/tt3894344/"
+   ]
+  },
+  {
+   "ad": "Baba",
+   "oyuncu": "Hasan Yazılıtaş",
+   "hitaplar": [
+    "baba"
+   ],
+   "gorunum": "Orta yaşlı, bıyıklı taşra erkeği; ceket/kaban ve kasket.",
+   "kaynak": [
+    "https://www.imdb.com/title/tt3894344/"
+   ]
+  },
+  {
+   "ad": "Ömer",
+   "oyuncu": null,
+   "hitaplar": [
+    "Ömer"
+   ],
+   "gorunum": "Köy çocuklarından biri (test klibi transkriptinde adı geçiyor).",
+   "kaynak": [
+    "transkript:sivas_bzOjtoGhtqM_3000"
+   ]
+  }
+ ]
+}

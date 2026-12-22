@@ -1,0 +1,97 @@
+{
+  "klip": "bavul_hYKtmYgIqZo_30",
+  "kilavuz_surumu": "v1.0",
+  "annotator": "faruk",
+  "segments": [
+    {
+      "segment_id": 0,
+      "start": 62.003,
+      "end": 62.323,
+      "whisper_text": "Alo.",
+      "gold_text": "Alo.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 1,
+      "start": 63.444,
+      "end": 64.705,
+      "whisper_text": "Uyarık gibi selam.",
+      "gold_text": "Ve aleykümesselam",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 2,
+      "start": 66.085,
+      "end": 67.807,
+      "whisper_text": "Onlarından kardeşler razı değil.",
+      "gold_text": "[Kürtçe]",
+      "halusinasyon": false,
+      "not": "dil_disi:kurtce"
+    },
+    {
+      "segment_id": 3,
+      "start": 72.147,
+      "end": 74.109,
+      "whisper_text": "Allah'a şükürler dilerim.",
+      "gold_text": "[Kürtçe]",
+      "halusinasyon": false,
+      "not": "dil_disi:kurtce"
+    },
+    {
+      "segment_id": 4,
+      "start": 74.129,
+      "end": 76.391,
+      "whisper_text": "İsa Allah'a şükürler dilerim.",
+      "gold_text": "[Kürtçe]",
+      "halusinasyon": false,
+      "not": "dil_disi:kurtce"
+    },
+    {
+      "segment_id": 5,
+      "start": 76.431,
+      "end": 83.098,
+      "whisper_text": "İsa Allah'a şükürler dilerim.",
+      "gold_text": "[Kürtçe]",
+      "halusinasyon": false,
+      "not": "dil_disi:kurtce"
+    },
+    {
+      "segment_id": 6,
+      "start": 148.132,
+      "end": 149.494,
+      "whisper_text": "Anne sizin gelmenize gerek yok.",
+      "gold_text": "Anne sizin gelmenize gerek yok.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 7,
+      "start": 149.954,
+      "end": 150.795,
+      "whisper_text": "Geç kaldım zaten.",
+      "gold_text": "Geç kaldım zaten.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 8,
+      "start": 150.815,
+      "end": 154.339,
+      "whisper_text": "Babam da aşağıda bekliyor.",
+      "gold_text": "Babam da aşağıda bekliyor.",
+      "halusinasyon": false,
+      "not": null
+    },
+    {
+      "segment_id": 9,
+      "start": 154.439,
+      "end": 155.841,
+      "whisper_text": "Öpeyim elini.",
+      "gold_text": "Öpeyim elini.",
+      "halusinasyon": false,
+      "not": null
+    }
+  ]
+}

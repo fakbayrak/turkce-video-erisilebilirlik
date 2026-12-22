@@ -1,0 +1,1600 @@
+{
+ "clip_id": "sivas_bzOjtoGhtqM_900",
+ "youtube_id": "bzOjtoGhtqM",
+ "youtube_url": "https://www.youtube.com/watch?v=bzOjtoGhtqM",
+ "start_s": 900,
+ "duration_s": 180.0,
+ "production": {
+  "id": "sivas",
+  "title": "Sivas",
+  "year": 2014
+ },
+ "split": "dev",
+ "guideline_version": "v1.0",
+ "time_note": "start/end = klip içi saniye; yt_start/yt_end = YouTube video saati (start_s + klip içi).",
+ "transcript": [
+  {
+   "segment_id": 0,
+   "start": 10.038,
+   "end": 10.418,
+   "yt_start": 910.038,
+   "yt_end": 910.418,
+   "whisper_text": "Ne oldu lan?",
+   "gold_text": "Ne oldu lan?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 1,
+   "start": 11.999,
+   "end": 12.259,
+   "yt_start": 911.999,
+   "yt_end": 912.259,
+   "whisper_text": "Hiç.",
+   "gold_text": "Hiç.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 2,
+   "start": 17.841,
+   "end": 18.421,
+   "yt_start": 917.841,
+   "yt_end": 918.421,
+   "whisper_text": "Nereye bakıyorsun oğlum?",
+   "gold_text": "Nereye bakıyorsun oğlum?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 3,
+   "start": 18.561,
+   "end": 19.021,
+   "yt_start": 918.561,
+   "yt_end": 919.021,
+   "whisper_text": "Bana mı bakıyorsun?",
+   "gold_text": "Bana mı bakıyorsun?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 4,
+   "start": 20.021,
+   "end": 20.321,
+   "yt_start": 920.021,
+   "yt_end": 920.321,
+   "whisper_text": "Ne oldu?",
+   "gold_text": "Ne oldu?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 5,
+   "start": 25.163,
+   "end": 25.743,
+   "yt_start": 925.163,
+   "yt_end": 925.743,
+   "whisper_text": "Hasan ne oldu?",
+   "gold_text": "Aslan ne oldu?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 6,
+   "start": 29.485,
+   "end": 30.045,
+   "yt_start": 929.485,
+   "yt_end": 930.045,
+   "whisper_text": "La konuşsana.",
+   "gold_text": "La konuşsana.",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 7,
+   "start": 36.927,
+   "end": 38.147,
+   "yt_start": 936.927,
+   "yt_end": 938.147,
+   "whisper_text": "Ben prens olmak istiyorum.",
+   "gold_text": "Ben prens olmak istiyorum.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 8,
+   "start": 38.948,
+   "end": 39.628,
+   "yt_start": 938.948,
+   "yt_end": 939.628,
+   "whisper_text": "Ne olmak istiyorsun?",
+   "gold_text": "Ne olmak istiyorsun?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 9,
+   "start": 41.412,
+   "end": 42.132,
+   "yt_start": 941.412,
+   "yt_end": 942.132,
+   "whisper_text": "Bir de sormak istiyorum.",
+   "gold_text": "Prens olmak istiyorum",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 10,
+   "start": 42.673,
+   "end": 43.093,
+   "yt_start": 942.673,
+   "yt_end": 943.093,
+   "whisper_text": "Yapalım.",
+   "gold_text": "Yapalım.",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 11,
+   "start": 43.954,
+   "end": 44.314,
+   "yt_start": 943.954,
+   "yt_end": 944.314,
+   "whisper_text": "Ne zaman?",
+   "gold_text": "Ne zaman?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 12,
+   "start": 45.294,
+   "end": 45.454,
+   "yt_start": 945.294,
+   "yt_end": 945.454,
+   "whisper_text": "Şimdi.",
+   "gold_text": "Şimdi.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 13,
+   "start": 46.475,
+   "end": 46.895,
+   "yt_start": 946.475,
+   "yt_end": 946.895,
+   "whisper_text": "Şimdi mi?",
+   "gold_text": "Şimdi mi?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 14,
+   "start": 48.256,
+   "end": 48.856,
+   "yt_start": 948.256,
+   "yt_end": 948.856,
+   "whisper_text": "Ne oldu oğlum?",
+   "gold_text": "Ne oldu oğlum?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 15,
+   "start": 49.757,
+   "end": 52.258,
+   "yt_start": 949.757,
+   "yt_end": 952.258,
+   "whisper_text": "Nereden geliyorsun sen?",
+   "gold_text": "Nereden geliyorsun sen?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 16,
+   "start": 52.338,
+   "end": 52.439,
+   "yt_start": 952.338,
+   "yt_end": 952.439,
+   "whisper_text": "Ede.",
+   "gold_text": "Evde.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 17,
+   "start": 53.619,
+   "end": 54.42,
+   "yt_start": 953.619,
+   "yt_end": 954.42,
+   "whisper_text": "Ödevleri yaptın mı?",
+   "gold_text": "Ödevleri yaptın mı?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 18,
+   "start": 55.44,
+   "end": 55.66,
+   "yt_start": 955.44,
+   "yt_end": 955.66,
+   "whisper_text": "He.",
+   "gold_text": "He.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 19,
+   "start": 56.061,
+   "end": 57.562,
+   "yt_start": 956.061,
+   "yt_end": 957.562,
+   "whisper_text": "Matematikle bitti mi?",
+   "gold_text": "Matematik de bitti mi?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 20,
+   "start": 59.463,
+   "end": 59.583,
+   "yt_start": 959.463,
+   "yt_end": 959.583,
+   "whisper_text": "He.",
+   "gold_text": "He.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 21,
+   "start": 59.603,
+   "end": 60.223,
+   "yt_start": 959.603,
+   "yt_end": 960.223,
+   "whisper_text": "6 kere 7 kaç?",
+   "gold_text": "6 kere 7 kaç?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 22,
+   "start": 62.424,
+   "end": 62.825,
+   "yt_start": 962.424,
+   "yt_end": 962.825,
+   "whisper_text": "42.",
+   "gold_text": "42.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 23,
+   "start": 63.765,
+   "end": 64.005,
+   "yt_start": 963.765,
+   "yt_end": 964.005,
+   "whisper_text": "Kaç?",
+   "gold_text": "Kaç?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 24,
+   "start": 67.107,
+   "end": 67.267,
+   "yt_start": 967.107,
+   "yt_end": 967.267,
+   "whisper_text": "42.",
+   "gold_text": "42.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 25,
+   "start": 67.287,
+   "end": 68.308,
+   "yt_start": 967.287,
+   "yt_end": 968.308,
+   "whisper_text": "21 ile 12'yi çarp bakayım.",
+   "gold_text": "21 ile 12'yi çarp bakayım.",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 26,
+   "start": 73.703,
+   "end": 74.103,
+   "yt_start": 973.703,
+   "yt_end": 974.103,
+   "whisper_text": "Olmadı mı?",
+   "gold_text": "Olmadı mı?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 27,
+   "start": 76.326,
+   "end": 77.587,
+   "yt_start": 976.326,
+   "yt_end": 977.587,
+   "whisper_text": "Onu Osman da bilemezdi.",
+   "gold_text": "Onu Osman da bilemezdi.",
+   "hallucination": false,
+   "speaker": "Aslan",
+   "addressee": "Öğretmen",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 28,
+   "start": 79.829,
+   "end": 81.03,
+   "yt_start": 979.829,
+   "yt_end": 981.03,
+   "whisper_text": "Oğlum Osman senin arkadaşın ya.",
+   "gold_text": "Oğlum Osman senin arkadaşın ya.",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 29,
+   "start": 81.07,
+   "end": 81.571,
+   "yt_start": 981.07,
+   "yt_end": 981.571,
+   "whisper_text": "Ayıp değil mi?",
+   "gold_text": "Ayıp değil mi?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 30,
+   "start": 88.858,
+   "end": 96.526,
+   "yt_start": 988.858,
+   "yt_end": 996.526,
+   "whisper_text": "Cüce olmanın neresi kötü?",
+   "gold_text": "Cüce olmanın neresi kötü?",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "kismi",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 31,
+   "start": 96.546,
+   "end": 96.766,
+   "yt_start": 996.546,
+   "yt_end": 996.766,
+   "whisper_text": "Hadi.",
+   "gold_text": "Hadi.",
+   "hallucination": false,
+   "speaker": "Öğretmen",
+   "addressee": "Aslan",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 32,
+   "start": 131.929,
+   "end": 133.11,
+   "yt_start": 1031.929,
+   "yt_end": 1033.11,
+   "whisper_text": "Günahlar bu duman ne lan?",
+   "gold_text": "Bu ne lan, bu duman ne lan?",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": "Belirsiz",
+   "visible": "evet",
+   "note": "Konuşmacı arkası dönük bir şekilde evin içine sesleniyor.",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 33,
+   "start": 137.492,
+   "end": 138.753,
+   "yt_start": 1037.492,
+   "yt_end": 1038.753,
+   "whisper_text": "Sen yakın yakın çabala yakın.",
+   "gold_text": "Sen yakın yakın çabala yakın.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 34,
+   "start": 138.793,
+   "end": 140.514,
+   "yt_start": 1038.793,
+   "yt_end": 1040.514,
+   "whisper_text": "O yaş tezekkeler bu tezekkeler mi bu sabah?",
+   "gold_text": "O yaş tezekkelerle yanar mı bu soba?",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 35,
+   "start": 140.534,
+   "end": 141.934,
+   "yt_start": 1040.534,
+   "yt_end": 1041.934,
+   "whisper_text": "Elinde iğne var.",
+   "gold_text": "Elinde iğne var.",
+   "hallucination": false,
+   "speaker": "DisSes",
+   "addressee": "Kalabalik",
+   "visible": "hayir",
+   "note": "Televizyondan bir konuşma",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 36,
+   "start": 141.994,
+   "end": 142.174,
+   "yt_start": 1041.994,
+   "yt_end": 1042.174,
+   "whisper_text": "İğne.",
+   "gold_text": "İğne.",
+   "hallucination": false,
+   "speaker": "DisSes",
+   "addressee": "Kalabalik",
+   "visible": "hayir",
+   "note": "Televizyondan bir konuşma",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 37,
+   "start": 142.194,
+   "end": 142.375,
+   "yt_start": 1042.194,
+   "yt_end": 1042.375,
+   "whisper_text": "Şşşt.",
+   "gold_text": "Şşşt.",
+   "hallucination": false,
+   "speaker": "DisSes",
+   "addressee": "Kalabalik",
+   "visible": "hayir",
+   "note": "Televizyondan bir konuşma",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 38,
+   "start": 142.395,
+   "end": 144.896,
+   "yt_start": 1042.395,
+   "yt_end": 1044.896,
+   "whisper_text": "İğneyi ver sen kardeş.",
+   "gold_text": "İğneyi versene kardeş.",
+   "hallucination": false,
+   "speaker": "DisSes",
+   "addressee": "Kalabalik",
+   "visible": "hayir",
+   "note": "Televizyondan bir konuşma",
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 39,
+   "start": 147.117,
+   "end": 147.958,
+   "yt_start": 1047.117,
+   "yt_end": 1047.958,
+   "whisper_text": "Oğlum ben size dedim.",
+   "gold_text": "Oğlum ben size dedim.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 40,
+   "start": 147.978,
+   "end": 150.079,
+   "yt_start": 1047.978,
+   "yt_end": 1050.079,
+   "whisper_text": "Yirmi yaşına gelmiş at.",
+   "gold_text": "Yirmi yaşına gelmiş at.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 41,
+   "start": 150.239,
+   "end": 151.68,
+   "yt_start": 1050.239,
+   "yt_end": 1051.68,
+   "whisper_text": "Akşamları götürün.",
+   "gold_text": "Akşamları götürün.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 42,
+   "start": 151.74,
+   "end": 153.14,
+   "yt_start": 1051.74,
+   "yt_end": 1053.14,
+   "whisper_text": "Seni oraya geçin.",
+   "gold_text": "Seni oraya geçin.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 43,
+   "start": 153.16,
+   "end": 153.821,
+   "yt_start": 1053.16,
+   "yt_end": 1053.821,
+   "whisper_text": "Alın götürün.",
+   "gold_text": "Alın götürün.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 44,
+   "start": 153.841,
+   "end": 155.982,
+   "yt_start": 1053.841,
+   "yt_end": 1055.982,
+   "whisper_text": "Eskiden git araya bırakmayın.",
+   "gold_text": "Eskiden git araya bırakmayın.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 45,
+   "start": 156.022,
+   "end": 157.943,
+   "yt_start": 1056.022,
+   "yt_end": 1057.943,
+   "whisper_text": "İnekleri, yemini, samanı, alfazı, hepsini oraya getirin.",
+   "gold_text": "İnekleri, yemini, samanı, alfazı, hepsini oraya getirin.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 46,
+   "start": 160.647,
+   "end": 161.988,
+   "yt_start": 1060.647,
+   "yt_end": 1061.988,
+   "whisper_text": "Gelirse bir iki defa daha süreriz.",
+   "gold_text": "Gelirse bir iki defa daha süreriz.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 47,
+   "start": 162.048,
+   "end": 163.95,
+   "yt_start": 1062.048,
+   "yt_end": 1063.95,
+   "whisper_text": "Ondan sonra burada yüz bulamayınca gelmez.",
+   "gold_text": "Ondan sonra burada yüz bulamayınca gelmez.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": null,
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 48,
+   "start": 171.017,
+   "end": 171.317,
+   "yt_start": 1071.017,
+   "yt_end": 1071.317,
+   "whisper_text": "Ne oldu?",
+   "gold_text": "Ne oldu?",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": "Anne",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 49,
+   "start": 171.337,
+   "end": 171.937,
+   "yt_start": 1071.337,
+   "yt_end": 1071.937,
+   "whisper_text": "Yemek mi oldu?",
+   "gold_text": "Yemek mi oldu?",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": "Anne",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 50,
+   "start": 171.957,
+   "end": 173.078,
+   "yt_start": 1071.957,
+   "yt_end": 1073.078,
+   "whisper_text": "Acıdan geberdim ben ya.",
+   "gold_text": "Açlığımdan geberdim ben ya.",
+   "hallucination": false,
+   "speaker": "Baba",
+   "addressee": "Anne",
+   "visible": "evet",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 51,
+   "start": 173.479,
+   "end": 174.26,
+   "yt_start": 1073.479,
+   "yt_end": 1074.26,
+   "whisper_text": "Görmüyor musun?",
+   "gold_text": "Görmüyor musun?",
+   "hallucination": false,
+   "speaker": "Anne",
+   "addressee": "Baba",
+   "visible": "hayir",
+   "note": null,
+   "source": "human",
+   "speaker_source": "human"
+  },
+  {
+   "segment_id": 52,
+   "start": 175.801,
+   "end": 176.442,
+   "yt_start": 1075.801,
+   "yt_end": 1076.442,
+   "whisper_text": "İnsan gözlerini arttır.",
+   "gold_text": "Hindistan cevizleri nerede kardeş?",
+   "hallucination": false,
+   "speaker": "DisSes",
+   "addressee": "Kalabalik",
+   "visible": "hayir",
+   "note": "Televizyondan bir konuşma",
+   "source": "human",
+   "speaker_source": "human"
+  }
+ ],
+ "ad_refs": [
+  {
+   "gap_id": 0,
+   "start": 0.0,
+   "end": 5.002,
+   "yt_start": 900.0,
+   "yt_end": 905.002,
+   "duration": 5.002,
+   "max_syllables": 26,
+   "text": "Aslan duvarın arkasından eve bakıyor.",
+   "is_empty": false,
+   "syllables": 14,
+   "visible_characters": [
+    "Aslan"
+   ],
+   "focus_characters": [
+    "Aslan"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 1,
+   "start": 5.002,
+   "end": 10.004,
+   "yt_start": 905.002,
+   "yt_end": 910.004,
+   "duration": 5.002,
+   "max_syllables": 26,
+   "text": "Öğretmen evden çıkıp Aslan'a sesleniyor.",
+   "is_empty": false,
+   "syllables": 14,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [
+    "Öğretmen"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 2,
+   "start": 12.35,
+   "end": 17.834,
+   "yt_start": 912.35,
+   "yt_end": 917.834,
+   "duration": 5.484,
+   "max_syllables": 29,
+   "text": "Aslan ve Öğretmen konuşuyorlar.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 3,
+   "start": 20.382,
+   "end": 25.141,
+   "yt_start": 920.382,
+   "yt_end": 925.141,
+   "duration": 4.759,
+   "max_syllables": 25,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 4,
+   "start": 25.816,
+   "end": 29.478,
+   "yt_start": 925.816,
+   "yt_end": 929.478,
+   "duration": 3.662,
+   "max_syllables": 19,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 5,
+   "start": 30.102,
+   "end": 36.92,
+   "yt_start": 930.102,
+   "yt_end": 936.92,
+   "duration": 6.817,
+   "max_syllables": 30,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 6,
+   "start": 39.687,
+   "end": 41.375,
+   "yt_start": 939.687,
+   "yt_end": 941.375,
+   "duration": 1.688,
+   "max_syllables": 8,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 7,
+   "start": 50.457,
+   "end": 51.989,
+   "yt_start": 950.457,
+   "yt_end": 951.989,
+   "duration": 1.532,
+   "max_syllables": 7,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 8,
+   "start": 57.592,
+   "end": 59.431,
+   "yt_start": 957.592,
+   "yt_end": 959.431,
+   "duration": 1.839,
+   "max_syllables": 9,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 9,
+   "start": 60.224,
+   "end": 62.3,
+   "yt_start": 960.224,
+   "yt_end": 962.3,
+   "duration": 2.076,
+   "max_syllables": 10,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 10,
+   "start": 68.341,
+   "end": 73.64,
+   "yt_start": 968.341,
+   "yt_end": 973.64,
+   "duration": 5.299,
+   "max_syllables": 28,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 11,
+   "start": 74.163,
+   "end": 76.289,
+   "yt_start": 974.163,
+   "yt_end": 976.289,
+   "duration": 2.126,
+   "max_syllables": 10,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 12,
+   "start": 77.723,
+   "end": 79.765,
+   "yt_start": 977.723,
+   "yt_end": 979.765,
+   "duration": 2.042,
+   "max_syllables": 10,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 13,
+   "start": 81.571,
+   "end": 88.726,
+   "yt_start": 981.571,
+   "yt_end": 988.726,
+   "duration": 7.155,
+   "max_syllables": 30,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 14,
+   "start": 96.91,
+   "end": 104.583,
+   "yt_start": 996.91,
+   "yt_end": 1004.583,
+   "duration": 7.673,
+   "max_syllables": 30,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Öğretmen",
+    "Aslan"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 15,
+   "start": 104.583,
+   "end": 111.41,
+   "yt_start": 1004.583,
+   "yt_end": 1011.41,
+   "duration": 6.827,
+   "max_syllables": 30,
+   "text": "Baba yürüyor.",
+   "is_empty": false,
+   "syllables": 5,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 16,
+   "start": 111.41,
+   "end": 118.237,
+   "yt_start": 1011.41,
+   "yt_end": 1018.237,
+   "duration": 6.827,
+   "max_syllables": 30,
+   "text": "Baba ata vuruyor.",
+   "is_empty": false,
+   "syllables": 7,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 17,
+   "start": 118.237,
+   "end": 125.065,
+   "yt_start": 1018.237,
+   "yt_end": 1025.065,
+   "duration": 6.827,
+   "max_syllables": 30,
+   "text": "Baba evin kapısına varıyor.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 18,
+   "start": 125.065,
+   "end": 131.892,
+   "yt_start": 1025.065,
+   "yt_end": 1031.892,
+   "duration": 6.827,
+   "max_syllables": 30,
+   "text": "Baba kapıdan içeri giriyor.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 19,
+   "start": 133.124,
+   "end": 137.492,
+   "yt_start": 1033.124,
+   "yt_end": 1037.492,
+   "duration": 4.368,
+   "max_syllables": 23,
+   "text": "Soba yanıyor.",
+   "is_empty": false,
+   "syllables": 5,
+   "visible_characters": [],
+   "focus_characters": [],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 20,
+   "start": 145.223,
+   "end": 147.046,
+   "yt_start": 1045.223,
+   "yt_end": 1047.046,
+   "duration": 1.823,
+   "max_syllables": 9,
+   "text": "Şahin bakıyor.",
+   "is_empty": false,
+   "syllables": 5,
+   "visible_characters": [
+    "Şahin"
+   ],
+   "focus_characters": [
+    "Şahin"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 21,
+   "start": 164.157,
+   "end": 168.106,
+   "yt_start": 1064.157,
+   "yt_end": 1068.106,
+   "duration": 3.949,
+   "max_syllables": 20,
+   "text": "Baba ceketini askıya asıyor.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 22,
+   "start": 168.275,
+   "end": 170.975,
+   "yt_start": 1068.275,
+   "yt_end": 1070.975,
+   "duration": 2.7,
+   "max_syllables": 14,
+   "text": "Baba Anne'ye sesleniyor.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Baba"
+   ],
+   "focus_characters": [
+    "Baba"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  },
+  {
+   "gap_id": 23,
+   "start": 176.763,
+   "end": 180.0,
+   "yt_start": 1076.763,
+   "yt_end": 1080.0,
+   "duration": 3.237,
+   "max_syllables": 17,
+   "text": "Şahin Aslan'a sesleniyor.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Şahin",
+    "Aslan"
+   ],
+   "focus_characters": [
+    "Şahin",
+    "Aslan"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "human"
+  }
+ ],
+ "characters": {
+  "cast": [
+   {
+    "ad": "Aslan",
+    "oyuncu": "Doğan İzci",
+    "hitaplar": [
+     "Aslan",
+     "oğlum",
+     "kardeşim",
+     "lan"
+    ],
+    "gorunum": "2014'te 11 yaşında, zayıf yapılı, kısa koyu saçlı, sert bakışlı taşra erkek çocuğu; soluk mont/kazak veya okul önlüğü.",
+    "kaynak": [
+     "https://image.tmdb.org/t/p/w500/1T7rwU2MFhX8WbzX0UdUCO6iUop.jpg",
+     "https://tr.web.img4.acsta.net/pictures/14/10/24/15/24/265288.jpg"
+    ]
+   },
+   {
+    "ad": "Sivas",
+    "oyuncu": "Çakır (Kangal köpeği)",
+    "hitaplar": [
+     "Sivas",
+     "Bozu",
+     "köpek",
+     "it"
+    ],
+    "gorunum": "İri cüsseli, boz/açık sarı postlu, siyah maskeli (karabaş) yetişkin Anadolu Kangal dövüş köpeği.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Şahin",
+    "oyuncu": "Ozan Çelik",
+    "hitaplar": [
+     "Şahin",
+     "abi",
+     "Şahin abi",
+     "kardeş"
+    ],
+    "gorunum": "2014'te 27 yaşında, kısa koyu saçlı, hafif sakallı ve bıyıklı taşra genci; günlük mont/ceket/kazak.",
+    "kaynak": [
+     "https://image.tmdb.org/t/p/original/2L2iLYm4xj4PC2yFjxHfFM9h8sv.jpg",
+     "https://images.mubicdn.net/images/cast_member/513037/cache-684571-1623156337/image-w856.jpg",
+     "https://cdn.sinemalar.com/images/person/742087/poster/ozan-celik-1636125765.jpg"
+    ]
+   },
+   {
+    "ad": "Öğretmen",
+    "oyuncu": "Okan Avcı",
+    "hitaplar": [
+     "öğretmenim",
+     "örtmenim",
+     "hocam",
+     "öğretmen"
+    ],
+    "gorunum": "2014'te 30 yaşında, kısa saçlı, görece temiz yüzlü genç yetişkin erkek öğretmen; şehirli-memur kıyafeti.",
+    "kaynak": [
+     "https://images.mubicdn.net/images/cast_member/497209/cache-559089-1592917852/image-w856.jpg",
+     "https://tr.web.img4.acsta.net/pictures/14/08/20/20/47/041440.jpg"
+    ]
+   },
+   {
+    "ad": "Anne",
+    "oyuncu": "Banu Fotocan",
+    "hitaplar": [
+     "anne",
+     "ana"
+    ],
+    "gorunum": "2014'te 43 yaşında yetişkin kadın; geleneksel Anadolu köy kadını görünümünde, başında eşarp ve yöresel hırka/örtü.",
+    "kaynak": [
+     "https://images.mubicdn.net/images/cast_member/14204/cache-175143-1475036164/image-w856.jpg",
+     "https://image.tmdb.org/t/p/w300/aphGLg4MRTgXpK1dUwa8pavNdTp.jpg"
+    ]
+   },
+   {
+    "ad": "Muhtar",
+    "oyuncu": "Muttalip Müjdeci",
+    "hitaplar": [
+     "muhtar",
+     "muhtarım",
+     "amca"
+    ],
+    "gorunum": "2014'te 42–43 yaşında, bıyıklı/hafif sakallı, koyu/kırlaşmış kısa saçlı orta yaşlı taşra erkeği; ceket/kaban ve kasket.",
+    "kaynak": [
+     "https://image.tmdb.org/t/p/w300/3FkKdXe1yzwALt7mUXHNFWZkUta.jpg",
+     "https://artalesfilm.com.tr/wp-content/uploads/2017/07/Muttalip_Mujdeci.jpg"
+    ]
+   },
+   {
+    "ad": "Ayşe",
+    "oyuncu": "Ezgi Ergin",
+    "hitaplar": [
+     "Ayşe",
+     "prenses"
+    ],
+    "gorunum": "2014'te ~11–12 yaşında kız çocuk; okul önlüğü ve sade köy çocuk giysileri.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Osman",
+    "oyuncu": "Furkan Uyar",
+    "hitaplar": [
+     "Osman",
+     "prens",
+     "muhtarın oğlu"
+    ],
+    "gorunum": "2014'te ~11–12 yaşında erkek çocuk; muhtarın oğlu, okul önlüğü ve sade taşra çocuk kıyafetleri.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Hasan",
+    "oyuncu": "Hasan Özdemir",
+    "hitaplar": [
+     "Hasan"
+    ],
+    "gorunum": "2014'te ~11–12 yaşında erkek çocuk; Osman'ın köydeki arkadaşı.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Baba",
+    "oyuncu": "Hasan Yazılıtaş",
+    "hitaplar": [
+     "baba"
+    ],
+    "gorunum": "Orta yaşlı, bıyıklı taşra erkeği; ceket/kaban ve kasket.",
+    "kaynak": [
+     "https://www.imdb.com/title/tt3894344/"
+    ]
+   },
+   {
+    "ad": "Ömer",
+    "oyuncu": null,
+    "hitaplar": [
+     "Ömer"
+    ],
+    "gorunum": "Köy çocuklarından biri (test klibi transkriptinde adı geçiyor).",
+    "kaynak": [
+     "transkript:sivas_bzOjtoGhtqM_3000"
+    ]
+   }
+  ],
+  "out_of_cast_notes": {}
+ },
+ "sound_events": [
+  {
+   "start": 5.0,
+   "end": 8.0,
+   "yt_start": 905.0,
+   "yt_end": 908.0,
+   "label": "kapı",
+   "overlaps_speech": false,
+   "importance": "dusuk",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 98.0,
+   "end": 101.0,
+   "yt_start": 998.0,
+   "yt_end": 1001.0,
+   "label": "kapı",
+   "overlaps_speech": false,
+   "importance": "dusuk",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 104.0,
+   "end": 121.0,
+   "yt_start": 1004.0,
+   "yt_end": 1021.0,
+   "label": "ayak sesleri",
+   "overlaps_speech": false,
+   "importance": "dusuk",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 115.0,
+   "end": 118.0,
+   "yt_start": 1015.0,
+   "yt_end": 1018.0,
+   "label": "diger:at nal yürüme sesi",
+   "overlaps_speech": false,
+   "importance": "orta",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 128.0,
+   "end": 129.0,
+   "yt_start": 1028.0,
+   "yt_end": 1029.0,
+   "label": "kapı",
+   "overlaps_speech": false,
+   "importance": "yuksek",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 135.0,
+   "end": 137.0,
+   "yt_start": 1035.0,
+   "yt_end": 1037.0,
+   "label": "diger:tabak-çanak sesi",
+   "overlaps_speech": false,
+   "importance": "dusuk",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 138.0,
+   "end": 140.0,
+   "yt_start": 1038.0,
+   "yt_end": 1040.0,
+   "label": "diger:soba alev sesi",
+   "overlaps_speech": true,
+   "importance": "orta",
+   "note": null,
+   "source": "human"
+  },
+  {
+   "start": 155.0,
+   "end": 157.0,
+   "yt_start": 1055.0,
+   "yt_end": 1057.0,
+   "label": "diger:inek möö sesi",
+   "overlaps_speech": true,
+   "importance": "dusuk",
+   "note": null,
+   "source": "human"
+  }
+ ]
+}

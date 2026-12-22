@@ -1,0 +1,72 @@
+[
+  {
+    "klip": "yerdekiler_huqBz7K8REQ_180",
+    "start": 0.0,
+    "end": 5.0,
+    "label": "araba sesi",
+    "konusma_ile_cakisiyor": false,
+    "onem": "dusuk",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "yerdekiler_huqBz7K8REQ_180",
+    "start": 34.0,
+    "end": 48.0,
+    "label": "diger:su sesi",
+    "konusma_ile_cakisiyor": false,
+    "onem": "orta",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "yerdekiler_huqBz7K8REQ_180",
+    "start": 70.0,
+    "end": 90.0,
+    "label": "araba sesi",
+    "konusma_ile_cakisiyor": true,
+    "onem": "dusuk",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "yerdekiler_huqBz7K8REQ_180",
+    "start": 85.0,
+    "end": 95.0,
+    "label": "diger:çöp karıştırma sesi",
+    "konusma_ile_cakisiyor": true,
+    "onem": "dusuk",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "yerdekiler_huqBz7K8REQ_180",
+    "start": 95.0,
+    "end": 105.0,
+    "label": "diger:kavga sesleri",
+    "konusma_ile_cakisiyor": false,
+    "onem": "yuksek",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "yerdekiler_huqBz7K8REQ_180",
+    "start": 105.0,
+    "end": 110.0,
+    "label": "ayak sesleri",
+    "konusma_ile_cakisiyor": false,
+    "onem": "orta",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "yerdekiler_huqBz7K8REQ_180",
+    "start": 118.0,
+    "end": 125.0,
+    "label": "bağırma",
+    "konusma_ile_cakisiyor": false,
+    "onem": "yuksek",
+    "not": "Baba'nın çırpınırken çıkardığı sesler",
+    "source": "silver_vlm"
+  }
+]

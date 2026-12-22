@@ -1,0 +1,52 @@
+[
+  {
+    "klip": "sivas_bzOjtoGhtqM_3000",
+    "start": 0.0,
+    "end": 12.0,
+    "label": "rüzgâr",
+    "konusma_ile_cakisiyor": false,
+    "onem": "dusuk",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_3000",
+    "start": 32.0,
+    "end": 37.5,
+    "label": "bağırma",
+    "konusma_ile_cakisiyor": true,
+    "onem": "orta",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_3000",
+    "start": 57.0,
+    "end": 95.0,
+    "label": "ayak sesleri",
+    "konusma_ile_cakisiyor": true,
+    "onem": "orta",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_3000",
+    "start": 104.4,
+    "end": 146.5,
+    "label": "köpek havlıyor",
+    "konusma_ile_cakisiyor": true,
+    "onem": "yuksek",
+    "not": "Köpek kavgası sesleri",
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "sivas_bzOjtoGhtqM_3000",
+    "start": 146.5,
+    "end": 153.0,
+    "label": "ayak sesleri",
+    "konusma_ile_cakisiyor": false,
+    "onem": "orta",
+    "not": "Çocukların koşma sesleri",
+    "source": "silver_vlm"
+  }
+]

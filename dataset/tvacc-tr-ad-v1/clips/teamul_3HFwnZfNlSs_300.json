@@ -1,0 +1,1267 @@
+{
+ "clip_id": "teamul_3HFwnZfNlSs_300",
+ "youtube_id": "3HFwnZfNlSs",
+ "youtube_url": "https://www.youtube.com/watch?v=3HFwnZfNlSs",
+ "start_s": 300,
+ "duration_s": 180.0,
+ "production": {
+  "id": "teamul",
+  "title": "Teamül (Tradition)",
+  "year": 2023
+ },
+ "split": "test",
+ "guideline_version": "v1.0",
+ "time_note": "start/end = klip içi saniye; yt_start/yt_end = YouTube video saati (start_s + klip içi).",
+ "transcript": [
+  {
+   "segment_id": 0,
+   "start": 8.4,
+   "end": 9.2,
+   "yt_start": 308.4,
+   "yt_end": 309.2,
+   "whisper_text": "Eskişi geldi, eskişi!",
+   "gold_text": "Eskici geldi, eskici!",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": null,
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 1,
+   "start": 9.6,
+   "end": 19.5,
+   "yt_start": 309.6,
+   "yt_end": 319.5,
+   "whisper_text": "Onur alıyor, emin oluyor!",
+   "gold_text": "Hurdalar alıyorum, eskiler alıyorum!",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": null,
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 2,
+   "start": 19.6,
+   "end": 21.2,
+   "yt_start": 319.6,
+   "yt_end": 321.2,
+   "whisper_text": "Emin oluyor, eski alıyor, onur alıyor!",
+   "gold_text": "Eskiler alıyorum, hurdalar alıyorum!",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": null,
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 3,
+   "start": 47.3,
+   "end": 48.2,
+   "yt_start": 347.3,
+   "yt_end": 348.2,
+   "whisper_text": "Doğru taşı gel!",
+   "gold_text": "Hurdacı geldi hurdacı!",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": null,
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 4,
+   "start": 48.3,
+   "end": 48.7,
+   "yt_start": 348.3,
+   "yt_end": 348.7,
+   "whisper_text": "Doğru taşı!",
+   "gold_text": "Hurdacı!",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": null,
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 5,
+   "start": 85.8,
+   "end": 88.1,
+   "yt_start": 385.8,
+   "yt_end": 388.1,
+   "whisper_text": "Abi abi bisikleti alıyor musun?",
+   "gold_text": "Abi, abi bisikleti alıyor musun?",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 6,
+   "start": 89.0,
+   "end": 89.8,
+   "yt_start": 389.0,
+   "yt_end": 389.8,
+   "whisper_text": "Ağrı sarılı alıyorum.",
+   "gold_text": "Ağır hasarlı alıyorum.",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 7,
+   "start": 90.2,
+   "end": 90.3,
+   "yt_start": 390.2,
+   "yt_end": 390.3,
+   "whisper_text": "Ne?",
+   "gold_text": "Ne?",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 8,
+   "start": 91.8,
+   "end": 92.3,
+   "yt_start": 391.8,
+   "yt_end": 392.3,
+   "whisper_text": "Adın ne senin?",
+   "gold_text": "Adın ne senin?",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 9,
+   "start": 92.5,
+   "end": 92.9,
+   "yt_start": 392.5,
+   "yt_end": 392.9,
+   "whisper_text": "Bekir abi.",
+   "gold_text": "Bekir.",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 10,
+   "start": 94.0,
+   "end": 94.9,
+   "yt_start": 394.0,
+   "yt_end": 394.9,
+   "whisper_text": "Sigara mı alacaksın parayla?",
+   "gold_text": "Sigara mı alacan parayla?",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 11,
+   "start": 95.1,
+   "end": 97.6,
+   "yt_start": 395.1,
+   "yt_end": 397.6,
+   "whisper_text": "Yok ya merdivenden düştüm bisiklet yamuldu da.",
+   "gold_text": "Yok ya merdivenden düştüm bisiklet yamuldu da.",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 12,
+   "start": 99.5,
+   "end": 101.6,
+   "yt_start": 399.5,
+   "yt_end": 401.6,
+   "whisper_text": "Bak gelsin alacaksan getireyim annem görmesin.",
+   "gold_text": "Bak kesin alacaksan getireyim annem görmesin.",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 13,
+   "start": 102.3,
+   "end": 102.6,
+   "yt_start": 402.3,
+   "yt_end": 402.6,
+   "whisper_text": "Niye?",
+   "gold_text": "Niye?",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 14,
+   "start": 103.4,
+   "end": 104.2,
+   "yt_start": 403.4,
+   "yt_end": 404.2,
+   "whisper_text": "Alacağım mı almayacağım mı?",
+   "gold_text": "Alacan mı almayacan mı?",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 15,
+   "start": 105.9,
+   "end": 106.6,
+   "yt_start": 405.9,
+   "yt_end": 406.6,
+   "whisper_text": "İyi getir alacağız artık.",
+   "gold_text": "İyi getir alacağız artık.",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 16,
+   "start": 139.2,
+   "end": 139.4,
+   "yt_start": 439.2,
+   "yt_end": 439.4,
+   "whisper_text": "Para.",
+   "gold_text": "Para?",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 17,
+   "start": 140.6,
+   "end": 141.2,
+   "yt_start": 440.6,
+   "yt_end": 441.2,
+   "whisper_text": "Ne parası lan?",
+   "gold_text": "Ne parası lan?",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 18,
+   "start": 142.2,
+   "end": 144.3,
+   "yt_start": 442.2,
+   "yt_end": 444.3,
+   "whisper_text": "Seni dertten kurtarmıştım senin mi bana para vermen lazım?",
+   "gold_text": "Seni dertten kurtarmışım senin bana para vermen lazım.",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 19,
+   "start": 148.3,
+   "end": 148.8,
+   "yt_start": 448.3,
+   "yt_end": 448.8,
+   "whisper_text": "Şaka şaka.",
+   "gold_text": "Şaka şaka.",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 20,
+   "start": 152.7,
+   "end": 154.0,
+   "yt_start": 452.7,
+   "yt_end": 454.0,
+   "whisper_text": "Annemi hırsız çaldın diyeceğim.",
+   "gold_text": "Anneme hırsız çaldı diyeceğim.",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 21,
+   "start": 154.8,
+   "end": 155.3,
+   "yt_start": 454.8,
+   "yt_end": 455.3,
+   "whisper_text": "Olmadı bu.",
+   "gold_text": "Olmadı bu.",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 22,
+   "start": 155.6,
+   "end": 156.1,
+   "yt_start": 455.6,
+   "yt_end": 456.1,
+   "whisper_text": "Bozuşursun.",
+   "gold_text": "Bozuşuruz.",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 23,
+   "start": 156.8,
+   "end": 157.8,
+   "yt_start": 456.8,
+   "yt_end": 457.8,
+   "whisper_text": "Doğruyu söyleyeceğim tamam mı?",
+   "gold_text": "Doğruyu söyleyeceksin tamam mı?",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 24,
+   "start": 161.9,
+   "end": 163.5,
+   "yt_start": 461.9,
+   "yt_end": 463.5,
+   "whisper_text": "Buralarda kuyruğu kesik bir kedi gördün mü?",
+   "gold_text": "Buralarda kuyruğu kesik bir kedi gördün mü?",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 25,
+   "start": 164.0,
+   "end": 164.7,
+   "yt_start": 464.0,
+   "yt_end": 464.7,
+   "whisper_text": "Yok görmedim.",
+   "gold_text": "Yok görmedim.",
+   "hallucination": false,
+   "speaker": "Bekir",
+   "addressee": "Eskici Salim",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 26,
+   "start": 166.2,
+   "end": 167.0,
+   "yt_start": 466.2,
+   "yt_end": 467.0,
+   "whisper_text": "Doğruyu söyleyeceğim tamam mı?",
+   "gold_text": "Doğruyu söyleyeceksin tamam mı?",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 27,
+   "start": 173.1,
+   "end": 173.6,
+   "yt_start": 473.1,
+   "yt_end": 473.6,
+   "whisper_text": "Bekir!",
+   "gold_text": "Bekir!",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  },
+  {
+   "segment_id": 28,
+   "start": 176.6,
+   "end": 179.9,
+   "yt_start": 476.6,
+   "yt_end": 479.9,
+   "whisper_text": "Annene bisikletin çalınmadığını, eskiciye sattığını söylenen",
+   "gold_text": "Annene bisikletin çalınmadığını, eskiciye sattığını söyleyeceksin!",
+   "hallucination": false,
+   "speaker": "Eskici Salim",
+   "addressee": "Bekir",
+   "visible": "evet",
+   "note": null,
+   "source": "silver_vlm",
+   "speaker_source": "silver_vlm"
+  }
+ ],
+ "ad_refs": [
+  {
+   "gap_id": 0,
+   "start": 0.0,
+   "end": 4.192,
+   "yt_start": 300.0,
+   "yt_end": 304.192,
+   "duration": 4.192,
+   "max_syllables": 22,
+   "text": "Eskici Salim karanlıkta el arabasını sürüyor.",
+   "is_empty": false,
+   "syllables": 18,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 1,
+   "start": 4.192,
+   "end": 8.384,
+   "yt_start": 304.192,
+   "yt_end": 308.384,
+   "duration": 4.192,
+   "max_syllables": 22,
+   "text": "Arnavut kaldırımlı sokakta ilerliyor.",
+   "is_empty": false,
+   "syllables": 14,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 2,
+   "start": 21.985,
+   "end": 26.24,
+   "yt_start": 321.985,
+   "yt_end": 326.24,
+   "duration": 4.255,
+   "max_syllables": 22,
+   "text": "Güneş doğarken sokakta yürümeye devam ediyor.",
+   "is_empty": false,
+   "syllables": 17,
+   "visible_characters": [
+    "Eskici Salim",
+    "KadroDisi_1"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 3,
+   "start": 26.24,
+   "end": 30.28,
+   "yt_start": 326.24,
+   "yt_end": 330.28,
+   "duration": 4.04,
+   "max_syllables": 21,
+   "text": "Güneş ışınları arkasından vuruyor.",
+   "is_empty": false,
+   "syllables": 13,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 4,
+   "start": 30.28,
+   "end": 37.76,
+   "yt_start": 330.28,
+   "yt_end": 337.76,
+   "duration": 7.48,
+   "max_syllables": 30,
+   "text": "Tepelerin ardından gün ağarıyor. Salim arabasını itiyor.",
+   "is_empty": false,
+   "syllables": 22,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 5,
+   "start": 37.76,
+   "end": 45.24,
+   "yt_start": 337.76,
+   "yt_end": 345.24,
+   "duration": 7.48,
+   "max_syllables": 30,
+   "text": "Silüeti tepelerin önünde beliriyor.",
+   "is_empty": false,
+   "syllables": 15,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 6,
+   "start": 45.24,
+   "end": 47.313,
+   "yt_start": 345.24,
+   "yt_end": 347.313,
+   "duration": 2.073,
+   "max_syllables": 10,
+   "text": "Gündüz vakti sokakta.",
+   "is_empty": false,
+   "syllables": 7,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 7,
+   "start": 49.795,
+   "end": 51.972,
+   "yt_start": 349.795,
+   "yt_end": 351.972,
+   "duration": 2.177,
+   "max_syllables": 11,
+   "text": "Arabasını sürüyor.",
+   "is_empty": false,
+   "syllables": 8,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 8,
+   "start": 53.322,
+   "end": 58.541,
+   "yt_start": 353.322,
+   "yt_end": 358.541,
+   "duration": 5.219,
+   "max_syllables": 27,
+   "text": "Eski bir evin önünde duruyor.",
+   "is_empty": false,
+   "syllables": 11,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 9,
+   "start": 58.541,
+   "end": 63.76,
+   "yt_start": 358.541,
+   "yt_end": 363.76,
+   "duration": 5.219,
+   "max_syllables": 27,
+   "text": "Arabayı bırakıp eve doğru yürüyor.",
+   "is_empty": false,
+   "syllables": 14,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 10,
+   "start": 63.76,
+   "end": 67.48,
+   "yt_start": 363.76,
+   "yt_end": 367.48,
+   "duration": 3.72,
+   "max_syllables": 19,
+   "text": "Çöp tenekesinin arkasına bakıyor.",
+   "is_empty": false,
+   "syllables": 13,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 11,
+   "start": 67.48,
+   "end": 75.42,
+   "yt_start": 367.48,
+   "yt_end": 375.42,
+   "duration": 7.94,
+   "max_syllables": 30,
+   "text": "Kedi kaçıyor, adam yerden kutuyu alıp arabasına doğru gidiyor.",
+   "is_empty": false,
+   "syllables": 24,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "Kedi uzaklaşıyor  Adam mavi kutuyu alıp arabasına gidiyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 12,
+   "start": 75.42,
+   "end": 83.36,
+   "yt_start": 375.42,
+   "yt_end": 383.36,
+   "duration": 7.94,
+   "max_syllables": 30,
+   "text": "Kutuyu arabasına koyarken yaşlı bir kadın geçiyor.",
+   "is_empty": false,
+   "syllables": 19,
+   "visible_characters": [
+    "Eskici Salim",
+    "KadroDisi_2"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 13,
+   "start": 83.36,
+   "end": 85.705,
+   "yt_start": 383.36,
+   "yt_end": 385.705,
+   "duration": 2.345,
+   "max_syllables": 12,
+   "text": "Bekir ona doğru koşuyor.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Bekir"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 14,
+   "start": 97.653,
+   "end": 99.525,
+   "yt_start": 397.653,
+   "yt_end": 399.525,
+   "duration": 1.872,
+   "max_syllables": 9,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 15,
+   "start": 104.251,
+   "end": 105.854,
+   "yt_start": 404.251,
+   "yt_end": 405.854,
+   "duration": 1.603,
+   "max_syllables": 8,
+   "text": "Adam, çocuğa bakıyor.",
+   "is_empty": false,
+   "syllables": 8,
+   "visible_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "(boş)",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 16,
+   "start": 106.732,
+   "end": 110.56,
+   "yt_start": 406.732,
+   "yt_end": 410.56,
+   "duration": 3.828,
+   "max_syllables": 20,
+   "text": "Salim arkasını dönüp el arabasına doğru yürür.",
+   "is_empty": false,
+   "syllables": 18,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 17,
+   "start": 110.56,
+   "end": 115.96,
+   "yt_start": 410.56,
+   "yt_end": 415.96,
+   "duration": 5.4,
+   "max_syllables": 28,
+   "text": "Salim el arabasını iter.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Eskici Salim"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 18,
+   "start": 115.96,
+   "end": 119.68,
+   "yt_start": 415.96,
+   "yt_end": 419.68,
+   "duration": 3.72,
+   "max_syllables": 19,
+   "text": "Bekir bisikletiyle yürür.",
+   "is_empty": false,
+   "syllables": 9,
+   "visible_characters": [
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Bekir"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 19,
+   "start": 119.68,
+   "end": 124.04,
+   "yt_start": 419.68,
+   "yt_end": 424.04,
+   "duration": 4.36,
+   "max_syllables": 23,
+   "text": "Bekir bisikleti Salim'e getirir.",
+   "is_empty": false,
+   "syllables": 12,
+   "visible_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 20,
+   "start": 124.04,
+   "end": 131.594,
+   "yt_start": 424.04,
+   "yt_end": 431.594,
+   "duration": 7.554,
+   "max_syllables": 30,
+   "text": "Salim bisikleti kaldırıp el arabasına yükler.",
+   "is_empty": false,
+   "syllables": 17,
+   "visible_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 21,
+   "start": 131.594,
+   "end": 139.148,
+   "yt_start": 431.594,
+   "yt_end": 439.148,
+   "duration": 7.554,
+   "max_syllables": 30,
+   "text": "Salim bisikleti arabaya yerleştirir.",
+   "is_empty": false,
+   "syllables": 14,
+   "visible_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Eskici Salim"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 22,
+   "start": 144.303,
+   "end": 148.244,
+   "yt_start": 444.303,
+   "yt_end": 448.244,
+   "duration": 3.941,
+   "max_syllables": 20,
+   "text": "Bekir başını eğer.",
+   "is_empty": false,
+   "syllables": 7,
+   "visible_characters": [
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Bekir"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 23,
+   "start": 149.02,
+   "end": 151.315,
+   "yt_start": 449.02,
+   "yt_end": 451.315,
+   "duration": 2.295,
+   "max_syllables": 11,
+   "text": "(boş)",
+   "is_empty": true,
+   "syllables": 0,
+   "visible_characters": [
+    "Bekir"
+   ],
+   "focus_characters": [],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 24,
+   "start": 157.829,
+   "end": 161.886,
+   "yt_start": 457.829,
+   "yt_end": 461.886,
+   "duration": 4.057,
+   "max_syllables": 21,
+   "text": "Çocuk ve adam konuşuyorlar.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "note": null,
+   "source": "human",
+   "characters_source": "silver_vlm",
+   "second_reference": {
+    "text": "Adamla çocuk konuşuyor Çocuk başını öne eğiyor.",
+    "source": "human"
+   }
+  },
+  {
+   "gap_id": 25,
+   "start": 167.06,
+   "end": 173.05,
+   "yt_start": 467.06,
+   "yt_end": 473.05,
+   "duration": 5.99,
+   "max_syllables": 30,
+   "text": "Bekir uzaklaşırken Salim megafonunu alır.",
+   "is_empty": false,
+   "syllables": 16,
+   "visible_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Eskici Salim",
+    "Bekir"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  },
+  {
+   "gap_id": 26,
+   "start": 173.827,
+   "end": 176.51,
+   "yt_start": 473.827,
+   "yt_end": 476.51,
+   "duration": 2.683,
+   "max_syllables": 13,
+   "text": "Bekir durup arkasına bakar.",
+   "is_empty": false,
+   "syllables": 10,
+   "visible_characters": [
+    "Bekir"
+   ],
+   "focus_characters": [
+    "Bekir"
+   ],
+   "note": null,
+   "source": "silver_vlm",
+   "characters_source": "silver_vlm"
+  }
+ ],
+ "characters": {
+  "cast": [
+   {
+    "ad": "Eskici Salim",
+    "oyuncu": "Bekir Behrem",
+    "hitaplar": [
+     "Salim",
+     "eskici",
+     "abi"
+    ],
+    "gorunum": "30'lu yaşların başında, esmer/kumral erkek; günlük tozlu sokak kıyafetli seyyar eskici.",
+    "kaynak": [
+     "https://tr.web.img3.acsta.net/c_310_420/pictures/19/04/29/09/32/5038792.jpg",
+     "https://www.cucitalent.com/Uploads/References/thumb/md_S%C4%B1cak-Tonlarda-Karizmatik-Portre.webp"
+    ]
+   },
+   {
+    "ad": "Bekir",
+    "oyuncu": "Muhammed Mayda",
+    "hitaplar": [
+     "Bekir"
+    ],
+    "gorunum": "Mahalledeki erkek çocuk.",
+    "kaynak": [
+     "https://www.youtube.com/watch?v=3HFwnZfNlSs"
+    ]
+   },
+   {
+    "ad": "Terzi Adem",
+    "oyuncu": "Hilmi Demirer",
+    "hitaplar": [
+     "Adem",
+     "terzi",
+     "usta"
+    ],
+    "gorunum": "Orta-ileri yaş kuşağında kıdemli erkek; terzi önlüklü sakin mahalle esnafı.",
+    "kaynak": [
+     "https://image.tmdb.org/t/p/w300/rTEt7HZqAg5m6RHV9RtQDgUUiP5.jpg"
+    ]
+   },
+   {
+    "ad": "İmam",
+    "oyuncu": "Hilmi Özçelik",
+    "hitaplar": [
+     "imam",
+     "hocam"
+    ],
+    "gorunum": "50'li yaşların ortasında, kısa saçlı, karakteristik yüz hatlı erkek; mahalle imamı.",
+    "kaynak": [
+     "https://image.tmdb.org/t/p/original/u9K4Qn07oxoScuYqObJNweFf3Hm.jpg",
+     "https://biyo-prod.s3.eu-central-1.amazonaws.com/biography/photo/profile/f225d8292a6d53f5eb9cb4ce9a049c3b.webp",
+     "https://iatv.tmgrup.com.tr/2025/02/03/295x295/1738586454255.jpg"
+    ]
+   },
+   {
+    "ad": "Kadın",
+    "oyuncu": "Şükran Aktı",
+    "hitaplar": [],
+    "gorunum": "30'lu yaşların başında kadın oyuncu.",
+    "kaynak": [
+     "https://tr.web.img4.acsta.net/c_310_420/pictures/17/11/30/15/18/5023224.jpg",
+     "https://images.rudaw.net/s3/rudaw.net/ContentFiles/417894Image1.jpg",
+     "https://cdn.sinemalar.com/images/person/687004/poster/sukran-akti-1507200099.jpg"
+    ]
+   },
+   {
+    "ad": "Kahveci",
+    "oyuncu": "Ferhat Ardal",
+    "hitaplar": [
+     "kahveci"
+    ],
+    "gorunum": "Genç-orta yaş erkek, mahalle kahvecisi.",
+    "kaynak": [
+     "https://b6s54eznn8xq.merlincdn.net/Uploads/People/fa0d2f2421fc40b8be44adba9e8c8ed7.jpg"
+    ]
+   },
+   {
+    "ad": "Berber",
+    "oyuncu": "Sinan Gülen",
+    "hitaplar": [
+     "berber"
+    ],
+    "gorunum": "Mahalle berberi.",
+    "kaynak": [
+     "https://www.youtube.com/watch?v=3HFwnZfNlSs"
+    ]
+   },
+   {
+    "ad": "Muhtar",
+    "oyuncu": "Süleyman Mantar",
+    "hitaplar": [
+     "muhtar"
+    ],
+    "gorunum": "Orta yaş üstü mahalle muhtarı.",
+    "kaynak": [
+     "https://www.youtube.com/watch?v=3HFwnZfNlSs"
+    ]
+   },
+   {
+    "ad": "Zabıta 1",
+    "oyuncu": "Burak Erbenzer",
+    "hitaplar": [
+     "zabıta"
+    ],
+    "gorunum": "20'li yaşların ortasında genç yetişkin erkek; zabıta memuru.",
+    "kaynak": [
+     "https://b6s54eznn8xq.merlincdn.net/Uploads/People/0955875651d145dda1fb174e569640d1.jpg",
+     "https://cdn.bubilet.com.tr/cdn-cgi/image/width=384,quality=80,format=auto/files/Sanatci/burak-erbenzer-20229.jpeg"
+    ]
+   },
+   {
+    "ad": "Zabıta 2",
+    "oyuncu": "İzzet Özcan",
+    "hitaplar": [
+     "zabıta"
+    ],
+    "gorunum": "Yetişkin erkek; zabıta memuru.",
+    "kaynak": [
+     "https://www.youtube.com/watch?v=3HFwnZfNlSs"
+    ]
+   }
+  ],
+  "out_of_cast_notes": {
+   "KadroDisi_1": "Sokakta yürüyen kadın",
+   "KadroDisi_2": "Başörtülü yaşlı kadın"
+  }
+ },
+ "sound_events": [
+  {
+   "start": 0.0,
+   "end": 7.0,
+   "yt_start": 300.0,
+   "yt_end": 307.0,
+   "label": "diger:el arabası sesi",
+   "overlaps_speech": false,
+   "importance": "orta",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 8.4,
+   "end": 21.2,
+   "yt_start": 308.4,
+   "yt_end": 321.2,
+   "label": "bağırma",
+   "overlaps_speech": true,
+   "importance": "yuksek",
+   "note": "Megafonla bağırma",
+   "source": "silver_vlm"
+  },
+  {
+   "start": 46.0,
+   "end": 52.0,
+   "yt_start": 346.0,
+   "yt_end": 352.0,
+   "label": "bağırma",
+   "overlaps_speech": true,
+   "importance": "yuksek",
+   "note": "Megafonla bağırma",
+   "source": "silver_vlm"
+  },
+  {
+   "start": 63.0,
+   "end": 67.0,
+   "yt_start": 363.0,
+   "yt_end": 367.0,
+   "label": "diger:kedi miyavlaması",
+   "overlaps_speech": false,
+   "importance": "orta",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 123.0,
+   "end": 136.0,
+   "yt_start": 423.0,
+   "yt_end": 436.0,
+   "label": "diger:metal sesi",
+   "overlaps_speech": false,
+   "importance": "orta",
+   "note": null,
+   "source": "silver_vlm"
+  },
+  {
+   "start": 172.0,
+   "end": 179.8,
+   "yt_start": 472.0,
+   "yt_end": 479.8,
+   "label": "bağırma",
+   "overlaps_speech": true,
+   "importance": "yuksek",
+   "note": null,
+   "source": "silver_vlm"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "production": {
+  "id": "teamul",
+  "title": "Teamül (Tradition)",
+  "year": 2023
+ },
+ "characters": [
+  {
+   "ad": "Eskici Salim",
+   "oyuncu": "Bekir Behrem",
+   "hitaplar": [
+    "Salim",
+    "eskici",
+    "abi"
+   ],
+   "gorunum": "30'lu yaşların başında, esmer/kumral erkek; günlük tozlu sokak kıyafetli seyyar eskici.",
+   "kaynak": [
+    "https://tr.web.img3.acsta.net/c_310_420/pictures/19/04/29/09/32/5038792.jpg",
+    "https://www.cucitalent.com/Uploads/References/thumb/md_S%C4%B1cak-Tonlarda-Karizmatik-Portre.webp"
+   ]
+  },
+  {
+   "ad": "Bekir",
+   "oyuncu": "Muhammed Mayda",
+   "hitaplar": [
+    "Bekir"
+   ],
+   "gorunum": "Mahalledeki erkek çocuk.",
+   "kaynak": [
+    "https://www.youtube.com/watch?v=3HFwnZfNlSs"
+   ]
+  },
+  {
+   "ad": "Terzi Adem",
+   "oyuncu": "Hilmi Demirer",
+   "hitaplar": [
+    "Adem",
+    "terzi",
+    "usta"
+   ],
+   "gorunum": "Orta-ileri yaş kuşağında kıdemli erkek; terzi önlüklü sakin mahalle esnafı.",
+   "kaynak": [
+    "https://image.tmdb.org/t/p/w300/rTEt7HZqAg5m6RHV9RtQDgUUiP5.jpg"
+   ]
+  },
+  {
+   "ad": "İmam",
+   "oyuncu": "Hilmi Özçelik",
+   "hitaplar": [
+    "imam",
+    "hocam"
+   ],
+   "gorunum": "50'li yaşların ortasında, kısa saçlı, karakteristik yüz hatlı erkek; mahalle imamı.",
+   "kaynak": [
+    "https://image.tmdb.org/t/p/original/u9K4Qn07oxoScuYqObJNweFf3Hm.jpg",
+    "https://biyo-prod.s3.eu-central-1.amazonaws.com/biography/photo/profile/f225d8292a6d53f5eb9cb4ce9a049c3b.webp",
+    "https://iatv.tmgrup.com.tr/2025/02/03/295x295/1738586454255.jpg"
+   ]
+  },
+  {
+   "ad": "Kadın",
+   "oyuncu": "Şükran Aktı",
+   "hitaplar": [],
+   "gorunum": "30'lu yaşların başında kadın oyuncu.",
+   "kaynak": [
+    "https://tr.web.img4.acsta.net/c_310_420/pictures/17/11/30/15/18/5023224.jpg",
+    "https://images.rudaw.net/s3/rudaw.net/ContentFiles/417894Image1.jpg",
+    "https://cdn.sinemalar.com/images/person/687004/poster/sukran-akti-1507200099.jpg"
+   ]
+  },
+  {
+   "ad": "Kahveci",
+   "oyuncu": "Ferhat Ardal",
+   "hitaplar": [
+    "kahveci"
+   ],
+   "gorunum": "Genç-orta yaş erkek, mahalle kahvecisi.",
+   "kaynak": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/People/fa0d2f2421fc40b8be44adba9e8c8ed7.jpg"
+   ]
+  },
+  {
+   "ad": "Berber",
+   "oyuncu": "Sinan Gülen",
+   "hitaplar": [
+    "berber"
+   ],
+   "gorunum": "Mahalle berberi.",
+   "kaynak": [
+    "https://www.youtube.com/watch?v=3HFwnZfNlSs"
+   ]
+  },
+  {
+   "ad": "Muhtar",
+   "oyuncu": "Süleyman Mantar",
+   "hitaplar": [
+    "muhtar"
+   ],
+   "gorunum": "Orta yaş üstü mahalle muhtarı.",
+   "kaynak": [
+    "https://www.youtube.com/watch?v=3HFwnZfNlSs"
+   ]
+  },
+  {
+   "ad": "Zabıta 1",
+   "oyuncu": "Burak Erbenzer",
+   "hitaplar": [
+    "zabıta"
+   ],
+   "gorunum": "20'li yaşların ortasında genç yetişkin erkek; zabıta memuru.",
+   "kaynak": [
+    "https://b6s54eznn8xq.merlincdn.net/Uploads/People/0955875651d145dda1fb174e569640d1.jpg",
+    "https://cdn.bubilet.com.tr/cdn-cgi/image/width=384,quality=80,format=auto/files/Sanatci/burak-erbenzer-20229.jpeg"
+   ]
+  },
+  {
+   "ad": "Zabıta 2",
+   "oyuncu": "İzzet Özcan",
+   "hitaplar": [
+    "zabıta"
+   ],
+   "gorunum": "Yetişkin erkek; zabıta memuru.",
+   "kaynak": [
+    "https://www.youtube.com/watch?v=3HFwnZfNlSs"
+   ]
+  }
+ ]
+}

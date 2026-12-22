@@ -1,0 +1,508 @@
+{
+  "klip": "yerdekiler_huqBz7K8REQ_180",
+  "kilavuz_surumu": "v1.0",
+  "kadro_disi_notlari": {
+    "KadroDisi_1": "Sokakta yürüyen adam",
+    "KadroDisi_2": "Simit tezgahına bakan kız çocuğu",
+    "KadroDisi_3": "Kavga eden adamlardan bıçaklanan",
+    "KadroDisi_4": "Kavga eden adamlardan bıçaklayan",
+    "KadroDisi_5": "Polis memuru"
+  },
+  "silver_model": "gemini-3.1-pro-preview",
+  "konusmacilar": [
+    {
+      "segment_id": 0,
+      "start": 21.3,
+      "end": 25.4,
+      "konusmaci": "Oğlu",
+      "muhatap": "Baba",
+      "gorunuyor": "evet",
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 1,
+      "start": 89.0,
+      "end": 90.1,
+      "konusmaci": "Baba",
+      "muhatap": "Oğlu",
+      "gorunuyor": "evet",
+      "not": "İşitme engelli babanın çıkardığı ses",
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 2,
+      "start": 90.5,
+      "end": 90.7,
+      "konusmaci": "Belirsiz",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": "whisper_halusinasyonu",
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 3,
+      "start": 95.8,
+      "end": 97.1,
+      "konusmaci": "Belirsiz",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": "whisper_halusinasyonu",
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 4,
+      "start": 131.3,
+      "end": 132.5,
+      "konusmaci": "Belirsiz",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": "whisper_halusinasyonu",
+      "source": "silver_vlm"
+    },
+    {
+      "segment_id": 5,
+      "start": 165.1,
+      "end": 170.7,
+      "konusmaci": "Belirsiz",
+      "muhatap": null,
+      "gorunuyor": "hayir",
+      "not": "whisper_halusinasyonu",
+      "source": "silver_vlm"
+    }
+  ],
+  "bosluklar": [
+    {
+      "gap_id": 0,
+      "start": 0.0,
+      "end": 7.0,
+      "gorunen_karakterler": [
+        "Baba",
+        "KadroDisi_1"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 1,
+      "start": 7.0,
+      "end": 14.165,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 2,
+      "start": 14.165,
+      "end": 21.33,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 3,
+      "start": 25.748,
+      "end": 29.2,
+      "gorunen_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 4,
+      "start": 29.2,
+      "end": 34.32,
+      "gorunen_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 5,
+      "start": 34.32,
+      "end": 42.1,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 6,
+      "start": 42.1,
+      "end": 49.88,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 7,
+      "start": 49.88,
+      "end": 52.96,
+      "gorunen_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 8,
+      "start": 52.96,
+      "end": 56.44,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 9,
+      "start": 56.44,
+      "end": 62.502,
+      "gorunen_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 10,
+      "start": 63.565,
+      "end": 70.64,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 11,
+      "start": 70.64,
+      "end": 73.977,
+      "gorunen_karakterler": [
+        "KadroDisi_2",
+        "Oğlu"
+      ],
+      "odak_karakterler": [
+        "KadroDisi_2"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 12,
+      "start": 74.028,
+      "end": 76.56,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 13,
+      "start": 76.56,
+      "end": 79.56,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 14,
+      "start": 79.56,
+      "end": 82.32,
+      "gorunen_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 15,
+      "start": 82.32,
+      "end": 84.963,
+      "gorunen_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 16,
+      "start": 86.026,
+      "end": 88.777,
+      "gorunen_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "Oğlu"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 17,
+      "start": 91.004,
+      "end": 95.847,
+      "gorunen_karakterler": [
+        "Baba",
+        "KadroDisi_3",
+        "KadroDisi_4"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "KadroDisi_3",
+        "KadroDisi_4"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 18,
+      "start": 97.056,
+      "end": 104.858,
+      "gorunen_karakterler": [
+        "Baba",
+        "KadroDisi_3",
+        "KadroDisi_4"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "KadroDisi_3",
+        "KadroDisi_4"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 19,
+      "start": 105.702,
+      "end": 109.56,
+      "gorunen_karakterler": [
+        "Baba",
+        "KadroDisi_4"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "KadroDisi_4"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 20,
+      "start": 109.56,
+      "end": 113.78,
+      "gorunen_karakterler": [
+        "Baba",
+        "KadroDisi_3"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "KadroDisi_3"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 21,
+      "start": 113.78,
+      "end": 118.0,
+      "gorunen_karakterler": [
+        "Baba",
+        "KadroDisi_3",
+        "KadroDisi_5"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "KadroDisi_5"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 22,
+      "start": 118.0,
+      "end": 122.0,
+      "gorunen_karakterler": [
+        "Baba",
+        "KadroDisi_3",
+        "KadroDisi_5"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "KadroDisi_5"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 23,
+      "start": 122.0,
+      "end": 126.653,
+      "gorunen_karakterler": [
+        "Baba",
+        "KadroDisi_5"
+      ],
+      "odak_karakterler": [
+        "Baba",
+        "KadroDisi_5"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 24,
+      "start": 126.653,
+      "end": 131.305,
+      "gorunen_karakterler": [
+        "Baba"
+      ],
+      "odak_karakterler": [
+        "Baba"
+      ],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 25,
+      "start": 132.466,
+      "end": 136.753,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 26,
+      "start": 136.753,
+      "end": 141.04,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 27,
+      "start": 141.04,
+      "end": 144.08,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 28,
+      "start": 144.08,
+      "end": 146.84,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 29,
+      "start": 146.84,
+      "end": 150.84,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 30,
+      "start": 150.84,
+      "end": 155.18,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 31,
+      "start": 155.18,
+      "end": 159.52,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 32,
+      "start": 159.52,
+      "end": 165.102,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    },
+    {
+      "gap_id": 33,
+      "start": 171.312,
+      "end": 173.438,
+      "gorunen_karakterler": [],
+      "odak_karakterler": [],
+      "not": null,
+      "source": "silver_vlm"
+    }
+  ]
+}

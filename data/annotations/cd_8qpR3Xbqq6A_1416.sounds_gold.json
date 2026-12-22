@@ -1,0 +1,42 @@
+[
+  {
+    "klip": "cd_8qpR3Xbqq6A_1416",
+    "start": 0.0,
+    "end": 1.0,
+    "label": "ayak sesleri",
+    "konusma_ile_cakisiyor": true,
+    "onem": "dusuk",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "cd_8qpR3Xbqq6A_1416",
+    "start": 10.0,
+    "end": 11.5,
+    "label": "kapı",
+    "konusma_ile_cakisiyor": true,
+    "onem": "orta",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "cd_8qpR3Xbqq6A_1416",
+    "start": 70.0,
+    "end": 72.0,
+    "label": "ayak sesleri",
+    "konusma_ile_cakisiyor": true,
+    "onem": "dusuk",
+    "not": null,
+    "source": "silver_vlm"
+  },
+  {
+    "klip": "cd_8qpR3Xbqq6A_1416",
+    "start": 71.0,
+    "end": 72.5,
+    "label": "kapı",
+    "konusma_ile_cakisiyor": false,
+    "onem": "orta",
+    "not": null,
+    "source": "silver_vlm"
+  }
+]
